@@ -1,0 +1,61 @@
+page_id,language,canonical_path,primary_intent,seed_cluster,volume,difficulty,indexable
+home,de,/de/,Orientation,Tierkremation Schweiz,unknown,unknown,yes
+overview,de,/de/tierkremation/,Understand options and choose a provider,Tierbestattung Schweiz; Tierkrematorium,unknown,unknown,yes
+dog,de,/de/hund-kremieren/,Dog-specific arrangements,Hund kremieren,unknown,unknown,yes
+cat,de,/de/katze-kremieren/,Cat-specific arrangements,Katze kremieren,unknown,unknown,yes
+types,de,/de/einzel-oder-sammelkremation/,Compare individual vs communal,Einzelkremation; Sammelkremation,unknown,unknown,yes
+costs,de,/de/kosten/,Understand full price components,Tierkremation Kosten,unknown,unknown,yes
+process,de,/de/ablauf/,Plan sequence and identification,So läuft eine Tierkremation ab,unknown,unknown,yes
+transport,de,/de/abholung-und-transport/,Check handover and local requirements,Abholung und Transport: wichtige Fragen,unknown,unknown,yes
+urns,de,/de/urnen-und-erinnerung/,Choose remembrance options,Urnen und Erinnerung,unknown,unknown,yes
+faq,de,/de/haeufige-fragen/,Resolve common questions,Häufige Fragen,unknown,unknown,yes
+about,de,/de/ueber-uns/,Verify independent intermediary role,Über Swiss Pet Cremation,unknown,unknown,yes
+contact,de,/de/kontakt/,"General information request, not booking",Informationen anfragen,unknown,unknown,yes
+privacy,de,/de/datenschutz/,Understand actual processing (draft),Datenschutz,unknown,unknown,no - draft
+legal,de,/de/impressum/,Identify operator (draft),Impressum,unknown,unknown,no - draft
+terms,de,/de/nutzungsbedingungen/,Understand website terms (draft),Nutzungsbedingungen,unknown,unknown,no - draft
+home,fr,/fr/,Orientation,crémation animale Suisse,unknown,unknown,yes
+overview,fr,/fr/cremation-animale/,Understand options and choose a provider,incinération animaux Suisse,unknown,unknown,yes
+dog,fr,/fr/cremation-chien/,Dog-specific arrangements,crémation chien,unknown,unknown,yes
+cat,fr,/fr/cremation-chat/,Cat-specific arrangements,crémation chat,unknown,unknown,yes
+types,fr,/fr/individuelle-ou-collective/,Compare individual vs communal,crémation individuelle; crémation collective,unknown,unknown,yes
+costs,fr,/fr/tarifs/,Understand full price components,prix crémation animale,unknown,unknown,yes
+process,fr,/fr/deroulement/,Plan sequence and identification,Comment se déroulent les démarches ?,unknown,unknown,yes
+transport,fr,/fr/prise-en-charge-et-transport/,Check handover and local requirements,Prise en charge et transport : que demander ?,unknown,unknown,yes
+urns,fr,/fr/urnes-et-souvenirs/,Choose remembrance options,Urnes et souvenirs,unknown,unknown,yes
+faq,fr,/fr/questions-frequentes/,Resolve common questions,Questions fréquentes,unknown,unknown,yes
+about,fr,/fr/a-propos/,Verify independent intermediary role,À propos de Swiss Pet Cremation,unknown,unknown,yes
+contact,fr,/fr/contact/,"General information request, not booking",Demander des informations,unknown,unknown,yes
+privacy,fr,/fr/confidentialite/,Understand actual processing (draft),Confidentialité,unknown,unknown,no - draft
+legal,fr,/fr/mentions-legales/,Identify operator (draft),Mentions légales,unknown,unknown,no - draft
+terms,fr,/fr/conditions-utilisation/,Understand website terms (draft),Conditions d’utilisation,unknown,unknown,no - draft
+home,it,/it/,Orientation,cremazione animali Svizzera,unknown,unknown,yes
+overview,it,/it/cremazione-animali/,Understand options and choose a provider,cremazione animali,unknown,unknown,yes
+dog,it,/it/cremazione-cane/,Dog-specific arrangements,cremazione cane,unknown,unknown,yes
+cat,it,/it/cremazione-gatto/,Cat-specific arrangements,cremazione gatto,unknown,unknown,yes
+types,it,/it/individuale-o-collettiva/,Compare individual vs communal,cremazione individuale; cremazione collettiva,unknown,unknown,yes
+costs,it,/it/costi/,Understand full price components,costo cremazione animali,unknown,unknown,yes
+process,it,/it/come-funziona/,Plan sequence and identification,Come si svolgono le operazioni?,unknown,unknown,yes
+transport,it,/it/ritiro-e-trasporto/,Check handover and local requirements,Ritiro e trasporto: cosa chiedere,unknown,unknown,yes
+urns,it,/it/urne-e-ricordi/,Choose remembrance options,Urne e ricordi,unknown,unknown,yes
+faq,it,/it/domande-frequenti/,Resolve common questions,Domande frequenti,unknown,unknown,yes
+about,it,/it/chi-siamo/,Verify independent intermediary role,Chi è Swiss Pet Cremation,unknown,unknown,yes
+contact,it,/it/contatti/,"General information request, not booking",Richiedere informazioni,unknown,unknown,yes
+privacy,it,/it/privacy/,Understand actual processing (draft),Protezione dei dati personali,unknown,unknown,no - draft
+legal,it,/it/note-legali/,Identify operator (draft),Note legali,unknown,unknown,no - draft
+terms,it,/it/condizioni-utilizzo/,Understand website terms (draft),Condizioni di utilizzo,unknown,unknown,no - draft
+home,en,/en/,Orientation,pet cremation Switzerland,unknown,unknown,yes
+overview,en,/en/pet-cremation/,Understand options and choose a provider,pet cremation provider,unknown,unknown,yes
+dog,en,/en/dog-cremation/,Dog-specific arrangements,dog cremation Switzerland,unknown,unknown,yes
+cat,en,/en/cat-cremation/,Cat-specific arrangements,cat cremation Switzerland,unknown,unknown,yes
+types,en,/en/individual-or-communal/,Compare individual vs communal,individual pet cremation; communal pet cremation,unknown,unknown,yes
+costs,en,/en/costs/,Understand full price components,pet cremation cost,unknown,unknown,yes
+process,en,/en/how-it-works/,Plan sequence and identification,How arrangements usually work,unknown,unknown,yes
+transport,en,/en/collection-and-transport/,Check handover and local requirements,Collection and transport: what to ask,unknown,unknown,yes
+urns,en,/en/urns-and-remembrance/,Choose remembrance options,Urns and ways to remember,unknown,unknown,yes
+faq,en,/en/frequently-asked-questions/,Resolve common questions,Frequently asked questions,unknown,unknown,yes
+about,en,/en/about/,Verify independent intermediary role,About Swiss Pet Cremation,unknown,unknown,yes
+contact,en,/en/contact/,"General information request, not booking",Request information,unknown,unknown,yes
+privacy,en,/en/privacy/,Understand actual processing (draft),Privacy,unknown,unknown,no - draft
+legal,en,/en/legal-notice/,Identify operator (draft),Legal notice,unknown,unknown,no - draft
+terms,en,/en/terms/,Understand website terms (draft),Website terms,unknown,unknown,no - draft

@@ -1,0 +1,26 @@
+# Testing and remaining production checks
+
+Tests run against this repository on 2026-12-05, Node 24.22.0+, Next.js 16.5.0. See the generated `seo-validation.md`, `browser-results.md` and `configured-browser-results.md` for current actual outcomes.
+
+## Commands
+
+- `npm run build`: production compilation and static page generation, no credentials required.
+- `npm run typecheck`: TypeScript, including tests.
+- `npm run lint`: Next.js, TypeScript and accessibility lint rules. Plain anchor links are an intentional exception for minimal-JS full-document language navigation.
+- `npm test`: ten tests for route/content completeness, server validation, source metadata, signed idempotency tokens, safe cell values, WhatsApp messages, missing credentials, failure/success confirmation and Google adapter behaviour using an in-process mock. No Google account or live sheet involved.
+- `bash scripts/check-local.sh`: starts a local production server, audits all translated routes and sitemap, then runs browser checks with bundled headless Chromium. Uses a random local port, configurable by `SPC_PORT`. Logs and screenshots are ignored local artifacts.
+- `bash scripts/check-configured.sh`: isolated `.next-configured` fixture build, synthetic operator and phone, mock Sheets URL; browser intercepts token/submission calls. Never use these fixture environment values for deployment. All four language forms tested at desktop and two mobile widths. The test build remains noindex.
+
+The initial attempt to download a Playwright-managed browser was blocked by the environment's network policy. A dev-only bundled Chromium package allowed actual local browser checks. The production website does not load it.
+
+## Meaningful checks
+
+Initial HTML is inspected over HTTP, not just inferred from React components. Metadata uniqueness, HTML language, canonical URLs, hreflang and equivalent navigation are audited for each of 60 translated routes. The root language page plus 48 non-draft translated pages make 49 sitemap entries. Twelve legal pages remain noindex drafts. Unknown locale and path checks assert real 404 statuses, not merely error text. Missing slash asserts 308. Query duplicates assert a noindex header. Missing credentials assert no visible form and a 503 API response.
+
+Browser checks include no-JavaScript navigation, page errors, horizontal overflow, axe WCAG AA rules, desktop/mobile screenshots, failure-preserved inputs and retry-token reuse. Double-clicks are guarded in the browser. Mock adapter checks assert RAW append, exact dedicated tab and 22-column contract, confirmed-ID deduplication, authentication failure, rate limiting, append failure and recovery. No existing spreadsheet rows are modified by tests.
+
+## Limits
+
+Automated accessibility checks do not prove full WCAG 2.2 AA compliance. Human keyboard, screen-reader, zoom and actual-device testing remains required. Browser response mocks establish UI behaviour, not Google delivery. Apps Script locking is implemented with Google's ScriptLock; true parallel calls, timeout ambiguity and Google quotas need verification against a dedicated test deployment, not the live Websiteli sheet.
+
+No production deployment, DNS/TLS check, live Google authentication/destination verification, Search Console verification or live WhatsApp recipient verification was performed. No guaranteed field CWV or SEO ranking results are claimed. Core Web Vitals require production measurement and representative traffic.

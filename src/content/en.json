@@ -1,0 +1,335 @@
+{
+  "ui": {
+    "home": "Home",
+    "guides": "Your guide",
+    "contact": "Request information",
+    "language": "Choose language",
+    "skip": "Skip to content",
+    "more": "Explore the guide",
+    "related": "Continue reading",
+    "reviewed": "Content checked",
+    "sources": "Sources",
+    "independent": "Independent information for Switzerland",
+    "hero": "A gentle guide to a difficult goodbye.",
+    "intro": "When a beloved companion dies, even small decisions can feel overwhelming. Understand your options, find the questions to ask, and take your next step at your own pace.",
+    "role": "Swiss Pet Cremation is an independent information and referral website. We do not operate a crematorium or veterinary practice. Any cremation is carried out by a separate provider under its own agreement.",
+    "unavailable": "Online enquiries are not yet available. Our guides can help you prepare your questions for a provider or your veterinary practice.",
+    "options": "A choice that feels right for you",
+    "optionsIntro": "The main difference is whether you wish to receive your companion’s ashes. Ask the provider what its service includes.",
+    "steps": "One step at a time",
+    "costTitle": "Understanding the cost, without surprises",
+    "costIntro": "Ask for a written total including cremation, transport, tax, the urn and optional services. There is no single price for pet cremation.",
+    "faqTitle": "Questions you may have",
+    "footer": "Information, with care. Space to decide.",
+    "whatsapp": "Contact on WhatsApp",
+    "whatsappFloat": "WhatsApp · opens an external service",
+    "draft": "This information is being prepared. Online enquiries remain unavailable.",
+    "choose": "Please choose",
+    "optional": "optional",
+    "submit": "Send information request",
+    "saving": "Sending…",
+    "success": "Your enquiry has been saved. This is an information request, not a confirmed booking.",
+    "failure": "We could not save your enquiry. Your details are still here. Please try again.",
+    "invalid": "Please check this field.",
+    "errors": "Please check the following fields.",
+    "notice": "We use these details to respond to your request and store it in Google Sheets. No marketing consent is required. Before forwarding information to a provider, we will explain the proposed sharing. Please do not include sensitive information.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "municipality": "Postcode / municipality",
+    "animal": "Animal type",
+    "weight": "Approximate weight (kg)",
+    "preferredLanguage": "Preferred contact language",
+    "message": "Message",
+    "dog": "Dog",
+    "cat": "Cat",
+    "other": "Other animal",
+    "privacyLink": "Read the privacy notice",
+    "noBooking": "Information only · no service booking",
+    "nojs": "JavaScript is required to send this form. You can use WhatsApp if it is available.",
+    "required": "Fields marked * are required.",
+    "nameError": "Enter your name (up to 100 characters).",
+    "emailError": "Enter a valid email address (up to 254 characters).",
+    "phoneError": "Use a phone number with digits and +, spaces, brackets or hyphens (up to 40 characters).",
+    "municipalityError": "Enter a postcode or municipality (up to 120 characters).",
+    "animalError": "Choose an animal type.",
+    "weightError": "Enter an approximate weight above 0 and up to 2000 kg, using up to two decimal places.",
+    "preferredLanguageError": "Choose one of the four contact languages.",
+    "messageError": "Enter your question (up to 3000 characters)."
+  },
+  "pages": {
+    "home": {
+      "title": "Pet cremation in Switzerland",
+      "description": "Clear, compassionate information about pet cremation in Switzerland: options, costs, arrangements and questions to ask.",
+      "sections": [
+        {
+          "heading": "Space for your next step",
+          "body": "Losing a companion can make practical decisions feel overwhelming. Understand the choices at your own pace. Begin with individual and communal cremation, then ask a provider to confirm the arrangements in writing."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "overview": {
+      "title": "Understanding pet cremation",
+      "description": "Understand pet cremation, ashes return, identification and how to choose a provider in Switzerland.",
+      "sections": [
+        {
+          "heading": "What cremation involves",
+          "body": "A specialist provider cremates the animal’s body. Arrangements, identification and return of ashes depend on the cremation type and the provider. Ask for a written explanation before agreeing."
+        },
+        {
+          "heading": "Choosing a provider",
+          "body": "Check who actually carries out the cremation, how your animal is identified, what is included and whom you can contact. Ask whether transport is performed by the provider or another organisation."
+        },
+        {
+          "heading": "Information is not a booking",
+          "body": "Using this website or making an information enquiry does not arrange collection or reserve a cremation. A separate service provider must confirm any service directly with you."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "dog": {
+      "title": "Cremation for a dog",
+      "description": "Practical questions about dog cremation: weight, transport, identification and returning ashes.",
+      "sections": [
+        {
+          "heading": "Arrangements for your dog",
+          "body": "Tell the provider your dog’s approximate weight and current location, such as a veterinary practice. Ask it to confirm handling arrangements and any limits before collection."
+        },
+        {
+          "heading": "Weight and transport",
+          "body": "Ask how weight bands affect the price and how the final weight is determined. For a larger dog, ask what equipment and assistance the provider supplies. Do not assume home collection is available."
+        },
+        {
+          "heading": "Returning your dog’s ashes",
+          "body": "If you want ashes returned, discuss individual cremation and identification throughout the process. Confirm the urn, return method and expected timing directly with the provider."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "cat": {
+      "title": "Cremation for a cat",
+      "description": "A considerate guide to cat cremation, including the options, identification and keepsakes.",
+      "sections": [
+        {
+          "heading": "Arrangements for your cat",
+          "body": "Your veterinary practice may explain local options, or you can contact a cremation provider directly. Ask who will receive your cat, where cremation takes place and which documents are needed."
+        },
+        {
+          "heading": "Choosing the cremation type",
+          "body": "Discuss individual cremation if you want your cat’s ashes returned. With communal cremation, ashes cannot be individually separated for return. Confirm the provider’s exact procedure."
+        },
+        {
+          "heading": "Keepsakes before collection",
+          "body": "If you would like a paw print or fur keepsake, ask before collection. These options are provider-specific, may cost extra and should not be assumed to be included."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "types": {
+      "title": "Individual or communal cremation",
+      "description": "Compare individual and communal cremation: separation, ashes return and questions about identification.",
+      "sections": [
+        {
+          "heading": "Individual cremation",
+          "body": "Your animal is cremated separately. This is generally chosen when you want the ashes returned. Ask whether your animal is alone in the chamber and how identity is maintained until the ashes are handed back."
+        },
+        {
+          "heading": "Communal cremation",
+          "body": "Several animals are cremated together. Their ashes cannot be separated for individual return. Ask where the collective ashes are placed and whether a remembrance location can be visited."
+        },
+        {
+          "heading": "Confirm your wishes in writing",
+          "body": "Record the cremation type and whether ashes are to be returned before handover. Confirm identification, the container and third parties involved. Neither choice measures the love you have for your companion."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "costs": {
+      "title": "What affects the cost?",
+      "description": "Understand pet cremation cost components in Switzerland and compare complete quotes without unverified estimates.",
+      "sections": [
+        {
+          "heading": "Ask for a complete written price",
+          "body": "Request a total with tax and all expected charges before agreeing. This website does not sell cremations or publish its own prices. Costs vary by provider and by the choices you make."
+        },
+        {
+          "heading": "The main price components",
+          "body": "Weight and cremation type often influence the base price. Collection distance, location, evening or weekend arrangements, an urn, engraving, delivery and keepsakes may add to the total. Ask what is included and what is optional."
+        },
+        {
+          "heading": "Compare like for like",
+          "body": "Check whether transport in both directions, the ashes container and tax are included. Ask how changes are approved and whether the quote can change after weighing. We do not publish numerical estimates without substantiated sources."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "process": {
+      "title": "How arrangements usually work",
+      "description": "Prepare for the sequence of a pet cremation, from contacting a provider to possible ashes return.",
+      "sections": [
+        {
+          "heading": "1. Discuss your wishes",
+          "body": "Contact a provider or your veterinary practice. Explain the animal type, approximate weight and location. Discuss individual or communal cremation and request a full written cost breakdown."
+        },
+        {
+          "heading": "2. Confirm handover and identity",
+          "body": "Agree collection or delivery directly with the provider. Ask how your animal is labelled, recorded and tracked, including transfers between organisations. Confirm who is responsible at each stage."
+        },
+        {
+          "heading": "3. Cremation and remembrance",
+          "body": "The provider performs the agreed cremation. For individual cremation, arrange how you receive the ashes and confirm timing directly. Attendance, ceremonies and keepsakes vary and are not universally available."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "transport": {
+      "title": "Collection and transport: what to ask",
+      "description": "Questions about collection availability, handover, transport responsibilities, local rules and costs.",
+      "sections": [
+        {
+          "heading": "Do not assume collection is available",
+          "body": "Ask whether the provider can collect from your municipality or veterinary practice, who performs transport and which distance or timing charges apply. This website does not confirm a collection area."
+        },
+        {
+          "heading": "Prepare a clear handover",
+          "body": "Ask what preparation and documents are needed. Confirm the appointment, the person receiving your animal and its identification reference. Seek practical handling guidance from the provider or your veterinarian."
+        },
+        {
+          "heading": "Check local requirements",
+          "body": "Swiss requirements include national rules and cantonal and municipal implementation. Ask your cantonal veterinary authority or municipality about applicable arrangements. A collection point is not necessarily a cremation provider. The Lucerne source below describes its canton, not a nationwide service."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "urns": {
+      "title": "Urns and ways to remember",
+      "description": "Explore urns and remembrance options, with questions about suitability, costs and local permission.",
+      "sections": [
+        {
+          "heading": "A container that suits your wishes",
+          "body": "Ask what container is included when ashes are returned. Urns vary in material, size, closure and suitability for indoor or outdoor use. Confirm capacity and any engraving charges."
+        },
+        {
+          "heading": "Other ways to remember",
+          "body": "A photograph, a handwritten note or a small place at home can be meaningful. Paw prints, jewellery or fur keepsakes are optional services to confirm before cremation. You do not need to buy an object to remember your animal."
+        },
+        {
+          "heading": "Before scattering or burial",
+          "body": "Do not assume permission to scatter ashes or bury an urn in public or on someone else’s land. Check with the landowner and the relevant municipality or canton before making plans."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "description": "Answers about ashes, attendance, prices, collection and the role of Swiss Pet Cremation.",
+      "sections": [
+        {
+          "heading": "Will I receive my pet’s ashes?",
+          "body": "Discuss individual cremation if you want ashes returned. Ask for written confirmation of separation, identification and return. Communal ashes cannot be individually separated."
+        },
+        {
+          "heading": "Can I stay for the cremation?",
+          "body": "Some providers offer attendance or a farewell room; others do not. Ask about appointments and extra costs directly. This website operates no such facility."
+        },
+        {
+          "heading": "Can you collect my pet or give me a price?",
+          "body": "We have no confirmed collection coverage or prices. A provider must confirm location, availability and a written quote. Our guides help you prepare that conversation."
+        },
+        {
+          "heading": "Is an enquiry a booking?",
+          "body": "No. An information request is not a cremation order or confirmed collection. The provider must agree its own terms with you."
+        },
+        {
+          "heading": "What if my animal is still alive and unwell?",
+          "body": "Contact a veterinary practice for assessment and care. This website cannot assess symptoms or provide medical advice."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "about": {
+      "title": "About Swiss Pet Cremation",
+      "description": "Understand our independent information and referral role and the separate responsibility of a cremation provider.",
+      "sections": [
+        {
+          "heading": "Our purpose",
+          "body": "We help people in Switzerland understand pet cremation and prepare useful questions. We explain choices in accessible language without pressure."
+        },
+        {
+          "heading": "Our role and its limits",
+          "body": "This is an independent information and referral website, not a crematorium or veterinary practice. We have no confirmed cremation partnerships. Any future referral would identify the provider and explain how information is shared."
+        },
+        {
+          "heading": "Who provides the service?",
+          "body": "A separate provider is responsible for any agreed transport, cremation and ashes return under its own contract. We do not accept service bookings here. Operator and contact details will be published before online enquiries open."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "contact": {
+      "title": "Request information",
+      "description": "Prepare a general information enquiry about pet cremation. This is not a booking or veterinary emergency service.",
+      "sections": [
+        {
+          "heading": "A little information is enough",
+          "body": "When online enquiries become available, you can tell us your municipality, animal type and questions. A full home address is not needed at this stage."
+        },
+        {
+          "heading": "For immediate arrangements",
+          "body": "Contact a cremation provider or your veterinary practice directly. This website has no confirmed operating hours, response time or collection service."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "privacy": {
+      "title": "Privacy",
+      "description": "Information about the current privacy status of this independent information website.",
+      "sections": [
+        {
+          "heading": "Current enquiry status",
+          "body": "Online enquiries are unavailable and this website does not accept form submissions. Optional contact channels are shown only when configured."
+        },
+        {
+          "heading": "Your privacy",
+          "body": "The full privacy information is being prepared before enquiries open. Do not send personal information through this website while enquiries are unavailable."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "legal": {
+      "title": "Legal notice",
+      "description": "Legal information for Swiss Pet Cremation, an independent information website.",
+      "sections": [
+        {
+          "heading": "Website status",
+          "body": "Swiss Pet Cremation is an independent information website, not a crematorium or veterinary practice. It does not accept cremation bookings."
+        },
+        {
+          "heading": "Operator information",
+          "body": "The legal notice is being prepared before online enquiries open. No provider partnership or physical service facility is represented on this website."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "terms": {
+      "title": "Website terms",
+      "description": "Terms for using independent information and understanding separate provider agreements.",
+      "sections": [
+        {
+          "heading": "General information",
+          "body": "The guides help you prepare questions and understand options. They are not medical advice, a binding quotation or an offer of cremation services. Provider procedures and local requirements may vary."
+        },
+        {
+          "heading": "Separate provider agreement",
+          "body": "An enquiry does not form a service booking. Any cremation or transport must be agreed directly with the identified provider under its own terms."
+        },
+        {
+          "heading": "Current status",
+          "body": "These terms are being prepared for review before online enquiries open."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    }
+  }
+}

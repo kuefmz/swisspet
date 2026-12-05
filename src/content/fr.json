@@ -1,0 +1,335 @@
+{
+  "ui": {
+    "home": "Accueil",
+    "guides": "Vos repères",
+    "contact": "Demander des informations",
+    "language": "Choisir la langue",
+    "skip": "Aller au contenu",
+    "more": "Lire le guide",
+    "related": "Pour aller plus loin",
+    "reviewed": "Contenu vérifié",
+    "sources": "Sources",
+    "independent": "Informations indépendantes pour la Suisse",
+    "hero": "Des repères pour un adieu difficile.",
+    "intro": "Quand un compagnon aimé nous quitte, même les petites décisions peuvent sembler lourdes. Découvrez vos possibilités, préparez vos questions et avancez à votre rythme.",
+    "role": "Swiss Pet Cremation est un site indépendant d’information et de mise en relation. Nous n’exploitons ni crématorium ni cabinet vétérinaire. Toute crémation est réalisée par un prestataire distinct, selon son propre accord.",
+    "unavailable": "Les demandes en ligne ne sont pas encore disponibles. Nos guides vous aident à préparer vos questions pour un prestataire ou votre cabinet vétérinaire.",
+    "options": "Un choix qui vous correspond",
+    "optionsIntro": "La différence essentielle concerne la restitution des cendres. Demandez au prestataire de préciser ce que comprend sa prestation.",
+    "steps": "Une étape à la fois",
+    "costTitle": "Comprendre les frais, sans surprise",
+    "costIntro": "Demandez un total écrit comprenant crémation, transport, taxes, urne et prestations facultatives. Il n’existe pas de tarif unique.",
+    "faqTitle": "Les questions que vous vous posez",
+    "footer": "S’informer avec sérénité. Décider à son rythme.",
+    "whatsapp": "Contacter sur WhatsApp",
+    "whatsappFloat": "WhatsApp · ouvre un service externe",
+    "draft": "Ces informations sont en préparation. Les demandes en ligne restent indisponibles.",
+    "choose": "Veuillez choisir",
+    "optional": "facultatif",
+    "submit": "Envoyer la demande d’information",
+    "saving": "Envoi en cours…",
+    "success": "Votre demande a été enregistrée. Il s’agit d’une demande d’information, pas d’une réservation confirmée.",
+    "failure": "Votre demande n’a pas pu être enregistrée. Vos informations restent dans le formulaire. Veuillez réessayer.",
+    "invalid": "Veuillez vérifier ce champ.",
+    "errors": "Veuillez vérifier les champs suivants.",
+    "notice": "Nous utilisons ces données pour répondre à votre demande et l’enregistrons dans Google Sheets. Aucun consentement publicitaire n’est requis. Avant une transmission à un prestataire, nous expliquerons le partage envisagé. Ne communiquez pas de données sensibles.",
+    "name": "Nom",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "municipality": "NPA / commune",
+    "animal": "Espèce animale",
+    "weight": "Poids approximatif (kg)",
+    "preferredLanguage": "Langue de contact souhaitée",
+    "message": "Message",
+    "dog": "Chien",
+    "cat": "Chat",
+    "other": "Autre animal",
+    "privacyLink": "Lire les informations sur la confidentialité",
+    "noBooking": "Information uniquement · sans réservation",
+    "nojs": "JavaScript est nécessaire pour envoyer ce formulaire. Vous pouvez utiliser WhatsApp si ce canal est disponible.",
+    "required": "Les champs marqués d’un * sont obligatoires.",
+    "nameError": "Indiquez votre nom (100 caractères au maximum).",
+    "emailError": "Indiquez une adresse e-mail valable (254 caractères au maximum).",
+    "phoneError": "Utilisez des chiffres et, si nécessaire, +, espaces, parenthèses ou tirets (40 caractères au maximum).",
+    "municipalityError": "Indiquez un NPA ou une commune (120 caractères au maximum).",
+    "animalError": "Choisissez une espèce animale.",
+    "weightError": "Indiquez un poids supérieur à 0 et jusqu’à 2000 kg, avec deux décimales au maximum.",
+    "preferredLanguageError": "Choisissez l’une des quatre langues de contact.",
+    "messageError": "Indiquez votre question (3000 caractères au maximum)."
+  },
+  "pages": {
+    "home": {
+      "title": "Crémation animale en Suisse",
+      "description": "Des informations indépendantes et bienveillantes pour les adieux à votre animal : possibilités, frais et démarches en Suisse.",
+      "sections": [
+        {
+          "heading": "Avancer à votre rythme",
+          "body": "Après la perte d’un animal, les décisions pratiques peuvent sembler lourdes. Découvrez la différence entre crémation individuelle et collective, puis demandez des dispositions écrites au prestataire. Prenez le temps dont vous avez besoin."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "overview": {
+      "title": "Comprendre la crémation animale",
+      "description": "Comprendre la crémation, la restitution des cendres et les critères pour choisir un prestataire en Suisse.",
+      "sections": [
+        {
+          "heading": "En quoi consiste la crémation ?",
+          "body": "Un prestataire spécialisé procède à la crémation du corps de l’animal. Les démarches, l’identification et la restitution des cendres dépendent du type choisi et du prestataire. Demandez une explication écrite avant de donner votre accord."
+        },
+        {
+          "heading": "Choisir un prestataire",
+          "body": "Vérifiez qui réalise la crémation, comment votre animal est identifié, quelles prestations sont comprises et qui répond à vos questions. Demandez si le transport est effectué par le prestataire ou une autre organisation."
+        },
+        {
+          "heading": "S’informer ne signifie pas réserver",
+          "body": "La consultation du site ou une demande d’information ne déclenche ni prise en charge ni réservation. Toute prestation doit être confirmée directement avec un prestataire distinct."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "dog": {
+      "title": "Faire incinérer son chien",
+      "description": "Préparer la crémation de votre chien : poids, transport, identification et restitution des cendres.",
+      "sections": [
+        {
+          "heading": "Organiser les démarches",
+          "body": "Indiquez le poids approximatif de votre chien et le lieu où il se trouve, par exemple un cabinet vétérinaire. Le prestataire doit confirmer ses modalités et ses limites de prise en charge avant le transport."
+        },
+        {
+          "heading": "Poids et transport",
+          "body": "Demandez comment les catégories de poids influencent le prix et comment le poids final est déterminé. Pour un grand chien, renseignez-vous sur le matériel et l’aide fournis. Une prise en charge à domicile n’est pas acquise."
+        },
+        {
+          "heading": "Les cendres de votre chien",
+          "body": "Pour récupérer les cendres, discutez d’une crémation individuelle. Faites préciser le suivi de l’identité, l’urne, le mode de restitution et le délai directement par le prestataire."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "cat": {
+      "title": "Faire incinérer son chat",
+      "description": "Un guide attentionné sur la crémation du chat : choix, identification, restitution des cendres et souvenirs.",
+      "sections": [
+        {
+          "heading": "Préparer les adieux à votre chat",
+          "body": "Votre cabinet vétérinaire peut éventuellement expliquer les possibilités locales. Vous pouvez aussi contacter un prestataire directement. Demandez qui reçoit votre chat, où a lieu la crémation et quels documents sont nécessaires."
+        },
+        {
+          "heading": "Choisir le type de crémation",
+          "body": "Pour récupérer les cendres, renseignez-vous sur la crémation individuelle. Lors d’une crémation collective, les cendres ne peuvent pas être séparées par animal. Faites confirmer la procédure exacte."
+        },
+        {
+          "heading": "Les souvenirs avant la prise en charge",
+          "body": "Si vous souhaitez une empreinte de patte ou une mèche de poils, demandez si cela est possible avant la prise en charge. Ces possibilités dépendent du prestataire, peuvent être payantes et ne sont pas comprises d’office."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "types": {
+      "title": "Crémation individuelle ou collective",
+      "description": "Comparer les deux types de crémation animale : séparation, restitution des cendres et identification.",
+      "sections": [
+        {
+          "heading": "Crémation individuelle",
+          "body": "Votre animal est incinéré séparément. Cette option est généralement choisie pour récupérer ses cendres. Demandez s’il est seul dans la chambre et comment son identité est suivie jusqu’à la restitution."
+        },
+        {
+          "heading": "Crémation collective",
+          "body": "Plusieurs animaux sont incinérés ensemble. Leurs cendres ne peuvent pas être séparées pour une restitution individuelle. Demandez où elles sont déposées et si un lieu de souvenir est accessible."
+        },
+        {
+          "heading": "Confirmer vos souhaits par écrit",
+          "body": "Avant de confier votre animal, indiquez le type choisi et votre souhait de récupérer ou non les cendres. Faites confirmer l’identification, le contenant et les tiers impliqués. Aucun de ces choix ne mesure votre attachement."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "costs": {
+      "title": "Quels éléments influencent le prix ?",
+      "description": "Comprendre les frais de crémation animale en Suisse et comparer des devis complets sans estimations non vérifiées.",
+      "sections": [
+        {
+          "heading": "Demander un prix total écrit",
+          "body": "Avant de donner votre accord, demandez le total avec taxes et frais prévisibles. Ce site ne vend pas de crémations et ne propose pas ses propres tarifs. Le coût varie selon le prestataire et vos choix."
+        },
+        {
+          "heading": "Les principaux postes",
+          "body": "Le poids et le type de crémation influencent souvent le prix de base. Distance, lieu de prise en charge, horaires particuliers, urne, gravure, livraison et souvenirs peuvent s’y ajouter. Distinguez inclusions et options."
+        },
+        {
+          "heading": "Comparer des prestations équivalentes",
+          "body": "Vérifiez les transports aller et retour, le contenant des cendres et les taxes. Demandez comment les changements sont approuvés et si le devis peut évoluer après la pesée. Nous ne publions pas de montants non étayés."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "process": {
+      "title": "Comment se déroulent les démarches ?",
+      "description": "Les étapes habituelles : discussion, prise en charge, identification et éventuelle restitution des cendres.",
+      "sections": [
+        {
+          "heading": "1. Exprimer vos souhaits",
+          "body": "Contactez un prestataire ou votre cabinet vétérinaire. Précisez l’espèce, le poids approximatif et le lieu actuel. Discutez du type de crémation et demandez un décompte complet des frais."
+        },
+        {
+          "heading": "2. Confirmer la prise en charge et l’identité",
+          "body": "Convenez du transport ou du dépôt directement avec le prestataire. Demandez comment l’animal est identifié et suivi, y compris entre organisations. Faites préciser la responsabilité à chaque étape."
+        },
+        {
+          "heading": "3. Crémation et souvenir",
+          "body": "Le prestataire réalise la crémation convenue. Pour une crémation individuelle, confirmez les modalités et le délai de restitution des cendres. La présence, les cérémonies et les souvenirs ne sont pas proposés partout."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "transport": {
+      "title": "Prise en charge et transport : que demander ?",
+      "description": "Questions sur la disponibilité, les responsabilités, les frais de transport et les exigences locales.",
+      "sections": [
+        {
+          "heading": "Ne pas présumer de la disponibilité",
+          "body": "Demandez si le prestataire peut venir dans votre commune ou votre cabinet vétérinaire, qui assure le transport et quels suppléments s’appliquent. Ce site ne confirme aucune zone de prise en charge."
+        },
+        {
+          "heading": "Préparer la remise de l’animal",
+          "body": "Demandez les préparatifs et les documents requis. Confirmez le rendez-vous, la personne qui reçoit l’animal et sa référence d’identification. Pour les conseils pratiques, adressez-vous au prestataire ou au vétérinaire."
+        },
+        {
+          "heading": "Vérifier les exigences locales",
+          "body": "En Suisse, les règles nationales sont mises en œuvre aux niveaux cantonal et communal. Renseignez-vous auprès du service vétérinaire cantonal ou de la commune. Un centre de collecte n’est pas nécessairement un prestataire de crémation. La source lucernoise ci-dessous décrit ce canton, pas un service national."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "urns": {
+      "title": "Urnes et souvenirs",
+      "description": "Choisir un contenant et découvrir des façons de se souvenir, en vérifiant les frais et les autorisations.",
+      "sections": [
+        {
+          "heading": "Un contenant adapté",
+          "body": "Demandez quel contenant accompagne les cendres. Les urnes diffèrent par le matériau, la taille, la fermeture et leur utilisation intérieure ou extérieure. Faites confirmer la capacité et les frais de gravure."
+        },
+        {
+          "heading": "Se souvenir à sa manière",
+          "body": "Une photo, une lettre ou un petit espace chez soi peuvent avoir du sens. Empreintes, bijoux et mèches de poils sont des options à confirmer avant la crémation. Il n’est pas nécessaire d’acheter un objet pour entretenir un souvenir."
+        },
+        {
+          "heading": "Avant une dispersion ou une inhumation",
+          "body": "Ne présumez pas qu’une dispersion des cendres ou une inhumation d’urne est autorisée dans un lieu public ou sur le terrain d’autrui. Vérifiez avec le propriétaire et la commune ou le canton compétent."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "description": "Réponses sur les cendres, la présence à la crémation, les prix et le rôle de ce site indépendant.",
+      "sections": [
+        {
+          "heading": "Vais-je recevoir les cendres de mon animal ?",
+          "body": "Discutez d’une crémation individuelle et faites confirmer par écrit séparation, identification et restitution. Les cendres collectives ne peuvent pas être séparées individuellement."
+        },
+        {
+          "heading": "Puis-je assister à la crémation ?",
+          "body": "Certains prestataires proposent une présence ou un espace d’adieu, d’autres non. Demandez les disponibilités et suppléments. Ce site n’exploite aucun lieu de ce type."
+        },
+        {
+          "heading": "Pouvez-vous prendre en charge mon animal ou donner un prix ?",
+          "body": "Nous n’avons ni zone de prise en charge ni tarifs confirmés. Un prestataire doit confirmer le lieu, la disponibilité et un devis. Nos guides préparent cet échange."
+        },
+        {
+          "heading": "Une demande constitue-t-elle une réservation ?",
+          "body": "Non. Une demande d’information n’est ni un ordre de crémation ni une prise en charge confirmée. Le prestataire doit convenir directement de ses conditions avec vous."
+        },
+        {
+          "heading": "Mon animal est encore en vie et malade : que faire ?",
+          "body": "Contactez un cabinet vétérinaire pour une évaluation et des soins. Ce site ne peut pas évaluer des symptômes ni fournir un avis médical."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "about": {
+      "title": "À propos de Swiss Pet Cremation",
+      "description": "Notre rôle indépendant d’information et de mise en relation, distinct du prestataire de crémation.",
+      "sections": [
+        {
+          "heading": "Notre objectif",
+          "body": "Nous aidons les personnes en Suisse à comprendre la crémation animale et à préparer leurs questions. Nous expliquons les choix dans un langage accessible, sans pression."
+        },
+        {
+          "heading": "Notre rôle et ses limites",
+          "body": "Ce site indépendant d’information et de mise en relation n’est ni un crématorium ni un cabinet vétérinaire. Aucun partenariat de crémation n’est confirmé. Une future mise en relation préciserait le prestataire et le partage des données."
+        },
+        {
+          "heading": "Qui réalise la prestation ?",
+          "body": "Un prestataire distinct est responsable du transport, de la crémation et des cendres selon son contrat. Nous n’acceptons pas de réservations. L’identité de l’exploitant et ses coordonnées seront publiées avant l’ouverture des demandes en ligne."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "contact": {
+      "title": "Demander des informations",
+      "description": "Préparer une demande générale : ni réservation de crémation ni service d’urgence vétérinaire.",
+      "sections": [
+        {
+          "heading": "Quelques renseignements suffisent",
+          "body": "À l’ouverture des demandes en ligne, vous pourrez indiquer votre commune, l’espèce et vos questions. Une adresse complète n’est pas nécessaire à ce stade."
+        },
+        {
+          "heading": "Pour des dispositions immédiates",
+          "body": "Contactez directement un prestataire ou votre cabinet vétérinaire. Ce site n’a pas d’horaires, de délai de réponse ni de service de prise en charge confirmés."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "privacy": {
+      "title": "Confidentialité",
+      "description": "Informations sur le statut actuel de la protection des données de ce site indépendant.",
+      "sections": [
+        {
+          "heading": "Statut des demandes",
+          "body": "Les demandes en ligne sont indisponibles et aucun formulaire n’est accepté. Les canaux facultatifs apparaissent uniquement lorsqu’ils sont configurés."
+        },
+        {
+          "heading": "Votre vie privée",
+          "body": "Les informations complètes sont en préparation avant l’ouverture des demandes. Ne transmettez pas de données personnelles par ce site tant que les demandes sont indisponibles."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "legal": {
+      "title": "Mentions légales",
+      "description": "Informations légales sur Swiss Pet Cremation, site indépendant d’information.",
+      "sections": [
+        {
+          "heading": "Statut du site",
+          "body": "Swiss Pet Cremation n’est ni un crématorium ni un cabinet vétérinaire et n’accepte pas de réservations."
+        },
+        {
+          "heading": "Identité de l’exploitant",
+          "body": "Les mentions légales sont en préparation avant l’ouverture des demandes en ligne. Ce site ne représente aucun partenariat confirmé ni établissement physique de prestation."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "terms": {
+      "title": "Conditions d’utilisation",
+      "description": "Utilisation des guides de crémation animale et distinction avec les accords conclus auprès de prestataires.",
+      "sections": [
+        {
+          "heading": "Informations générales",
+          "body": "Les guides servent à préparer vos questions et comprendre les options. Ils ne constituent ni avis médical, ni devis contraignant, ni offre de crémation. Les pratiques et exigences locales peuvent varier."
+        },
+        {
+          "heading": "Accord distinct avec le prestataire",
+          "body": "Une demande n’est pas une réservation. Toute crémation ou tout transport doit être convenu directement avec le prestataire identifié, selon ses propres conditions."
+        },
+        {
+          "heading": "Statut actuel",
+          "body": "Ces conditions sont en préparation pour révision avant l’ouverture des demandes en ligne."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    }
+  }
+}

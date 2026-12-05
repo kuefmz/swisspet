@@ -1,0 +1,39 @@
+# Launch checklist
+
+## Blocking business and privacy facts
+
+- [ ] Confirm legal operator name, legal form where applicable, postal address, monitored email and privacy-rights contact.
+- [ ] Establish actual hosting, Google account/processor contracts, data locations, international transfer assessment and safeguards.
+- [ ] Establish who can access enquiries, retention duration, deletion process, backups and exports. Review host logging.
+- [ ] Replace privacy, legal notice and terms drafts in all four languages; Swiss legal review and native translation review. The current drafts must not be approved as completed notices.
+- [ ] Set an approved privacy notice version; verify notice matches actual collection and any future sharing.
+- [ ] Supply exact Websiteli spreadsheet URL/ID, existing integration method and authorised Google account/deployment configuration. No destination was found in the repository.
+- [ ] Deploy/test the new authenticated adapter against a dedicated test destination. Verify live destination read-only; add only the dedicated SPC tab after confirmation. Preserve Websiteli rows, tabs and integrations.
+- [ ] Configure trusted IP handling, access controls, hosting abuse limits, and Google quotas. Test retries/concurrency and lost-response recovery against the dedicated test sheet.
+- [ ] Enable enquiry flag only after the preceding items, rebuild, and test the visible form in every language on actual mobile and desktop devices.
+
+## Optional contact and future service claims
+
+- [ ] Supply a verified business WhatsApp number in international format if desired. Until then all WhatsApp buttons stay hidden. Verify the four fixed prefilled messages and safe-area layout with real content.
+- [ ] Supply a real phone only if it should be public. No invented numbers, hours or response-time promise.
+- [ ] Establish a verified cremation partner BEFORE promising or accepting a booking. An information-only website can launch without one; it must not imply service fulfilment.
+- [ ] Confirm any coverage, fees, transport, qualifications and service terms before publishing them. No nationwide fulfilment claim is made.
+
+## Technical and publication checks
+
+- [ ] Connect intended production hosting, DNS, TLS and apex/alternate-host redirects; no public production deployment was requested or performed.
+- [ ] Set DEPLOYMENT_ENV=production only in production, verify no staging noindex leaks. Require platform authentication/access control for previews.
+- [ ] Confirm production HTTP responses, sitemap, robots, canonicals, reciprocal hreflang, 404s and query duplicate policy.
+- [ ] Manually inspect desktop/mobile and keyboard/screen-reader experience, configured form, floating WhatsApp and 200% zoom. Automated checks do not prove WCAG conformance.
+- [ ] Confirm social preview images on sharing platforms, favicon and no default Next.js branding.
+- [ ] Verify CSP/security headers and monitoring. Keep payloads/secrets out of logs. No database or customer Google login is required.
+- [ ] Confirm Search Console ownership and submit sitemap. Check indexing without claiming guaranteed results.
+- [ ] Measure production field CWV when traffic permits: LCP <2.5s, INP <200ms, CLS <0.1 are targets, not guaranteed lab results.
+- [ ] Keep analytics off until an actual privacy-reviewed collector is configured. Validate event payloads contain no personal information.
+
+## Editorial maintenance
+
+- [ ] Native Swiss German, Swiss French, Swiss Italian and English proofreading. German ss convention already checked automatically.
+- [ ] Review source links and changed claims; dates represent genuine review, never automatic deploy time.
+- [ ] Keep location backlog unpublished until coverage and original local usefulness are confirmed.
+- [ ] Follow the 90-day plan using real Search Console data and legitimate mentions. No manufactured reviews or purchased links.

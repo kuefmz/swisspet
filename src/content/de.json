@@ -1,0 +1,335 @@
+{
+  "ui": {
+    "home": "Startseite",
+    "guides": "Orientierung",
+    "contact": "Informationen anfragen",
+    "language": "Sprache wählen",
+    "skip": "Zum Inhalt springen",
+    "more": "Ratgeber lesen",
+    "related": "Weiterlesen",
+    "reviewed": "Inhalt geprüft",
+    "sources": "Quellen",
+    "independent": "Unabhängige Informationen für die Schweiz",
+    "hero": "Orientierung für einen schweren Abschied.",
+    "intro": "Wenn ein geliebtes Tier stirbt, können selbst kleine Entscheidungen schwerfallen. Lernen Sie Ihre Möglichkeiten kennen und finden Sie in Ihrem eigenen Tempo den nächsten Schritt.",
+    "role": "Swiss Pet Cremation ist eine unabhängige Informations- und Vermittlungswebsite. Wir betreiben weder ein Tierkrematorium noch eine Tierarztpraxis. Eine allfällige Kremation übernimmt ein separater Anbieter auf Grundlage seiner eigenen Vereinbarung.",
+    "unavailable": "Online-Anfragen sind noch nicht verfügbar. Unsere Ratgeber helfen Ihnen, Fragen an einen Anbieter oder Ihre Tierarztpraxis vorzubereiten.",
+    "options": "Eine Entscheidung, die zu Ihnen passt",
+    "optionsIntro": "Der wichtigste Unterschied ist, ob Sie die Asche Ihres Tieres zurückerhalten möchten. Lassen Sie sich den Leistungsumfang erklären.",
+    "steps": "Ein Schritt nach dem anderen",
+    "costTitle": "Kosten verstehen, Überraschungen vermeiden",
+    "costIntro": "Bitten Sie um einen schriftlichen Gesamtpreis mit Kremation, Transport, Steuern, Urne und Zusatzleistungen. Es gibt keinen einheitlichen Preis.",
+    "faqTitle": "Fragen, die Sie vielleicht beschäftigen",
+    "footer": "Mit Sorgfalt informieren. In Ruhe entscheiden.",
+    "whatsapp": "Kontakt über WhatsApp",
+    "whatsappFloat": "WhatsApp · öffnet einen externen Dienst",
+    "draft": "Diese Informationen werden vorbereitet. Online-Anfragen bleiben nicht verfügbar.",
+    "choose": "Bitte wählen",
+    "optional": "optional",
+    "submit": "Informationsanfrage senden",
+    "saving": "Wird gesendet…",
+    "success": "Ihre Anfrage wurde gespeichert. Sie ist eine Informationsanfrage und keine bestätigte Buchung.",
+    "failure": "Ihre Anfrage konnte nicht gespeichert werden. Ihre Angaben bleiben erhalten. Bitte versuchen Sie es erneut.",
+    "invalid": "Bitte prüfen Sie dieses Feld.",
+    "errors": "Bitte prüfen Sie die folgenden Felder.",
+    "notice": "Wir verwenden Ihre Angaben zur Beantwortung Ihrer Anfrage und speichern sie in Google Sheets. Eine Werbeeinwilligung ist nicht erforderlich. Vor einer Weitergabe an einen Anbieter erklären wir die vorgesehene Weitergabe. Bitte nennen Sie keine sensiblen Informationen.",
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "municipality": "Postleitzahl / Gemeinde",
+    "animal": "Tierart",
+    "weight": "Ungefähres Gewicht (kg)",
+    "preferredLanguage": "Gewünschte Kontaktsprache",
+    "message": "Nachricht",
+    "dog": "Hund",
+    "cat": "Katze",
+    "other": "Anderes Tier",
+    "privacyLink": "Datenschutzhinweise lesen",
+    "noBooking": "Nur Informationen · keine Buchung",
+    "nojs": "Zum Senden dieses Formulars ist JavaScript erforderlich. Falls verfügbar, können Sie WhatsApp nutzen.",
+    "required": "Mit * markierte Felder sind Pflichtfelder.",
+    "nameError": "Geben Sie Ihren Namen ein (höchstens 100 Zeichen).",
+    "emailError": "Geben Sie eine gültige E-Mail-Adresse ein (höchstens 254 Zeichen).",
+    "phoneError": "Verwenden Sie Ziffern und bei Bedarf +, Leerzeichen, Klammern oder Bindestriche (höchstens 40 Zeichen).",
+    "municipalityError": "Geben Sie eine Postleitzahl oder Gemeinde ein (höchstens 120 Zeichen).",
+    "animalError": "Wählen Sie eine Tierart.",
+    "weightError": "Geben Sie ein Gewicht über 0 bis 2000 kg mit höchstens zwei Dezimalstellen ein.",
+    "preferredLanguageError": "Wählen Sie eine der vier Kontaktsprachen.",
+    "messageError": "Geben Sie Ihre Frage ein (höchstens 3000 Zeichen)."
+  },
+  "pages": {
+    "home": {
+      "title": "Tierkremation in der Schweiz",
+      "description": "Einfühlsame, unabhängige Informationen zum Abschied von Ihrem Tier: Möglichkeiten, Kosten, Ablauf und wichtige Fragen.",
+      "sections": [
+        {
+          "heading": "Raum für Ihren nächsten Schritt",
+          "body": "Nach dem Verlust eines Tieres können praktische Entscheidungen schwerfallen. Informieren Sie sich in Ihrem Tempo über Einzel- und Sammelkremation. Lassen Sie konkrete Leistungen anschliessend schriftlich von einem Anbieter bestätigen."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "overview": {
+      "title": "Tierkremation verstehen",
+      "description": "Was Tierkremation bedeutet, wie Sie einen Anbieter auswählen und welche Fragen zur Ascherückgabe wichtig sind.",
+      "sections": [
+        {
+          "heading": "Was bei einer Kremation geschieht",
+          "body": "Ein spezialisierter Anbieter kremiert den Tierkörper. Organisation, Identifikation und Ascherückgabe hängen von Kremationsart und Anbieter ab. Lassen Sie sich das Vorgehen vor einer Zusage schriftlich erklären."
+        },
+        {
+          "heading": "Einen Anbieter auswählen",
+          "body": "Klären Sie, wer die Kremation durchführt, wie Ihr Tier identifiziert wird und welche Leistungen enthalten sind. Fragen Sie auch, ob der Transport durch den Anbieter oder eine andere Organisation erfolgt."
+        },
+        {
+          "heading": "Information ist keine Buchung",
+          "body": "Der Besuch dieser Website oder eine Informationsanfrage organisiert weder eine Abholung noch einen Kremationstermin. Ein separater Anbieter muss jede Dienstleistung direkt mit Ihnen bestätigen."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "dog": {
+      "title": "Einen Hund kremieren lassen",
+      "description": "Fragen zur Hundekremation: Gewicht, Transport, Identifikation und Rückgabe der Asche.",
+      "sections": [
+        {
+          "heading": "Den Abschied organisieren",
+          "body": "Nennen Sie dem Anbieter das ungefähre Gewicht Ihres Hundes und den aktuellen Aufenthaltsort, etwa eine Tierarztpraxis. Lassen Sie Möglichkeiten und Grenzen der Übernahme vorab bestätigen."
+        },
+        {
+          "heading": "Gewicht und Transport",
+          "body": "Fragen Sie, wie Gewichtsklassen den Preis beeinflussen und wie das endgültige Gewicht festgestellt wird. Klären Sie bei einem grossen Hund Hilfsmittel und Unterstützung. Eine Abholung zu Hause ist nicht selbstverständlich."
+        },
+        {
+          "heading": "Die Asche Ihres Hundes",
+          "body": "Wenn Sie die Asche zurückerhalten möchten, besprechen Sie eine Einzelkremation. Lassen Sie sich die lückenlose Identifikation erklären und klären Sie Urne, Rückgabe und Zeitrahmen direkt mit dem Anbieter."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "cat": {
+      "title": "Eine Katze kremieren lassen",
+      "description": "Orientierung zur Katzenkremation: Möglichkeiten, Identifikation, Ascherückgabe und Erinnerungsstücke.",
+      "sections": [
+        {
+          "heading": "Die nächsten Schritte für Ihre Katze",
+          "body": "Ihre Tierarztpraxis kann Ihnen möglicherweise lokale Möglichkeiten erklären. Sie können auch direkt einen Anbieter kontaktieren. Fragen Sie, wer Ihre Katze übernimmt, wo die Kremation stattfindet und welche Unterlagen nötig sind."
+        },
+        {
+          "heading": "Die Kremationsart wählen",
+          "body": "Für die Rückgabe der Asche besprechen Sie eine Einzelkremation. Bei einer Sammelkremation lässt sich die Asche nicht für jedes Tier trennen. Lassen Sie sich das genaue Verfahren bestätigen."
+        },
+        {
+          "heading": "Erinnerungsstücke vor der Übergabe",
+          "body": "Wenn Sie einen Pfotenabdruck oder eine Fellsträhne wünschen, fragen Sie vorher danach. Solche Möglichkeiten hängen vom Anbieter ab, können zusätzlich kosten und sind nicht automatisch enthalten."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "types": {
+      "title": "Einzel- oder Sammelkremation",
+      "description": "Unterschiede zwischen Einzelkremation und Sammelkremation: Ascherückgabe, Identifikation und Bestätigung.",
+      "sections": [
+        {
+          "heading": "Einzelkremation",
+          "body": "Ihr Tier wird separat kremiert. Diese Möglichkeit wird in der Regel gewählt, wenn Sie die Asche zurückerhalten möchten. Fragen Sie, ob Ihr Tier allein in der Kammer ist und wie die Identität bis zur Rückgabe gesichert wird."
+        },
+        {
+          "heading": "Sammelkremation",
+          "body": "Mehrere Tiere werden gemeinsam kremiert. Ihre Asche lässt sich nicht für eine individuelle Rückgabe trennen. Fragen Sie nach dem Verbleib der gemeinsamen Asche und einem allfälligen Erinnerungsort."
+        },
+        {
+          "heading": "Wünsche schriftlich festhalten",
+          "body": "Halten Sie Kremationsart und gewünschte Ascherückgabe vor der Übergabe fest. Lassen Sie Identifikation, Behälter und beteiligte Dritte bestätigen. Keine dieser Entscheidungen ist ein Mass für die Liebe zu Ihrem Tier."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "costs": {
+      "title": "Was beeinflusst die Kosten?",
+      "description": "Welche Bestandteile den Preis einer Tierkremation beeinflussen und wie Sie Angebote sinnvoll vergleichen.",
+      "sections": [
+        {
+          "heading": "Einen vollständigen Preis erfragen",
+          "body": "Bitten Sie vor einer Zusage um einen schriftlichen Gesamtpreis mit Steuern und allen voraussichtlichen Gebühren. Diese Website verkauft keine Kremationen und hat keine eigenen Preise."
+        },
+        {
+          "heading": "Die wichtigsten Bestandteile",
+          "body": "Gewicht und Kremationsart beeinflussen häufig den Grundpreis. Abholort, Entfernung, Abend- oder Wochenendtermine, Urne, Gravur, Lieferung und Erinnerungsstücke können hinzukommen. Fragen Sie, was enthalten und was optional ist."
+        },
+        {
+          "heading": "Vergleichbare Leistungen vergleichen",
+          "body": "Prüfen Sie Hin- und Rücktransport, Aschebehälter und Steuern. Klären Sie, wie Änderungen vereinbart werden und ob sich der Preis nach dem Wiegen ändern kann. Wir veröffentlichen keine unbelegten Preiszahlen."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "process": {
+      "title": "So läuft eine Tierkremation ab",
+      "description": "Die üblichen Schritte von der Absprache über Übergabe und Identifikation bis zur möglichen Ascherückgabe.",
+      "sections": [
+        {
+          "heading": "1. Wünsche besprechen",
+          "body": "Kontaktieren Sie einen Anbieter oder Ihre Tierarztpraxis. Nennen Sie Tierart, ungefähres Gewicht und Aufenthaltsort. Besprechen Sie Einzel- oder Sammelkremation und verlangen Sie eine vollständige Kostenübersicht."
+        },
+        {
+          "heading": "2. Übergabe und Identität klären",
+          "body": "Vereinbaren Sie Abholung oder Anlieferung direkt mit dem Anbieter. Fragen Sie nach Kennzeichnung und Nachverfolgung, auch zwischen Organisationen. Klären Sie die Verantwortung für jeden Schritt."
+        },
+        {
+          "heading": "3. Kremation und Erinnerung",
+          "body": "Der Anbieter führt die vereinbarte Kremation durch. Bei einer Einzelkremation klären Sie Form und Zeitpunkt der Ascherückgabe. Anwesenheit, Abschiedsfeiern und Erinnerungsstücke sind nicht überall möglich."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "transport": {
+      "title": "Abholung und Transport: wichtige Fragen",
+      "description": "Was Sie zu Abholgebiet, Übergabe, Zuständigkeit, Transportkosten und lokalen Vorgaben fragen sollten.",
+      "sections": [
+        {
+          "heading": "Eine Abholung nicht voraussetzen",
+          "body": "Fragen Sie, ob eine Abholung in Ihrer Gemeinde oder Tierarztpraxis möglich ist, wer den Transport übernimmt und welche Zuschläge entstehen. Diese Website bestätigt kein Abholgebiet."
+        },
+        {
+          "heading": "Die Übergabe vorbereiten",
+          "body": "Fragen Sie nach Vorbereitung und Unterlagen. Bestätigen Sie Termin, übernehmende Person und Identifikationsnummer. Praktische Hinweise zum Umgang mit dem Tier erhalten Sie beim Anbieter oder Ihrer Tierarztpraxis."
+        },
+        {
+          "heading": "Lokale Vorgaben prüfen",
+          "body": "In der Schweiz gelten nationale Regeln mit kantonaler und kommunaler Umsetzung. Fragen Sie beim kantonalen Veterinäramt oder Ihrer Gemeinde nach. Eine Sammelstelle ist nicht automatisch ein Kremationsanbieter. Die Luzerner Quelle unten beschreibt diesen Kanton, keinen schweizweiten Dienst."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "urns": {
+      "title": "Urnen und Erinnerung",
+      "description": "Möglichkeiten für Urnen und persönliche Erinnerungen sowie Fragen zu Eignung, Kosten und örtlichen Bewilligungen.",
+      "sections": [
+        {
+          "heading": "Ein passender Behälter",
+          "body": "Fragen Sie, welcher Behälter bei einer Ascherückgabe enthalten ist. Urnen unterscheiden sich in Material, Grösse, Verschluss und Eignung für drinnen oder draussen. Lassen Sie Fassungsvermögen und Gravurkosten bestätigen."
+        },
+        {
+          "heading": "Persönlich erinnern",
+          "body": "Ein Foto, ein Brief oder ein kleiner Ort zu Hause können wichtig sein. Pfotenabdrücke, Schmuck und Fellsträhnen sind optionale Angebote, die vorher geklärt werden müssen. Erinnerung setzt keinen Kauf voraus."
+        },
+        {
+          "heading": "Vor Verstreuen oder Beisetzung",
+          "body": "Gehen Sie nicht davon aus, dass Sie Asche an öffentlichen Orten oder auf fremdem Grund verstreuen oder eine Urne beisetzen dürfen. Fragen Sie die Grundeigentümerschaft und die zuständige Gemeinde oder den Kanton."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "description": "Antworten zu Ascherückgabe, Anwesenheit, Kosten, Abholung und zur Rolle dieser Informationswebsite.",
+      "sections": [
+        {
+          "heading": "Erhalte ich die Asche meines Tieres zurück?",
+          "body": "Besprechen Sie dafür eine Einzelkremation. Lassen Sie Trennung, Identifikation und Rückgabe schriftlich bestätigen. Gemeinschaftliche Asche lässt sich nicht individuell trennen."
+        },
+        {
+          "heading": "Darf ich bei der Kremation dabei sein?",
+          "body": "Manche Anbieter ermöglichen Anwesenheit oder einen Abschiedsraum, andere nicht. Fragen Sie direkt nach Terminen und Zusatzkosten. Diese Website betreibt keine solche Einrichtung."
+        },
+        {
+          "heading": "Können Sie mein Tier abholen oder einen Preis nennen?",
+          "body": "Wir haben weder bestätigte Abholgebiete noch eigene Preise. Ein Anbieter muss Ort, Verfügbarkeit und Angebot bestätigen. Die Ratgeber bereiten Sie darauf vor."
+        },
+        {
+          "heading": "Ist eine Anfrage eine Buchung?",
+          "body": "Nein. Eine Informationsanfrage ist kein Kremationsauftrag und keine bestätigte Abholung. Der Anbieter muss seine Bedingungen direkt mit Ihnen vereinbaren."
+        },
+        {
+          "heading": "Was tun, wenn mein Tier noch lebt und krank ist?",
+          "body": "Wenden Sie sich zur Untersuchung und Behandlung an eine Tierarztpraxis. Diese Website kann keine Symptome beurteilen und keine medizinische Beratung leisten."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "about": {
+      "title": "Über Swiss Pet Cremation",
+      "description": "Unsere unabhängige Informations- und Vermittlungsrolle und die Abgrenzung zum ausführenden Anbieter.",
+      "sections": [
+        {
+          "heading": "Unser Zweck",
+          "body": "Wir helfen Menschen in der Schweiz, Tierkremation zu verstehen und Fragen vorzubereiten. Wir erklären Möglichkeiten verständlich und ohne Entscheidungsdruck."
+        },
+        {
+          "heading": "Unsere Rolle und Grenzen",
+          "body": "Diese unabhängige Informations- und Vermittlungswebsite ist weder Tierkrematorium noch Tierarztpraxis. Es bestehen keine bestätigten Kremationspartnerschaften. Eine künftige Vermittlung würde Anbieter und Datenweitergabe erklären."
+        },
+        {
+          "heading": "Wer führt die Dienstleistung aus?",
+          "body": "Ein separater Anbieter verantwortet vereinbarten Transport, Kremation und Ascherückgabe auf Grundlage seines Vertrags. Hier werden keine Buchungen angenommen. Angaben zur Betreiberschaft und Kontakt werden vor Freischaltung von Online-Anfragen veröffentlicht."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "contact": {
+      "title": "Informationen anfragen",
+      "description": "Eine allgemeine Informationsanfrage zur Tierkremation vorbereiten: keine Buchung und kein tierärztlicher Notfalldienst.",
+      "sections": [
+        {
+          "heading": "Wenige Angaben reichen",
+          "body": "Sobald Online-Anfragen verfügbar sind, können Sie Gemeinde, Tierart und Ihre Fragen mitteilen. Eine vollständige Wohnadresse ist dafür nicht nötig."
+        },
+        {
+          "heading": "Für konkrete, dringende Absprachen",
+          "body": "Wenden Sie sich direkt an einen Kremationsanbieter oder Ihre Tierarztpraxis. Für diese Website sind keine Öffnungszeiten, Antwortfristen oder Abholleistungen bestätigt."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "privacy": {
+      "title": "Datenschutz",
+      "description": "Informationen zum aktuellen Datenschutzstatus dieser unabhängigen Informationswebsite.",
+      "sections": [
+        {
+          "heading": "Aktueller Anfragestatus",
+          "body": "Online-Anfragen sind nicht verfügbar. Diese Website nimmt keine Formulareingaben entgegen. Optionale Kontaktkanäle werden nur angezeigt, wenn sie konfiguriert sind."
+        },
+        {
+          "heading": "Ihre Privatsphäre",
+          "body": "Die vollständigen Datenschutzhinweise werden vor Freischaltung von Anfragen vorbereitet. Übermitteln Sie hier keine persönlichen Angaben, solange Online-Anfragen nicht verfügbar sind."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "legal": {
+      "title": "Impressum",
+      "description": "Rechtliche Informationen zu Swiss Pet Cremation als unabhängiger Informationswebsite.",
+      "sections": [
+        {
+          "heading": "Status der Website",
+          "body": "Swiss Pet Cremation ist weder Tierkrematorium noch Tierarztpraxis und nimmt keine Kremationsbuchungen an."
+        },
+        {
+          "heading": "Betreiberangaben",
+          "body": "Das Impressum wird vor Freischaltung von Online-Anfragen vorbereitet. Diese Website stellt weder eine Anbieterpartnerschaft noch einen eigenen physischen Dienstleistungsstandort dar."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "description": "Bedingungen für Informationen zur Tierkremation und Hinweise zu separaten Anbieterverträgen.",
+      "sections": [
+        {
+          "heading": "Allgemeine Informationen",
+          "body": "Die Ratgeber helfen bei der Vorbereitung von Fragen. Sie sind keine medizinische Beratung, kein verbindlicher Kostenvoranschlag und kein Kremationsangebot. Verfahren und lokale Vorgaben können abweichen."
+        },
+        {
+          "heading": "Separater Anbietervertrag",
+          "body": "Eine Anfrage ist keine Buchung. Kremation und Transport müssen direkt mit dem benannten Anbieter zu dessen Bedingungen vereinbart werden."
+        },
+        {
+          "heading": "Aktueller Stand",
+          "body": "Diese Bedingungen werden vor Freischaltung von Online-Anfragen zur Prüfung vorbereitet."
+        }
+      ],
+      "reviewed": "2026-12-05"
+    }
+  }
+}

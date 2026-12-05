@@ -1,0 +1,76 @@
+import serverChromium from "@sparticuz/chromium";
+import { chromium } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { writeFileSync, mkdirSync } from "node:fs";
+import assert from "node:assert/strict";
+const base = process.env.TEST_ORIGIN || "http://127.0.0.1:3000";
+mkdirSync("test-results", { recursive: true });
+const browser = await chromium.launch({
+  headless: true,
+  executablePath:
+    process.env.CHROMIUM_PATH || (await serverChromium.executablePath()),
+  args: serverChromium.args,
+});
+const checks = [];
+for (const viewport of [
+  { width: 1440, height: 1000 },
+  { width: 390, height: 844 },
+  { width: 320, height: 740 },
+]) {
+  const context = await browser.newContext({ viewport });
+  const page = await context.newPage();
+  for (const path of ["/en/", "/de/", "/fr/contact/", "/it/costi/"]) {
+    const errors = [];
+    page.on("pageerror", (err) => errors.push(err.message));
+    await page.goto(base + path);
+    await page.waitForLoadState("networkidle");
+    assert.ok(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+      `${path} overflow ${viewport.width}`,
+    );
+    assert.deepEqual(errors, [], `${path} JS errors`);
+    const axe = await new AxeBuilder({ page })
+      .withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"])
+      .analyze();
+    assert.deepEqual(
+      axe.violations.map((v) => ({
+        id: v.id,
+        help: v.help,
+        nodes: v.nodes.map((n) => n.target),
+      })),
+      [],
+      `${path} axe ${viewport.width}`,
+    );
+    if (path === "/en/")
+      await page.screenshot({
+        path: `test-results/home-${viewport.width}.png`,
+        fullPage: true,
+      });
+    checks.push(
+      `${viewport.width}px ${path}: no horizontal overflow, no page JS errors, no automated WCAG AA violations`,
+    );
+  }
+  await context.close();
+}
+const nojs = await browser.newContext({
+  javaScriptEnabled: false,
+  viewport: { width: 390, height: 844 },
+});
+const page = await nojs.newPage();
+await page.goto(base + "/de/hund-kremieren/");
+assert.ok(await page.locator("h1").textContent());
+await page.getByRole("link", { name: "Français", exact: true }).click();
+assert.ok(page.url().endsWith("/fr/cremation-chien/"));
+assert.equal(await page.locator("html").getAttribute("lang"), "fr");
+checks.push(
+  "JavaScript disabled: German dog guide renders and language link reaches equivalent French guide with lang=fr.",
+);
+await nojs.close();
+await browser.close();
+writeFileSync(
+  "docs/browser-results.md",
+  `# Browser checks\n\nChecked ${new Date().toISOString()} against the local production build in headless Chromium.\n\n${checks.map((s) => "- " + s).join("\n")}\n\nScreenshots are local test artifacts in test-results/. Automated accessibility checks do not establish full WCAG compliance. Human screen-reader, mobile-device and production field-performance checks remain pending. Disabled configuration exposes no form or floating WhatsApp; configured fixture mode is checked separately in configured-browser-results.md.\n`,
+);
+console.log(checks.join("\n"));
