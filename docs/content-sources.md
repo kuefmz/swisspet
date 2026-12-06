@@ -41,3 +41,7 @@ Photographs downloaded 2026-12-06 from Unsplash and self-hosted as compressed We
 The root now presents a full English homepage with a compact four-language header selector, replacing the large language-choice cards at the owner’s request. Equivalent language links, x-default root, canonical pages and no automatic redirect are retained. The root and English homepage share useful homepage content; no extra doorway pages are introduced.
 
 Search/answer visibility uses a sourced first-steps article, concise visible answers, Article/Breadcrumb structured data, internal links and updated sitemap/llms.txt. No instructions attempt to manipulate AI recommendations. Neither rankings nor citations can be promised.
+
+## Plain-language editing pass — 2026-12-06
+
+Removed paired promotional slogans, decorative numbered navigation, boxed option cards and the repeated bottom contact section. The homepage now compares only the two cremation types; remembrance has its own photographic section. Short first-step summaries link to the complete sourced guide. Copy in all four languages uses direct questions and practical explanations rather than invented personal stories, credentials or testimonials. The phone is displayed with Swiss spacing while the tel destination remains unchanged. No new factual business claims or legal advice were introduced.

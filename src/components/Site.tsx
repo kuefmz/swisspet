@@ -27,7 +27,7 @@ export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
             </span>
             Swiss Pet
             <br />
-            Cremation<span className="brand-country">CH</span>
+            Cremation
           </a>
           <nav aria-label={u.guides}>
             <a href={pathFor(l, "firstSteps")}>{u.firstLink}</a>
@@ -39,7 +39,13 @@ export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
             href={`tel:${business.phone}`}
             data-event="click_to_call"
           >
-            {u.call} <span>{business.phone}</span>
+            {u.call}{" "}
+            <span>
+              {business.phone.replace(
+                /^\+41(\d{2})(\d{3})(\d{2})(\d{2})$/,
+                "+41 $1 $2 $3 $4",
+              )}
+            </span>
           </a>
           <a className="button small" href={pathFor(l, "contact")}>
             {u.contact}
@@ -111,7 +117,11 @@ export function Call({ locale: l }: { locale: Locale }) {
       data-event="click_to_call"
       href={`tel:${business.phone}`}
     >
-      {content[l].ui.call} {business.phone}
+      {content[l].ui.call}{" "}
+      {business.phone.replace(
+        /^\+41(\d{2})(\d{3})(\d{2})(\d{2})$/,
+        "+41 $1 $2 $3 $4",
+      )}
     </a>
   );
 }

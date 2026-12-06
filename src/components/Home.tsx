@@ -12,7 +12,7 @@ export default function Home({ l }: { l: Locale }) {
           <p className="eyebrow">{u.eyebrow}</p>
           <h1>
             {u.hero.split("\n").map((line, i) => (
-              <span key={line} className={i ? "hero-emphasis" : undefined}>
+              <span key={line} className={i ? "hero-second-line" : undefined}>
                 {line}
               </span>
             ))}
@@ -50,11 +50,8 @@ export default function Home({ l }: { l: Locale }) {
               ["types", u.quickOptions],
               ["contact", u.quickContact],
             ] as const
-          ).map(([id, label], i) => (
+          ).map(([id, label]) => (
             <a href={pathFor(l, id)} key={id}>
-              <span className="start-index" aria-hidden="true">
-                0{i + 1}
-              </span>
               <span>{label}</span>
               <Arrow />
             </a>
@@ -81,7 +78,7 @@ export default function Home({ l }: { l: Locale }) {
               <span aria-hidden="true">{i + 1}</span>
               <div>
                 <h3>{s.heading}</h3>
-                <p>{s.body}</p>
+                <p>{u.firstSummary[i]}</p>
               </div>
             </li>
           ))}
@@ -93,15 +90,9 @@ export default function Home({ l }: { l: Locale }) {
           <p>{u.optionsIntro}</p>
         </div>
         <div className="personal-options">
-          {c.pages.types.sections.slice(0, 2).map((s, i) => (
+          {c.pages.types.sections.slice(0, 2).map((s) => (
             <article key={s.heading}>
-              <p className="option-number" aria-hidden="true">
-                0{i + 1}
-              </p>
               <h3>{s.heading}</h3>
-              <p className="choice-tag">
-                {i === 0 ? u.ashesTag : u.communalTag}
-              </p>
               <p>{s.body}</p>
               <a href={pathFor(l, "types")} className="text-link">
                 {u.more}
@@ -109,18 +100,6 @@ export default function Home({ l }: { l: Locale }) {
               </a>
             </article>
           ))}
-          <article>
-            <p className="option-number" aria-hidden="true">
-              03
-            </p>
-            <h3>{u.remembrance}</h3>
-            <p className="choice-tag">{u.keepsakeTag}</p>
-            <p>{u.remembranceBody}</p>
-            <a href={pathFor(l, "urns")} className="text-link">
-              {u.rememberLink}
-              <Arrow />
-            </a>
-          </article>
         </div>
         <nav className="animal-links" aria-label={u.guides}>
           {(["dog", "cat", "transport"] as const).map((id) => (
@@ -142,27 +121,12 @@ export default function Home({ l }: { l: Locale }) {
           />
         </figure>
         <div>
-          <p className="eyebrow">Swiss Pet Cremation</p>
           <h2>{u.rememberTitle}</h2>
           <p>{u.rememberBody}</p>
           <a className="text-link" href={pathFor(l, "urns")}>
             {u.rememberLink}
             <Arrow />
           </a>
-        </div>
-      </section>
-      <section className="human-contact section">
-        <div>
-          <p className="eyebrow">Swiss Pet Cremation</p>
-          <h2>{u.aboutHelpTitle}</h2>
-          <p>{u.aboutHelpBody}</p>
-          <p className="human-note">{u.aboutHelpNote}</p>
-        </div>
-        <div className="direct-contact">
-          <p>{u.contact}</p>
-          <Call locale={l} />
-          <WhatsApp locale={l} />
-          <span>{u.noBooking}</span>
         </div>
       </section>
       <section className="personal-cost section">
@@ -196,20 +160,18 @@ export default function Home({ l }: { l: Locale }) {
           ))}
         </div>
       </section>
-      <section className="personal-contact" id="contact">
-        <div className="contact-inner">
-          <p className="eyebrow">Swiss Pet Cremation</p>
-          <h2>{u.contactTitle}</h2>
-          <p>{u.contactBody}</p>
-          <div className="actions">
-            <WhatsApp locale={l} />
-            <Call locale={l} />
-            <a className="text-link" href={pathFor(l, "contact")}>
-              {u.contact}
-              <Arrow />
-            </a>
-          </div>
-          <p className="contact-role">{u.role}</p>
+
+      <section className="human-contact section">
+        <div>
+          <h2>{u.aboutHelpTitle}</h2>
+          <p>{u.aboutHelpBody}</p>
+          <p className="human-note">{u.aboutHelpNote}</p>
+        </div>
+        <div className="direct-contact">
+          <p>{u.contact}</p>
+          <Call locale={l} />
+          <WhatsApp locale={l} />
+          <span>{u.noBooking}</span>
         </div>
       </section>
     </>
