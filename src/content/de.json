@@ -10,8 +10,8 @@
     "reviewed": "Inhalt geprüft",
     "sources": "Quellen",
     "independent": "Unabhängige Informationen für die Schweiz",
-    "hero": "Sie waren Familie.\nIhr Abschied zählt.",
-    "intro": "Die vertrauten Schritte. Der Platz neben Ihnen auf dem Sofa. Wenn ein Tier stirbt, fehlt so vieles. Und ausgerechnet dann stehen Entscheidungen an. Hier finden Sie einen ruhigen Anfang — mit verständlichen Informationen und ohne Druck.",
+    "hero": "Ein Abschied mit Liebe.\nEin nächster Schritt mit Klarheit.",
+    "intro": "Ihr Tier gehörte zu Ihrem Alltag. Wenn der Abschied bevorsteht, helfen wir Ihnen, die Möglichkeiten zu verstehen: Einzel- oder Sammelkremation, die Rückgabe der Asche und die Fragen an einen Anbieter. Rufen Sie an oder schreiben Sie auf WhatsApp.",
     "role": "Swiss Pet Cremation ist eine unabhängige Informations- und Vermittlungswebsite. Wir betreiben weder ein Tierkrematorium noch eine Tierarztpraxis. Eine allfällige Kremation übernimmt ein separater Anbieter auf Grundlage seiner eigenen Vereinbarung.",
     "unavailable": "Das Onlineformular ist noch nicht verfügbar. Für Ihre Fragen können Sie anrufen oder WhatsApp öffnen. Dadurch wird keine Abholung oder Kremation gebucht.",
     "options": "Die Möglichkeiten verstehen, bevor Sie entscheiden",
@@ -57,8 +57,8 @@
     "preferredLanguageError": "Wählen Sie eine der vier Kontaktsprachen.",
     "messageError": "Geben Sie Ihre Frage ein (höchstens 3000 Zeichen).",
     "call": "Anrufen",
-    "eyebrow": "Für die Liebe, die bleibt",
-    "note": "Sie müssen nicht schon alles wissen, bevor Sie sich melden.",
+    "eyebrow": "Informationen zur Tierkremation · Schweiz",
+    "note": "Auch eine persönliche Frage ist willkommen. Ohne Buchung oder Verpflichtung.",
     "firstTitle": "Mein Tier ist gestorben. Was soll ich jetzt tun?",
     "firstLink": "Die ersten Schritte nachlesen",
     "rememberTitle": "Raum für die kleinen, unvergesslichen Dinge.",
@@ -80,7 +80,22 @@
       "Urnen und Erinnerung",
       "Abholung und Transport"
     ],
-    "interestError": "Wählen Sie eines der aufgeführten Themen."
+    "interestError": "Wählen Sie eines der aufgeführten Themen.",
+    "analyticsTitle": "Was ist für Sie hilfreich?",
+    "analyticsNotice": "Mit Ihrer Erlaubnis misst Google Analytics Seitenbesuche und Klicks auf Kontaktbuttons. Angaben aus Anfragen werden nicht übermittelt. Sie können ablehnen und die ganze Website nutzen.",
+    "analyticsAccept": "Analyse erlauben",
+    "analyticsDecline": "Nein danke",
+    "analyticsSettings": "Analyse-Einstellungen",
+    "quickTitle": "Was brauchen Sie gerade?",
+    "quickFirst": "Mein Tier ist gerade gestorben",
+    "quickOptions": "Ich möchte Kremationsarten vergleichen",
+    "quickContact": "Ich möchte meine Fragen besprechen",
+    "aboutHelpTitle": "Ein persönliches Gespräch. Verständliche Informationen.",
+    "aboutHelpBody": "Sie erreichen Swiss Pet Cremation direkt unter der folgenden Nummer. Erzählen Sie, was passiert ist und was Sie wissen möchten. Sie müssen weder eine Urne auswählen noch die richtigen Fachbegriffe kennen, bevor Sie fragen.",
+    "aboutHelpNote": "Wir informieren unabhängig. Verfügbarkeit, Vereinbarungen und Preise muss ein separater Kremationsanbieter bestätigen.",
+    "ashesTag": "Fragen zur Rückgabe der Asche",
+    "communalTag": "Keine individuelle Ascherückgabe",
+    "keepsakeTag": "Persönlich und freiwillig, in Ihrem Tempo"
   },
   "pages": {
     "home": {
@@ -324,8 +339,8 @@
           "body": "WhatsApp ist ein freiwilliger externer Kontaktkanal. Der Link öffnet WhatsApp, einen Dienst von Meta, für den dessen Datenschutzhinweise gelten. Die vorbereitete Nachricht enthält keine Angaben aus dem Formular dieser Website. Ein Klick versendet keine Nachricht und erstellt keinen Eintrag in Google Sheets. Anrufe erfolgen über Ihren Telefondienst."
         },
         {
-          "heading": "Google Tag Manager",
-          "body": "Diese Website lädt Google Tag Manager, einen Dienst von Google zur Verwaltung von Website-Tags. Beim Laden des Containers werden technische Verbindungsinformationen an Google übermittelt. Der Einwilligungsstatus für Analyse- und Werbespeicherung wird zunächst auf abgelehnt gesetzt. Weitere Datenbearbeitungen hängen von den veröffentlichten Tags und Einwilligungseinstellungen im Container ab. Die Website übergibt keine Namen, E-Mail-Adressen, Telefonnummern oder Nachrichten aus Anfragen an ihre Datenschicht. Die vollständigen betreiberspezifischen Datenschutzhinweise und die Container-Konfiguration müssen noch geprüft werden."
+          "heading": "Google Analytics 4",
+          "body": "Mit Ihrer Erlaubnis misst Google Analytics 4 (G-Y7GZDGN37D), ein Dienst von Google, Seitenbesuche und Kontaktaktionen. Übermittelt werden technische Verbindungsdaten, eine Seitenadresse ohne URL-Parameter, Sprache und Ereignisnamen. Diese Website sendet keine Anfrageinhalte, Namen, Telefonnummern, E-Mail-Adressen oder vollständigen Verweisadressen. Analyse-Cookies werden erst nach Zustimmung erlaubt. Ihre Wahl wird 180 Tage im Browser gespeichert und kann über Analyse-Einstellungen geändert werden. Werbesignale sind deaktiviert. Der bisherige Tag-Manager-Container wird bei direkt konfiguriertem Analytics nicht geladen. Angaben zum Betreiber, zur Google-Verarbeitung und zu Auslandübermittlungen müssen noch vervollständigt werden."
         }
       ],
       "reviewed": "2026-12-06"

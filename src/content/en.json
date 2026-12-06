@@ -10,8 +10,8 @@
     "reviewed": "Content checked",
     "sources": "Sources",
     "independent": "Independent information for Switzerland",
-    "hero": "They were family.\nTheir goodbye matters.",
-    "intro": "The familiar footsteps. The place beside you on the sofa. When a companion dies, there is so much to miss — and practical decisions that can feel too much. Start here, with a little clarity and no pressure.",
+    "hero": "A thoughtful goodbye.\nA clear next step.",
+    "intro": "Your pet was part of your everyday life. If you are facing a goodbye, we can help you understand the choices — individual or communal cremation, returning ashes and the questions to ask. Call or write on WhatsApp to begin.",
     "role": "Swiss Pet Cremation is an independent information and referral website. We do not operate a crematorium or veterinary practice. Any cremation is carried out by a separate provider under its own agreement.",
     "unavailable": "The online form is not available yet. You can call or open WhatsApp to ask a question. No collection or cremation is booked by contacting this website.",
     "options": "Understand the choices before you decide",
@@ -57,8 +57,8 @@
     "preferredLanguageError": "Choose one of the four contact languages.",
     "messageError": "Enter your question (up to 3000 characters).",
     "call": "Call",
-    "eyebrow": "For the love that stays",
-    "note": "You do not need to have all the answers before getting in touch.",
+    "eyebrow": "Pet cremation information · Switzerland",
+    "note": "A personal question is welcome. No booking or commitment.",
     "firstTitle": "My pet has died. What do I do now?",
     "firstLink": "Read the first-steps guide",
     "rememberTitle": "A place for the little things you remember.",
@@ -80,7 +80,22 @@
       "Urns and remembrance",
       "Collection and transport"
     ],
-    "interestError": "Choose one of the listed topics."
+    "interestError": "Choose one of the listed topics.",
+    "analyticsTitle": "Help us understand what’s useful",
+    "analyticsNotice": "With your permission, Google Analytics measures page visits and contact-button clicks. Enquiry details are not sent. You can decline and still use the whole website.",
+    "analyticsAccept": "Allow analytics",
+    "analyticsDecline": "No thanks",
+    "analyticsSettings": "Analytics preferences",
+    "quickTitle": "Where would you like to start?",
+    "quickFirst": "My pet has just died",
+    "quickOptions": "I want to compare cremation options",
+    "quickContact": "I would like to talk about my questions",
+    "aboutHelpTitle": "A real conversation. Clear information.",
+    "aboutHelpBody": "You can reach Swiss Pet Cremation directly on the number below. Tell us what has happened and what you would like to understand. You do not need to choose an urn or know the right terminology before asking.",
+    "aboutHelpNote": "We provide independent information. A separate cremation provider must confirm availability, arrangements and prices.",
+    "ashesTag": "Ask about returning the ashes",
+    "communalTag": "No individual return of ashes",
+    "keepsakeTag": "Personal, optional, at your own pace"
   },
   "pages": {
     "home": {
@@ -324,8 +339,8 @@
           "body": "WhatsApp is an optional external contact channel. Following its link opens WhatsApp, a Meta service, where its privacy terms apply. The prefilled message contains no information entered in this website’s form. A click does not send a message or create a lead in Google Sheets. Calls are handled by your telephone service."
         },
         {
-          "heading": "Google Tag Manager",
-          "body": "This website loads Google Tag Manager, a Google service for managing website tags. Loading the container sends technical connection information to Google. Analytics and advertising storage consent is initially set to denied. Any further processing depends on the tags and consent settings published in the container. The website does not add enquiry names, email addresses, telephone numbers or messages to its data layer. The full operator-specific privacy information and container configuration still require review."
+          "heading": "Google Analytics 4",
+          "body": "With your permission, Google Analytics 4 (G-Y7GZDGN37D), provided by Google, measures visits and contact actions. It receives technical connection data, a clean page URL without query strings, language and event names. The website does not send enquiry content, names, phone numbers, email addresses or full referrer URLs. Analytics cookies are permitted only after acceptance. Your choice is saved in your browser for 180 days; change it through Analytics preferences. Advertising signals are disabled. The former Tag Manager container is not loaded while direct Analytics is configured. Google processing, international transfers and the operator-specific privacy information still require completion."
         }
       ],
       "reviewed": "2026-12-06"

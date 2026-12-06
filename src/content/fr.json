@@ -10,8 +10,8 @@
     "reviewed": "Contenu vérifié",
     "sources": "Sources",
     "independent": "Informations indépendantes pour la Suisse",
-    "hero": "Il faisait partie de la famille.\nSon départ mérite de la douceur.",
-    "intro": "Ses petits pas familiers. Sa place à côté de vous sur le canapé. Quand un animal nous quitte, tout peut manquer. Et les démarches semblent parfois de trop. Trouvez ici un premier repère, sans pression.",
+    "hero": "Un adieu tout en douceur.\nUne prochaine étape plus claire.",
+    "intro": "Votre animal partageait votre quotidien. Au moment de lui dire adieu, nous vous aidons à comprendre les possibilités : crémation individuelle ou collective, restitution des cendres et questions à poser au prestataire. Appelez ou écrivez sur WhatsApp pour commencer.",
     "role": "Swiss Pet Cremation est un site indépendant d’information et de mise en relation. Nous n’exploitons ni crématorium ni cabinet vétérinaire. Toute crémation est réalisée par un prestataire distinct, selon son propre accord.",
     "unavailable": "Le formulaire en ligne n’est pas encore disponible. Vous pouvez appeler ou ouvrir WhatsApp pour poser vos questions. Aucun transport ni aucune crémation ne sont réservés par ce contact.",
     "options": "Comprendre les possibilités avant de choisir",
@@ -57,8 +57,8 @@
     "preferredLanguageError": "Choisissez l’une des quatre langues de contact.",
     "messageError": "Indiquez votre question (3000 caractères au maximum).",
     "call": "Appeler",
-    "eyebrow": "Pour cet amour qui reste",
-    "note": "Vous pouvez nous contacter même si vous ne savez pas encore quoi demander.",
+    "eyebrow": "Informations sur la crémation animale · Suisse",
+    "note": "Une question personnelle est la bienvenue. Sans réservation ni engagement.",
     "firstTitle": "Mon animal est mort. Que faire maintenant ?",
     "firstLink": "Lire le guide des premières démarches",
     "rememberTitle": "Une place pour les petits souvenirs.",
@@ -80,7 +80,22 @@
       "Urnes et souvenirs",
       "Prise en charge et transport"
     ],
-    "interestError": "Choisissez l’un des sujets proposés."
+    "interestError": "Choisissez l’un des sujets proposés.",
+    "analyticsTitle": "Qu’est-ce qui vous est utile ?",
+    "analyticsNotice": "Avec votre accord, Google Analytics mesure les visites et les clics sur les boutons de contact. Le contenu des demandes n’est pas transmis. Vous pouvez refuser et utiliser tout le site.",
+    "analyticsAccept": "Autoriser les statistiques",
+    "analyticsDecline": "Non merci",
+    "analyticsSettings": "Préférences statistiques",
+    "quickTitle": "De quoi avez-vous besoin maintenant ?",
+    "quickFirst": "Mon animal vient de mourir",
+    "quickOptions": "Je souhaite comparer les types de crémation",
+    "quickContact": "Je souhaite parler de mes questions",
+    "aboutHelpTitle": "Un contact personnel. Des informations claires.",
+    "aboutHelpBody": "Vous pouvez joindre Swiss Pet Cremation directement au numéro ci-dessous. Expliquez ce qui s’est passé et ce que vous souhaitez comprendre. Vous n’avez pas besoin de choisir une urne ni de connaître les termes techniques pour poser une question.",
+    "aboutHelpNote": "Nous fournissons des informations indépendantes. Un prestataire de crémation distinct doit confirmer la disponibilité, les modalités et les prix.",
+    "ashesTag": "Se renseigner sur la restitution des cendres",
+    "communalTag": "Sans restitution de cendres individuelles",
+    "keepsakeTag": "Un choix personnel, facultatif, à votre rythme"
   },
   "pages": {
     "home": {
@@ -324,8 +339,8 @@
           "body": "WhatsApp est un canal de contact externe facultatif. Le lien ouvre WhatsApp, un service de Meta soumis à ses propres règles de confidentialité. Le message préparé ne contient aucune donnée saisie dans le formulaire du site. Un clic n’envoie pas de message et ne crée aucune demande dans Google Sheets. Les appels passent par votre service téléphonique."
         },
         {
-          "heading": "Google Tag Manager",
-          "body": "Ce site charge Google Tag Manager, un service de Google permettant de gérer les balises du site. Le chargement du conteneur transmet des informations techniques de connexion à Google. Le consentement au stockage analytique et publicitaire est initialement défini comme refusé. Tout traitement supplémentaire dépend des balises et des paramètres de consentement publiés dans le conteneur. Le site n’ajoute aucun nom, adresse e-mail, numéro de téléphone ou message de demande à sa couche de données. Les informations complètes propres à l’exploitant et la configuration du conteneur doivent encore être examinées."
+          "heading": "Google Analytics 4",
+          "body": "Avec votre accord, Google Analytics 4 (G-Y7GZDGN37D), un service de Google, mesure les visites et les actions de contact. Il reçoit des données techniques de connexion, une adresse de page sans paramètres, la langue et les noms des événements. Le site ne transmet ni contenu des demandes, ni nom, téléphone, adresse e-mail ou URL de provenance complète. Les cookies statistiques ne sont autorisés qu’après acceptation. Votre choix est enregistré dans le navigateur pendant 180 jours et peut être modifié dans Préférences statistiques. Les signaux publicitaires sont désactivés. L’ancien conteneur Tag Manager n’est pas chargé lorsque Analytics est configuré directement. Les informations propres à l’exploitant, au traitement par Google et aux transferts internationaux restent à compléter."
         }
       ],
       "reviewed": "2026-12-06"

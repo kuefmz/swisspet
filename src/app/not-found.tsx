@@ -1,4 +1,3 @@
-import GoogleTagManager from "@/components/GoogleTagManager";
 export default function NotFound() {
   return (
     <html lang="en">
@@ -27,7 +26,6 @@ export default function NotFound() {
             </a>
           </nav>
         </main>
-        <GoogleTagManager />
       </body>
     </html>
   );

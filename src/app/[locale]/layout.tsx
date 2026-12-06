@@ -17,7 +17,7 @@ export default async function Layout({
     <html lang={locale}>
       <body>
         {children}
-        <GoogleTagManager />
+        <GoogleTagManager locale={locale} />
       </body>
     </html>
   );

@@ -39,8 +39,27 @@ export default function Home({ l }: { l: Locale }) {
             preload
             alt={u.dogAlt}
           />
-          <figcaption>{u.eyebrow}</figcaption>
         </figure>
+      </section>
+      <section className="start-here section" aria-labelledby="start-title">
+        <h2 id="start-title">{u.quickTitle}</h2>
+        <nav aria-label={u.quickTitle}>
+          {(
+            [
+              ["firstSteps", u.quickFirst],
+              ["types", u.quickOptions],
+              ["contact", u.quickContact],
+            ] as const
+          ).map(([id, label], i) => (
+            <a href={pathFor(l, id)} key={id}>
+              <span className="start-index" aria-hidden="true">
+                0{i + 1}
+              </span>
+              <span>{label}</span>
+              <Arrow />
+            </a>
+          ))}
+        </nav>
       </section>
       <section className="first-steps section">
         <div className="section-head">
@@ -80,6 +99,9 @@ export default function Home({ l }: { l: Locale }) {
                 0{i + 1}
               </p>
               <h3>{s.heading}</h3>
+              <p className="choice-tag">
+                {i === 0 ? u.ashesTag : u.communalTag}
+              </p>
               <p>{s.body}</p>
               <a href={pathFor(l, "types")} className="text-link">
                 {u.more}
@@ -92,6 +114,7 @@ export default function Home({ l }: { l: Locale }) {
               03
             </p>
             <h3>{u.remembrance}</h3>
+            <p className="choice-tag">{u.keepsakeTag}</p>
             <p>{u.remembranceBody}</p>
             <a href={pathFor(l, "urns")} className="text-link">
               {u.rememberLink}
@@ -126,6 +149,20 @@ export default function Home({ l }: { l: Locale }) {
             {u.rememberLink}
             <Arrow />
           </a>
+        </div>
+      </section>
+      <section className="human-contact section">
+        <div>
+          <p className="eyebrow">Swiss Pet Cremation</p>
+          <h2>{u.aboutHelpTitle}</h2>
+          <p>{u.aboutHelpBody}</p>
+          <p className="human-note">{u.aboutHelpNote}</p>
+        </div>
+        <div className="direct-contact">
+          <p>{u.contact}</p>
+          <Call locale={l} />
+          <WhatsApp locale={l} />
+          <span>{u.noBooking}</span>
         </div>
       </section>
       <section className="personal-cost section">

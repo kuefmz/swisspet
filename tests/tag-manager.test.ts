@@ -44,6 +44,8 @@ test("GTM can be disabled in code and malformed IDs cannot become scripts", () =
 });
 test("CSP permits the configured GTM host without granting arbitrary script origins", async () => {
   const old = configuration.googleTagManagerId;
+  const oldGa = configuration.googleAnalyticsId;
+  configuration.googleAnalyticsId = "";
   try {
     configuration.googleTagManagerId = "GTM-ND5MHH2S";
     const policies = await config.headers!();
@@ -62,5 +64,6 @@ test("CSP permits the configured GTM host without granting arbitrary script orig
     assert.ok(!disabled.includes("googletagmanager"));
   } finally {
     configuration.googleTagManagerId = old;
+    configuration.googleAnalyticsId = oldGa;
   }
 });

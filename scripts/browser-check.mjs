@@ -84,8 +84,47 @@ for (const viewport of [
         path: `test-results/home-${viewport.width}.png`,
         fullPage: true,
       });
+    if (path === "/en/") {
+      for (const selector of [
+        ".start-here",
+        ".personal-options",
+        ".human-contact",
+      ]) {
+        await page.locator(selector).scrollIntoViewIfNeeded();
+        await page.waitForTimeout(120);
+        const clear = await page.evaluate(() => {
+          const button = document.querySelector(".whatsapp-floating");
+          if (
+            !button ||
+            button.hidden ||
+            getComputedStyle(button).display === "none"
+          )
+            return true;
+          const a = button.getBoundingClientRect();
+          return ![
+            ...document.querySelectorAll(
+              "a:not(.whatsapp-floating),button,input,select,textarea,summary",
+            ),
+          ].some((control) => {
+            const b = control.getBoundingClientRect();
+            return (
+              b.width > 0 &&
+              b.height > 0 &&
+              a.left < b.right &&
+              a.right > b.left &&
+              a.top < b.bottom &&
+              a.bottom > b.top
+            );
+          });
+        });
+        assert.ok(
+          clear,
+          `WhatsApp does not obstruct ${selector} at ${viewport.width}px`,
+        );
+      }
+    }
     checks.push(
-      `${viewport.width}px ${path}: GTM initialised once (Google loader mocked), no horizontal overflow, no page JS errors, no automated WCAG AA violations`,
+      `${viewport.width}px ${path}: Analytics consent/loader policy checked (Google mocked), no horizontal overflow, no page JS errors, no automated WCAG AA violations`,
     );
   }
   await context.close();
