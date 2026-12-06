@@ -1,13 +1,14 @@
 # Local SEO validation
 
-Checked 2026-12-05T22:30:13.434Z. Tested production build at http://127.0.0.1:3241.
+Checked 2026-12-06T02:19:10.636Z. Tested production build at http://127.0.0.1:3224.
 
 - 60/60 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
 - 49 canonical sitemap URLs (root + 48 non-draft translated pages). Legal drafts excluded and noindex.
 - JSON-LD parses; no LocalBusiness claims.
 - Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.
-- Missing credentials: form absent and API returns 503; WhatsApp hidden.
-- robots.txt points to production sitemap.
+- Missing form credentials: form absent and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.
+- robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.
+- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 49 canonical public URLs across four languages; no draft or API links.
 
 Production DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.
 

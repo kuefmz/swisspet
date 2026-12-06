@@ -55,7 +55,8 @@
     "animalError": "Choisissez une espèce animale.",
     "weightError": "Indiquez un poids supérieur à 0 et jusqu’à 2000 kg, avec deux décimales au maximum.",
     "preferredLanguageError": "Choisissez l’une des quatre langues de contact.",
-    "messageError": "Indiquez votre question (3000 caractères au maximum)."
+    "messageError": "Indiquez votre question (3000 caractères au maximum).",
+    "call": "Appeler"
   },
   "pages": {
     "home": {
@@ -293,9 +294,13 @@
         {
           "heading": "Votre vie privée",
           "body": "Les informations complètes sont en préparation avant l’ouverture des demandes. Ne transmettez pas de données personnelles par ce site tant que les demandes sont indisponibles."
+        },
+        {
+          "heading": "Téléphone et WhatsApp",
+          "body": "WhatsApp est un canal de contact externe facultatif. Le lien ouvre WhatsApp, un service de Meta soumis à ses propres règles de confidentialité. Le message préparé ne contient aucune donnée saisie dans le formulaire du site. Un clic n’envoie pas de message et ne crée aucune demande dans Google Sheets. Les appels passent par votre service téléphonique."
         }
       ],
-      "reviewed": "2026-12-05"
+      "reviewed": "2026-12-06"
     },
     "legal": {
       "title": "Mentions légales",

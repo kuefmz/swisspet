@@ -102,6 +102,16 @@ test("Google adapter confirms append, deduplicates retries, checks auth, throttl
     },
   });
   vm.runInContext(script, context);
+  context.setupSpcTab();
+  assert.equal(
+    rows.length,
+    0,
+    "reusing a correctly prepared live tab must not append or overwrite",
+  );
+  headers[0] = "Unexpected header";
+  assert.throws(() => context.setupSpcTab(), /different headers/);
+  headers[0] = "Source";
+  assert.equal(rows.length, 0);
   function send(id: string, client = "a".repeat(64), signatureValid = true) {
     const lead = validate({
       name: "=1+1",

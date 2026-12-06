@@ -31,8 +31,17 @@ const HEADERS = [
 function setupSpcTab() {
   const p = PropertiesService.getScriptProperties(),
     ss = SpreadsheetApp.openById(p.getProperty("SPREADSHEET_ID"));
-  if (ss.getSheetByName(TAB))
-    throw new Error("Tab exists; inspect it manually. No changes made.");
+  const existing = ss.getSheetByName(TAB);
+  if (existing) {
+    if (
+      JSON.stringify(existing.getRange(1, 1, 1, 22).getValues()[0]) !==
+      JSON.stringify(HEADERS)
+    )
+      throw new Error(
+        "Existing SPC tab has different headers. No changes made.",
+      );
+    return; // A correctly prepared tab is safe to reuse; never overwrite existing rows.
+  }
   const sheet = ss.insertSheet(TAB);
   sheet.setFrozenRows(1);
   sheet.setTabColor("#193f34");

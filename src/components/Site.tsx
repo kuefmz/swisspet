@@ -96,6 +96,18 @@ export function WhatsApp({
     </a>
   );
 }
+export function Call({ locale: l }: { locale: Locale }) {
+  if (!/^\+[1-9]\d{7,14}$/.test(business.phone)) return null;
+  return (
+    <a
+      className="button secondary"
+      data-event="click_to_call"
+      href={`tel:${business.phone}`}
+    >
+      {content[l].ui.call} {business.phone}
+    </a>
+  );
+}
 export function Footer({ locale: l }: { locale: Locale }) {
   const c = content[l];
   return (
@@ -119,16 +131,11 @@ export function Footer({ locale: l }: { locale: Locale }) {
               {business.email && (
                 <a href={`mailto:${business.email}`}>{business.email}</a>
               )}
-              {/^\+[1-9]\d{7,14}$/.test(business.phone) && (
-                <>
-                  <br />
-                  <a data-event="click_to_call" href={`tel:${business.phone}`}>
-                    {business.phone}
-                  </a>
-                </>
-              )}
             </address>
           )}
+          <div className="actions">
+            <Call locale={l} />
+          </div>
         </div>
         <nav aria-label={c.ui.guides}>
           {pageIds

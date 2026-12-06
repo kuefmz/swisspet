@@ -7,15 +7,17 @@
 - [ ] Establish who can access enquiries, retention duration, deletion process, backups and exports. Review host logging.
 - [ ] Replace privacy, legal notice and terms drafts in all four languages; Swiss legal review and native translation review. The current drafts must not be approved as completed notices.
 - [ ] Set an approved privacy notice version; verify notice matches actual collection and any future sharing.
-- [ ] Supply exact Websiteli spreadsheet URL/ID, existing integration method and authorised Google account/deployment configuration. No destination was found in the repository.
+- [x] Identify the Websiteli Leads destination and existing Apps Script method; prepare the dedicated SPC tab with exact headers, freeze and colour (2026-12-06).
+- [ ] Authorise the Google Apps Script deployment and configure its URL, shared secret and confirmed destination server-side.
 - [ ] Deploy/test the new authenticated adapter against a dedicated test destination. Verify live destination read-only; add only the dedicated SPC tab after confirmation. Preserve Websiteli rows, tabs and integrations.
 - [ ] Configure trusted IP handling, access controls, hosting abuse limits, and Google quotas. Test retries/concurrency and lost-response recovery against the dedicated test sheet.
 - [ ] Enable enquiry flag only after the preceding items, rebuild, and test the visible form in every language on actual mobile and desktop devices.
 
 ## Optional contact and future service claims
 
-- [ ] Supply a verified business WhatsApp number in international format if desired. Until then all WhatsApp buttons stay hidden. Verify the four fixed prefilled messages and safe-area layout with real content.
-- [ ] Supply a real phone only if it should be public. No invented numbers, hours or response-time promise.
+- [x] Configure the owner-supplied +41772653306 for calls and WhatsApp (2026-12-06).
+- [ ] Verify the actual WhatsApp recipient and live call behaviour after deployment; check safe areas on real mobile devices.
+- [x] Use the owner-supplied public Swiss phone number without adding hours or response-time promises.
 - [ ] Establish a verified cremation partner BEFORE promising or accepting a booking. An information-only website can launch without one; it must not imply service fulfilment.
 - [ ] Confirm any coverage, fees, transport, qualifications and service terms before publishing them. No nationwide fulfilment claim is made.
 

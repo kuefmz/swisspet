@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import assert from "node:assert/strict";
 const origin = process.env.TEST_ORIGIN || "http://localhost:3000";
 const routes = JSON.parse(readFileSync("src/content/routes.json", "utf8"));
+const contact = JSON.parse(readFileSync("src/content/business.json", "utf8"));
 let count = 0;
 const titles = new Set(),
   descriptions = new Set();
@@ -49,7 +50,21 @@ for (const [l, pages] of Object.entries(routes))
         `hrefLang="x-default" href="https://swisspetcremation.ch${xdefault}"`,
       ),
     );
-    assert.ok(!html.includes("wa.me/"), path + " unconfigured WhatsApp");
+    assert.ok(
+      html.includes(`href="tel:${contact.phone}"`),
+      path + " configured call number",
+    );
+    const whatsappLinks = [
+      ...html.matchAll(/href="(https:\/\/wa\.me\/[^"]+)"/g),
+    ];
+    assert.ok(whatsappLinks.length > 0, path + " configured WhatsApp");
+    for (const match of whatsappLinks) {
+      const link = new URL(match[1].replace(/&amp;/g, "&"));
+      assert.equal(link.pathname, "/" + contact.whatsapp.slice(1));
+      assert.ok(
+        link.searchParams.get("text").includes(`SPC-${l.toUpperCase()}`),
+      );
+    }
     if (id === "contact") {
       assert.ok(!html.includes("<form"), path + " disabled form");
     }
@@ -66,7 +81,56 @@ for (const [l, pages] of Object.entries(routes))
     count++;
     results.push(path);
   }
-const sitemap = await (await fetch(origin + "/sitemap.xml")).text();
+const sitemapResponse = await fetch(origin + "/sitemap.xml");
+assert.equal(sitemapResponse.status, 200);
+assert.match(
+  sitemapResponse.headers.get("content-type") || "",
+  /(?:application|text)\/xml/,
+);
+const sitemap = await sitemapResponse.text();
+const canonicalUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
+  (match) => match[1],
+);
+assert.equal(
+  new Set(canonicalUrls).size,
+  canonicalUrls.length,
+  "no duplicate sitemap entries",
+);
+const llmsResponse = await fetch(origin + "/llms.txt");
+assert.equal(llmsResponse.status, 200);
+assert.match(
+  llmsResponse.headers.get("content-type") || "",
+  /text\/plain; charset=utf-8/,
+);
+const llms = await llmsResponse.text();
+assert.match(llms, /^# Swiss Pet Cremation\n\n> /);
+assert.match(llms, /does not operate a crematorium or veterinary practice/);
+const llmsUrls = [...llms.matchAll(/\]\((https:\/\/[^)]+)\)/g)].map(
+  (match) => match[1],
+);
+assert.equal(
+  new Set(llmsUrls).size,
+  llmsUrls.length,
+  "no duplicate llms links",
+);
+assert.deepEqual(
+  new Set(llmsUrls),
+  new Set([
+    ...canonicalUrls,
+    "https://swisspetcremation.ch/sitemap.xml",
+    "https://swisspetcremation.ch/robots.txt",
+  ]),
+);
+for (const locale of Object.keys(routes))
+  assert.ok(llms.includes(`(${locale}-CH)`));
+const robotsResponse = await fetch(origin + "/robots.txt");
+assert.equal(robotsResponse.status, 200);
+assert.match(robotsResponse.headers.get("content-type") || "", /text\/plain/);
+const robots = await robotsResponse.text();
+assert.match(robots, /User-Agent: \*/i);
+assert.match(robots, /Allow: \//);
+assert.match(robots, /Disallow: \/api\//);
+
 assert.equal((sitemap.match(/<loc>/g) || []).length, 49);
 for (const l of Object.keys(routes))
   for (const id of ["privacy", "legal", "terms"])
@@ -94,8 +158,8 @@ assert.match(
   await (await fetch(origin + "/robots.txt")).text(),
   /Sitemap: https:\/\/swisspetcremation.ch\/sitemap.xml/,
 );
-const report = `# Local SEO validation\n\nChecked ${new Date().toISOString()}. Tested production build at ${origin}.\n\n- ${count}/60 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.\n- 49 canonical sitemap URLs (root + 48 non-draft translated pages). Legal drafts excluded and noindex.\n- JSON-LD parses; no LocalBusiness claims.\n- Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.\n- Missing credentials: form absent and API returns 503; WhatsApp hidden.\n- robots.txt points to production sitemap.\n\nProduction DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.\n\nRoutes tested:\n${results.map((p) => "- " + p).join("\n")}\n`;
+const report = `# Local SEO validation\n\nChecked ${new Date().toISOString()}. Tested production build at ${origin}.\n\n- ${count}/60 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.\n- 49 canonical sitemap URLs (root + 48 non-draft translated pages). Legal drafts excluded and noindex.\n- JSON-LD parses; no LocalBusiness claims.\n- Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.\n- Missing form credentials: form absent and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.\n- robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.\n- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 49 canonical public URLs across four languages; no draft or API links.\n\nProduction DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.\n\nRoutes tested:\n${results.map((p) => "- " + p).join("\n")}\n`;
 writeFileSync("docs/seo-validation.md", report);
 console.log(
-  `PASS: ${count} translated routes, sitemap, metadata, 404s, redirects, readiness.`,
+  `PASS: ${count} translated routes, sitemap.xml, robots.txt, llms.txt, metadata, 404s, redirects, readiness.`,
 );

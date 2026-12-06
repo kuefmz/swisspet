@@ -55,7 +55,8 @@
     "animalError": "Scegliete il tipo di animale.",
     "weightError": "Inserite un peso superiore a 0 e fino a 2000 kg, con al massimo due decimali.",
     "preferredLanguageError": "Scegliete una delle quattro lingue di contatto.",
-    "messageError": "Inserite la domanda (massimo 3000 caratteri)."
+    "messageError": "Inserite la domanda (massimo 3000 caratteri).",
+    "call": "Telefonare"
   },
   "pages": {
     "home": {
@@ -293,9 +294,13 @@
         {
           "heading": "La vostra riservatezza",
           "body": "L’informativa completa è in preparazione prima dell’apertura delle richieste. Non trasmettete dati personali tramite il sito mentre le richieste sono indisponibili."
+        },
+        {
+          "heading": "Telefono e WhatsApp",
+          "body": "WhatsApp è un canale di contatto esterno facoltativo. Il collegamento apre WhatsApp, un servizio di Meta soggetto alla propria informativa sulla privacy. Il messaggio precompilato non contiene dati inseriti nel modulo del sito. Un clic non invia messaggi e non crea una richiesta in Google Sheets. Le chiamate passano dal vostro servizio telefonico."
         }
       ],
-      "reviewed": "2026-12-05"
+      "reviewed": "2026-12-06"
     },
     "legal": {
       "title": "Note legali",

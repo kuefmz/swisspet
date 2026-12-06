@@ -55,7 +55,8 @@
     "animalError": "Choose an animal type.",
     "weightError": "Enter an approximate weight above 0 and up to 2000 kg, using up to two decimal places.",
     "preferredLanguageError": "Choose one of the four contact languages.",
-    "messageError": "Enter your question (up to 3000 characters)."
+    "messageError": "Enter your question (up to 3000 characters).",
+    "call": "Call"
   },
   "pages": {
     "home": {
@@ -293,9 +294,13 @@
         {
           "heading": "Your privacy",
           "body": "The full privacy information is being prepared before enquiries open. Do not send personal information through this website while enquiries are unavailable."
+        },
+        {
+          "heading": "Telephone and WhatsApp",
+          "body": "WhatsApp is an optional external contact channel. Following its link opens WhatsApp, a Meta service, where its privacy terms apply. The prefilled message contains no information entered in this website’s form. A click does not send a message or create a lead in Google Sheets. Calls are handled by your telephone service."
         }
       ],
-      "reviewed": "2026-12-05"
+      "reviewed": "2026-12-06"
     },
     "legal": {
       "title": "Legal notice",

@@ -16,7 +16,7 @@ import {
   type PageId,
 } from "@/lib/site";
 import { business, enquiriesReady } from "@/lib/business";
-import { Header, Footer, WhatsApp } from "@/components/Site";
+import { Header, Footer, WhatsApp, Call } from "@/components/Site";
 import Nature from "@/components/Nature";
 import Analytics from "@/components/Analytics";
 import EnquiryForm from "@/components/EnquiryForm";
@@ -309,7 +309,10 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                     ) : (
                       <p className="notice">{u.unavailable}</p>
                     )}
-                    <WhatsApp locale={l} />
+                    <div className="actions">
+                      <Call locale={l} />
+                      <WhatsApp locale={l} />
+                    </div>
                   </div>
                 )}
                 {sources.length > 0 && (

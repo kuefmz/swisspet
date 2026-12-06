@@ -30,3 +30,9 @@ No production deployment, DNS/TLS check, live Google authentication/destination 
 GitHub Actions run 47595722456 passed the production build, type check, lint, ten automated tests, 60-route SEO audit and both browser suites on a clean runner. The test scripts now create their temporary directories themselves.
 
 A subsequent local build and configured browser run also verified the strengthened no-JavaScript fallback in all four languages: form controls stay disabled until hydration, and an explicit POST method prevents personal values appearing in a URL. Local lint, type checking and all ten automated tests passed with that change. No live Google Sheet was read or written.
+
+## Discovery and contact update on 2026-12-06
+
+The owner supplied the public Swiss phone number, now the default for call and WhatsApp links. The HTTP SEO audit verifies that number, localised WhatsApp references and all three discovery files: sitemap.xml, robots.txt and llms.txt. The sitemap and llms.txt share the same public-route allowlist, excluding legal drafts and API endpoints.
+
+The Websiteli-specific repository and connected spreadsheet were inspected with owner authorisation. Only spreadsheet metadata and header rows were read. The dedicated SPC tab was created and its 22 headers read back; no fabricated enquiry was appended. Existing-tab setup is tested to preserve all data and refuse mismatched headers. Native spreadsheet rendering and Apps Script deployment require a Google browser sign-in, which is currently unavailable. The live form connection remains incomplete until deployment and server-side configuration are verified.

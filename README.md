@@ -16,7 +16,7 @@ Browser checks: run `bash scripts/check-local.sh` after a build. A dev-only bund
 - `src/app/[locale]/[[...slug]]`: 15 page families per language. `/` is an explicit language introduction, with no automatic locale redirect.
 - Server-rendered plain anchors deliberately navigate full documents so `html lang` remains correct across languages. Essential navigation and editorial content need no JavaScript. Enquiry submission uses a small client component when enabled.
 - Legal pages are visible noindex drafts and excluded from the sitemap. Their text reflects the currently disabled enquiry state; rewrite all four before enabling enquiries. Approval flags alone do not rewrite content.
-- `scripts/google-sheets.gs`: optional dedicated Google Apps Script adapter. Uses the same spreadsheet as Websiteli only after its owner supplies and verifies that destination. No destination was found in this empty repository. Existing Websiteli scripts/tabs are not read or modified.
+- `scripts/google-sheets.gs`: optional dedicated Google Apps Script adapter. Uses the same spreadsheet as Websiteli only after its owner supplies and verifies that destination. The owner-authorised follow-up identified Websiteli Leads and prepared a dedicated SPC tab. Existing Websiteli customer rows, scripts and tabs were not modified. Apps Script deployment and server credentials remain pending.
 
 ## Deploy
 
@@ -32,7 +32,7 @@ Complete `docs/launch-checklist.md`, replace the legal drafts with reviewed oper
 
 Success is shown only when the authenticated adapter confirms the append. Validation or network failures preserve form fields. Server-generated signed IDs bind the exact validated request to a retry token for 24 hours. An unchanged retry uses the same ID; the adapter deduplicates against stored Lead IDs under a Google-side lock. If the visitor changes the request, it is treated as a new enquiry. Do not copy tokens or credentials into analytics or logs.
 
-WhatsApp is optional: configure a verified E.164 `BUSINESS_WHATSAPP` value, rebuild, and test the four messages. A click is not a sent message or a lead. Receiving WhatsApp messages into Sheets requires a separate WhatsApp Business Platform project.
+The owner-supplied +41772653306 is configured for calls and WhatsApp in `src/content/business.json`. Override `BUSINESS_PHONE` / `BUSINESS_WHATSAPP` at deployment; an explicitly empty value hides that channel. Rebuild and test the four messages after any change. A click is not a sent message or a lead. Receiving WhatsApp messages into Sheets requires a separate WhatsApp Business Platform project.
 
 ## Editorial and launch documents
 
@@ -46,3 +46,13 @@ WhatsApp is optional: configure a verified E.164 `BUSINESS_WHATSAPP` value, rebu
 - `docs/launch-checklist.md`: blockers; this project is not yet a publicly launchable business service.
 
 No ranking guarantees. No fabricated reviews, numerical prices, local offices or Google Business Profile claims.
+
+## Discovery files
+
+Next.js generates `/sitemap.xml`, `/robots.txt` and `/llms.txt` at build time. The sitemap and multilingual llms.txt share the central indexable-page list: the language gateway plus 48 translated public pages, excluding legal drafts and API endpoints. Sitemap entries retain substantive content review dates and language alternatives. robots.txt permits public crawling, excludes `/api/` and references the production sitemap.
+
+llms.txt provides a Markdown overview, the independent information/referral role, and canonical links with descriptions in all four languages. It is an informational discovery file, not a crawler access-control mechanism. Its format follows https://llmstxt.org/. Run `npm run validate:seo` against a running production build to verify all three responses and their links. Preview noindex headers and access protection remain separate from robots.txt.
+
+## Hostpoint domain connection
+
+See `docs/hostpoint-deployment.md` for connecting the Hostpoint-registered domain to a Next.js host, preserving email DNS, and the alternative using a suitable Hostpoint Managed Flex Server. The app needs a Node-capable runtime for its form API; FTP upload to ordinary static hosting alone is insufficient.

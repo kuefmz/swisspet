@@ -1,7 +1,6 @@
 import {
   locales,
-  pageIds,
-  legalIds,
+  indexablePageIds,
   origin,
   pathFor,
   content,
@@ -16,13 +15,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       alternates: { languages: alternates("en", "home").languages },
     },
     ...locales.flatMap((l) =>
-      pageIds
-        .filter((id) => !legalIds.includes(id))
-        .map((id) => ({
-          url: origin + pathFor(l, id),
-          lastModified: content[l].pages[id].reviewed,
-          alternates: { languages: alternates(l, id).languages },
-        })),
+      indexablePageIds.map((id) => ({
+        url: origin + pathFor(l, id),
+        lastModified: content[l].pages[id].reviewed,
+        alternates: { languages: alternates(l, id).languages },
+      })),
     ),
   ];
 }

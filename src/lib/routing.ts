@@ -11,6 +11,7 @@ export const languages = {
 };
 export const origin = "https://swisspetcremation.ch";
 export const legalIds: PageId[] = ["privacy", "legal", "terms"];
+export const indexablePageIds = pageIds.filter((id) => !legalIds.includes(id));
 export const isLocale = (s: string): s is Locale =>
   locales.includes(s as Locale);
 export const pathFor = (l: Locale, id: PageId) =>

@@ -1,12 +1,13 @@
 import "server-only";
+import publicContact from "@/content/business.json";
 // All claims are opt-in. Never infer provider relationships from these fields.
 export const business = {
   operator: process.env.OPERATOR_NAME || "",
   address: process.env.OPERATOR_ADDRESS || "",
   email: process.env.OPERATOR_EMAIL || "",
   privacyContact: process.env.PRIVACY_CONTACT_EMAIL || "",
-  phone: process.env.BUSINESS_PHONE || "",
-  whatsapp: process.env.BUSINESS_WHATSAPP || "",
+  phone: process.env.BUSINESS_PHONE ?? publicContact.phone,
+  whatsapp: process.env.BUSINESS_WHATSAPP ?? publicContact.whatsapp,
   privacyVersion: process.env.PRIVACY_NOTICE_VERSION || "",
   legalApproved: process.env.LEGAL_CONTENT_APPROVED === "true",
   enquiriesEnabled: process.env.ENQUIRIES_ENABLED === "true",
