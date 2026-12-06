@@ -15,6 +15,7 @@ export const fields = [
 export type Field = (typeof fields)[number];
 export type Lead = Record<Field, string> & {
   locale: Locale;
+  purpose: "information" | "quote";
   pageUrl: string;
   utm: Record<string, string>;
   referrerHostname: string;
@@ -53,9 +54,9 @@ export function validate(input: Record<string, unknown>): {
     "municipality",
     "animal",
     "preferredLanguage",
-    "message",
   ] as Field[])
     if (!values[field]) errors.push(field);
+  if (input.purpose !== "quote" && !values.message) errors.push("message");
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(values.email)) errors.push("email");
   if (!["dog", "cat", "other"].includes(values.animal)) errors.push("animal");
   if (!isLocale(values.preferredLanguage)) errors.push("preferredLanguage");
@@ -101,13 +102,18 @@ export function validate(input: Record<string, unknown>): {
     /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/.test(suppliedHost)
   )
     hostname = suppliedHost;
-  // Contact form is the only submission page. Ignore all submitted page URL claims.
+  // Accept only actual form locations; ignore arbitrary page URLs.
   return {
     errors: [],
     lead: {
       ...values,
       locale,
-      pageUrl: origin + pathFor(locale, "contact"),
+      purpose: input.purpose === "quote" ? "quote" : "information",
+      pageUrl:
+        input.formPage === "root" && locale === "en"
+          ? origin + "/"
+          : origin +
+            pathFor(locale, input.formPage === "home" ? "home" : "contact"),
       utm,
       referrerHostname: hostname,
     },
@@ -173,6 +179,7 @@ export function leadRow(lead: Lead, id: string, utc: string, version: string) {
     lead.weight,
     lead.preferredLanguage,
     [
+      lead.purpose === "quote" ? content[lead.locale].ui.quotePurpose : "",
       lead.petName ? `${content[lead.locale].ui.petName}: ${lead.petName}` : "",
       lead.interest
         ? `${content[lead.locale].ui.interest}: ${content[lead.locale].ui.interestOptions[["", "individual", "communal", "urns", "transport"].indexOf(lead.interest)]}`

@@ -36,6 +36,14 @@ for (const viewport of [
     await page.waitForLoadState("networkidle");
     await verifyTagManager(page);
     if (["/", "/en/", "/de/"].includes(path)) {
+      assert.equal(await page.locator("#quote form").count(), 1);
+      assert.ok(await page.locator("#quote #name").isDisabled());
+      assert.ok(
+        await page.locator('#quote button[type="submit"]').isDisabled(),
+      );
+      assert.ok(await page.locator("#quote-unavailable").isVisible());
+    }
+    if (["/", "/en/", "/de/"].includes(path)) {
       assert.equal(await page.locator(".language-cards").count(), 0);
       assert.equal(await page.locator(".languages a").count(), 4);
       const animalPhotos = page.locator(

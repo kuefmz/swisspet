@@ -128,6 +128,73 @@ for (const viewport of [
     );
     await context.close();
   }
+for (const locale of ["de", "fr", "it", "en"]) {
+  const ui = JSON.parse(readFileSync(`src/content/${locale}.json`)).ui;
+  const context = await browser.newContext({
+    viewport: { width: 390, height: 844 },
+  });
+  await mockTagManager(context);
+  const page = await context.newPage();
+  let attempts = 0;
+  let token = "";
+  await page.route("**/api/enquiry-token/", (route) => {
+    const data = route.request().postDataJSON();
+    assert.equal(data.formPage, "home");
+    assert.equal(data.purpose, "quote");
+    assert.equal(data.locale, locale);
+    return route.fulfill({
+      status: 200,
+      json: { token: "quote-fixture-retry" },
+    });
+  });
+  await page.route("**/api/enquiries/", (route) => {
+    attempts++;
+    const data = route.request().postDataJSON();
+    assert.equal(data.formPage, "home");
+    assert.equal(data.purpose, "quote");
+    assert.equal(data.petName, "Milo");
+    assert.equal(data.weight, "12.5");
+    assert.equal(data.municipality, "3000 Bern");
+    if (!token) token = data.token;
+    assert.equal(data.token, token);
+    return attempts === 1
+      ? route.fulfill({ status: 502, json: { error: "test-only" } })
+      : route.fulfill({ status: 200, json: { success: true } });
+  });
+  await page.goto(base + `/${locale}/`);
+  await verifyTagManager(page);
+  await page.locator("#quote #name").fill("Local quote fixture");
+  await page.locator("#quote #email").fill("quote@example.invalid");
+  await page.locator("#quote #municipality").fill("3000 Bern");
+  await page.locator("#quote #animal").selectOption("dog");
+  await page.locator("#quote #petName").fill("Milo");
+  await page.locator("#quote #weight").fill("12.5");
+  await page.locator("#quote #message").fill("Local mocked pricing question");
+  await page.getByRole("button", { name: ui.quoteSubmit, exact: true }).click();
+  await page.getByRole("status").filter({ hasText: ui.failure }).waitFor();
+  assert.equal(
+    await page.locator("#quote #name").inputValue(),
+    "Local quote fixture",
+  );
+  assert.equal(await page.locator("#quote #weight").inputValue(), "12.5");
+  await page
+    .getByRole("button", { name: ui.quoteSubmit, exact: true })
+    .dblclick();
+  await page.getByRole("status").filter({ hasText: ui.quoteSuccess }).waitFor();
+  assert.equal(attempts, 2);
+  const axe = await new AxeBuilder({ page })
+    .withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"])
+    .analyze();
+  assert.deepEqual(
+    axe.violations.map((v) => v.id),
+    [],
+    locale + " homepage quote accessibility",
+  );
+  checks.push(
+    `${locale} homepage quote: validated fields, home/quote payload, failure preserves values, safe retry/double-click and accessible confirmed-success state (mock only).`,
+  );
+  await context.close();
+}
 const noJs = await browser.newContext({
   javaScriptEnabled: false,
   viewport: { width: 390, height: 844 },

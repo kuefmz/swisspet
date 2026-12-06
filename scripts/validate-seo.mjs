@@ -65,6 +65,10 @@ for (const [l, pages] of Object.entries(routes))
         link.searchParams.get("text").includes(`SPC-${l.toUpperCase()}`),
       );
     }
+    if (id === "home") {
+      assert.ok(html.includes('id="quote"'), path + " quote section");
+      assert.match(html, /<fieldset[^>]*disabled/);
+    }
     if (id === "contact") {
       assert.ok(!html.includes("<form"), path + " disabled form");
     }
@@ -169,7 +173,7 @@ assert.match(
   await (await fetch(origin + "/robots.txt")).text(),
   /Sitemap: https:\/\/swisspetcremation.ch\/sitemap.xml/,
 );
-const report = `# Local SEO validation\n\nChecked ${new Date().toISOString()}. Tested production build at ${origin}.\n\n- ${count}/${count} translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.\n- ${canonicalUrls.length} canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.\n- JSON-LD parses; no LocalBusiness claims.\n- Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.\n- Missing form credentials: form absent and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.\n- robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.\n- llms.txt returns UTF-8 plain text, describes the independent information role, and links all ${canonicalUrls.length} canonical public URLs across four languages; no draft or API links.\n\nProduction DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.\n\nRoutes tested:\n${results.map((p) => "- " + p).join("\n")}\n`;
+const report = `# Local SEO validation\n\nChecked ${new Date().toISOString()}. Tested production build at ${origin}.\n\n- ${count}/${count} translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.\n- ${canonicalUrls.length} canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.\n- JSON-LD parses; no LocalBusiness claims.\n- Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.\n- Missing form credentials: contact form absent, homepage quote fields disabled, and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.\n- robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.\n- llms.txt returns UTF-8 plain text, describes the independent information role, and links all ${canonicalUrls.length} canonical public URLs across four languages; no draft or API links.\n\nProduction DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.\n\nRoutes tested:\n${results.map((p) => "- " + p).join("\n")}\n`;
 writeFileSync("docs/seo-validation.md", report);
 console.log(
   `PASS: ${count} translated routes, sitemap.xml, robots.txt, llms.txt, metadata, 404s, redirects, readiness.`,

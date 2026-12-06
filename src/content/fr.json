@@ -100,7 +100,13 @@
       "Si vous avez un doute sur le décès de votre animal, demandez immédiatement une aide vétérinaire. Sinon, demandez conseil à votre cabinet pour la suite.",
       "La crémation individuelle est à envisager si vous souhaitez récupérer les cendres. La crémation collective ne prévoit pas de restitution individuelle.",
       "Vérifiez l’identification, le transport et le prix total écrit avant de donner votre accord."
-    ]
+    ],
+    "quoteTitle": "Demander un devis",
+    "quoteIntro": "Renseignez-vous sur les informations nécessaires au devis d’un prestataire. Indiquez votre localité, le type d’animal et son poids approximatif si vous le connaissez. Il s’agit d’une demande d’information tarifaire, pas d’une réservation. Un prestataire distinct doit confirmer tout prix définitif et sa disponibilité.",
+    "quoteUnavailable": "Les demandes de devis en ligne ne sont pas encore disponibles. Vous pouvez appeler ou poser vos questions sur WhatsApp. Aucune donnée ne peut être saisie ni envoyée par ce formulaire tant qu’il est indisponible.",
+    "quoteSubmit": "Demander des informations tarifaires",
+    "quoteSuccess": "Votre demande d’information tarifaire a été enregistrée. Aucun prix ni aucune réservation ne sont confirmés. Un prestataire distinct doit confirmer toute offre.",
+    "quotePurpose": "Demande d’information tarifaire"
   },
   "pages": {
     "home": {

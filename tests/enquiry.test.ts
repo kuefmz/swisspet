@@ -150,3 +150,60 @@ test("optional animal name and topic are validated and preserved in the existing
     validate({ ...valid, interest: "booking" }).errors.includes("interest"),
   );
 });
+
+test("homepage quote requests preserve source, language, pricing purpose and canonical page in all languages", () => {
+  for (const locale of locales) {
+    const result = validate({
+      ...valid,
+      locale,
+      preferredLanguage: locale,
+      formPage: "home",
+      purpose: "quote",
+      petName: "Milo",
+      weight: "12.5",
+      pageUrl: "https://evil.invalid/?email=private",
+    });
+    assert.deepEqual(result.errors, []);
+    assert.equal(
+      result.lead!.pageUrl,
+      "https://swisspetcremation.ch" + pathFor(locale, "home"),
+    );
+    const row = leadRow(
+      result.lead!,
+      "test-id",
+      "2026-12-06T12:00:00Z",
+      "test-v1",
+    );
+    assert.equal(row.length, 22);
+    assert.equal(row[0], "Swiss Pet Cremation");
+    assert.equal(row[2], "Website form");
+    assert.equal(row[6], locale);
+    assert.equal(row[12], "12.5");
+    assert.ok(String(row[14]).startsWith(content[locale].ui.quotePurpose));
+  }
+  assert.equal(
+    validate({ ...valid, formPage: "https://evil.invalid", purpose: "booking" })
+      .lead!.pageUrl,
+    "https://swisspetcremation.ch/de/kontakt/",
+  );
+});
+
+test("root quote metadata uses the actual root URL and cannot assign it to other languages", () => {
+  assert.equal(
+    validate({ ...valid, locale: "en", formPage: "root", purpose: "quote" })
+      .lead!.pageUrl,
+    "https://swisspetcremation.ch/",
+  );
+  assert.equal(
+    validate({ ...valid, locale: "de", formPage: "root" }).lead!.pageUrl,
+    "https://swisspetcremation.ch/de/kontakt/",
+  );
+});
+
+test("quote enquiries need no message beyond animal/contact details, while general enquiries still require one", () => {
+  assert.deepEqual(
+    validate({ ...valid, purpose: "quote", message: "" }).errors,
+    [],
+  );
+  assert.ok(validate({ ...valid, message: "" }).errors.includes("message"));
+});

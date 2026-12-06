@@ -100,7 +100,13 @@
       "Wenn Sie unsicher sind, ob Ihr Tier verstorben ist, holen Sie sofort tierärztliche Hilfe. Fragen Sie andernfalls Ihre Praxis nach dem weiteren Vorgehen.",
       "Wenn Sie die Asche zurückerhalten möchten, fragen Sie nach einer Einzelkremation. Bei einer Sammelkremation gibt es keine individuelle Ascherückgabe.",
       "Klären Sie Kennzeichnung, Transport und den schriftlichen Gesamtpreis, bevor Sie einem Auftrag zustimmen."
-    ]
+    ],
+    "quoteTitle": "Offerte anfragen",
+    "quoteIntro": "Fragen Sie nach den Angaben, die ein Anbieter für eine Offerte braucht. Nennen Sie Ihren Wohnort, die Tierart und, falls bekannt, das ungefähre Gewicht. Dies ist eine Preisauskunft, keine Buchung. Den endgültigen Preis und die Verfügbarkeit muss ein separater Anbieter bestätigen.",
+    "quoteUnavailable": "Online-Offertanfragen sind noch nicht verfügbar. Sie können stattdessen anrufen oder auf WhatsApp fragen. Solange das Formular nicht verfügbar ist, können keine Angaben eingegeben oder gesendet werden.",
+    "quoteSubmit": "Informationen zur Offerte anfragen",
+    "quoteSuccess": "Ihre Anfrage zur Preisauskunft wurde gespeichert. Damit ist weder ein Preis noch eine Buchung bestätigt. Ein separater Anbieter muss ein Angebot bestätigen.",
+    "quotePurpose": "Anfrage zur Preisauskunft"
   },
   "pages": {
     "home": {

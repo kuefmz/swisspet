@@ -11,8 +11,14 @@ const serverReady = () => false;
 export default function EnquiryForm({
   locale,
   ui: u,
+  enabled = true,
+  formPage = "contact",
+  purpose = "information",
 }: {
   locale: Locale;
+  enabled?: boolean;
+  formPage?: "root" | "home" | "contact";
+  purpose?: "information" | "quote";
   ui: (typeof import("@/content/en.json"))["ui"];
 }) {
   const hydrated = useSyncExternalStore(
@@ -34,7 +40,7 @@ export default function EnquiryForm({
   }, [errors, status]);
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (inFlight.current || saved) return;
+    if (!enabled || inFlight.current || saved) return;
     inFlight.current = true;
     setBusy(true);
     setErrors([]);
@@ -44,6 +50,8 @@ export default function EnquiryForm({
     const payload = {
       ...Object.fromEntries(form),
       locale,
+      formPage,
+      purpose,
       utm: Object.fromEntries(
         ["source", "medium", "campaign", "content", "term"].map((k) => [
           k,
@@ -87,7 +95,7 @@ export default function EnquiryForm({
       const data = await result.json();
       if (result.ok && data.success === true) {
         setSaved(true);
-        setStatus(u.success);
+        setStatus(purpose === "quote" ? u.quoteSuccess : u.success);
         window.dispatchEvent(
           new CustomEvent("spc:analytics", {
             detail: { event: "form_saved", language: locale },
@@ -155,15 +163,21 @@ export default function EnquiryForm({
       action="/api/enquiries/"
       onSubmit={submit}
       noValidate
-      aria-label={u.contact}
+      aria-describedby={!enabled ? "quote-unavailable" : undefined}
+      aria-label={purpose === "quote" ? u.quoteTitle : u.contact}
     >
+      {!enabled && (
+        <p className="notice" id="quote-unavailable">
+          {u.quoteUnavailable}
+        </p>
+      )}
       <noscript>
         <p className="nojs">{u.nojs}</p>
       </noscript>
       <fieldset
         className="enquiry-fields"
-        disabled={!hydrated}
-        aria-label={u.contact}
+        disabled={!hydrated || !enabled}
+        aria-label={purpose === "quote" ? u.quoteTitle : u.contact}
       >
         <p className="form-notice">{u.required}</p>
         {errors.length > 0 && (
@@ -251,11 +265,14 @@ export default function EnquiryForm({
           </div>
         </div>
         <div className="form-field">
-          <label htmlFor="message">{u.message} *</label>
+          <label htmlFor="message">
+            {u.message}
+            {purpose === "quote" ? ` (${u.optional})` : " *"}
+          </label>
           <textarea
             id="message"
             name="message"
-            required
+            required={purpose !== "quote"}
             maxLength={3000}
             {...attrs("message")}
           />
@@ -266,10 +283,10 @@ export default function EnquiryForm({
         </p>
         <button
           className="button"
-          disabled={!hydrated || busy || saved}
+          disabled={!hydrated || !enabled || busy || saved}
           type="submit"
         >
-          {busy ? u.saving : u.submit}
+          {busy ? u.saving : purpose === "quote" ? u.quoteSubmit : u.submit}
           <span aria-hidden="true">
             <Arrow />
           </span>

@@ -45,3 +45,7 @@
 The configured form includes the owner’s name, contact details, municipality, animal type, approximate weight, optional animal name and optional topic (individual/communal cremation, urns, transport). Animal name and topic are validated server-side and included in the existing Message cell; the shared spreadsheet’s 22-column contract is unchanged. No new fields are inserted into Websiteli tabs.
 
 Live submission remains blocked by missing operator/privacy details and the unverified Google-side SPC handler. Calls and WhatsApp work independently. Do not remove readiness checks to simulate a working submission. Native translation review remains pending.
+
+## Quote request activation
+
+The homepage quote form is implemented and connected in code to the same Websiteli endpoint. Activation still requires the existing Apps Script project’s router/handler update, matching server-side secret, verified destination acknowledgement and actual operator/contact/privacy details. The form is deliberately disabled until these requirements are complete. User-visible success means a confirmed saved request, never a confirmed provider price or booking.

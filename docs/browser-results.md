@@ -1,6 +1,6 @@
 # Browser checks
 
-Checked 2026-12-06T20:56:23.708Z against the local production build in headless Chromium.
+Checked 2026-12-06T21:06:42.366Z against the local production build in headless Chromium.
 
 - 1440px /: Analytics consent/loader policy checked (Google mocked), no horizontal overflow, no page JS errors, no automated WCAG AA violations
 - 1440px /en/: Analytics consent/loader policy checked (Google mocked), no horizontal overflow, no page JS errors, no automated WCAG AA violations

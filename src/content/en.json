@@ -100,7 +100,13 @@
       "If you are unsure whether your animal has died, seek veterinary help immediately. Otherwise, ask your practice about the next steps.",
       "Individual cremation is the option to discuss if you want the ashes returned. Communal cremation does not include individual ashes.",
       "Ask about identification, transport and the complete written price before agreeing to a service."
-    ]
+    ],
+    "quoteTitle": "Get a quote",
+    "quoteIntro": "Ask about the information needed for a provider’s quote. Include your town, animal type and approximate weight if known. This is a pricing-information enquiry, not a booking; a separate provider must confirm any final price and availability.",
+    "quoteUnavailable": "Online quote requests are not available yet. You can call or ask on WhatsApp instead. No details can be entered or sent through this form while it is unavailable.",
+    "quoteSubmit": "Request quote information",
+    "quoteSuccess": "Your request for pricing information has been saved. This is not a confirmed price or booking. A separate provider must confirm any offer.",
+    "quotePurpose": "Request for quote information"
   },
   "pages": {
     "home": {

@@ -100,7 +100,13 @@
       "Se non siete sicuri che il vostro animale sia morto, chiedete immediatamente assistenza veterinaria. Altrimenti, chiedete allo studio come procedere.",
       "La cremazione individuale è la possibilità da discutere se desiderate ricevere le ceneri. Quella collettiva non prevede una restituzione individuale.",
       "Verificate identificazione, trasporto e preventivo completo scritto prima di dare il vostro accordo."
-    ]
+    ],
+    "quoteTitle": "Richiedere un preventivo",
+    "quoteIntro": "Informatevi sui dati necessari per il preventivo di un fornitore. Indicate la località, il tipo di animale e il peso approssimativo, se noto. È una richiesta di informazioni sui prezzi, non una prenotazione. Un fornitore separato deve confermare il prezzo definitivo e la disponibilità.",
+    "quoteUnavailable": "Le richieste di preventivo online non sono ancora disponibili. Potete chiamare o fare domande su WhatsApp. Non è possibile inserire né inviare dati tramite il modulo finché non è disponibile.",
+    "quoteSubmit": "Richiedere informazioni sui prezzi",
+    "quoteSuccess": "La vostra richiesta di informazioni sui prezzi è stata salvata. Non conferma un prezzo né una prenotazione. Ogni offerta deve essere confermata da un fornitore separato.",
+    "quotePurpose": "Richiesta di informazioni sui prezzi"
   },
   "pages": {
     "home": {

@@ -31,7 +31,7 @@ The standalone adapter is retained as an alternative for a separate deployment, 
 
 ## Reliability and abuse prevention
 
-The server validates all fields, limits the body and text lengths, rejects a honeypot, validates request Origin, ignores arbitrary page URL/source claims and limits UTM fields. It derives the clean contact URL from the chosen validated locale. Only referrer hostname is stored.
+The server validates all fields, limits the body and text lengths, rejects a honeypot, validates request Origin, ignores arbitrary page URL/source claims and limits UTM fields. It derives the clean URL from the validated locale and an allowlisted home/contact form location. Arbitrary client page URLs are ignored. Only referrer hostname is stored.
 
 Token issuance creates a server UUID, timestamp and HMAC of the validated payload. The browser retains the token for unchanged retries during the open page session. No form payload is put in local storage, URLs or WhatsApp messages. Reloading the page deliberately clears unsent browser state; do not promise persistence across reloads. Tokens expire after 24 hours; their request hash prevents editing a payload under an existing ID.
 
@@ -46,3 +46,9 @@ RAW mode prevents formula evaluation. A defence-in-depth apostrophe prefix is al
 Source; Website; Channel; Lead ID; Submitted at UTC; Page URL; Form language; Name; Email; Phone; Postcode / municipality; Animal type; Approximate weight; Preferred contact language; Message; UTM source; UTM medium; UTM campaign; UTM content; UTM term; Referrer hostname; Privacy notice version.
 
 Source, Website and Channel are fixed server values. Timestamp and ID originate from the server token. Animal and language values are stable codes for filtering. Website customers never sign into Google.
+
+## Homepage quote request — 2026-12-06
+
+A translated Get a quote section is placed at the end of every homepage (including root). It reuses EnquiryForm and the same server token/submission routes and hardcoded Websiteli endpoint. No second destination is introduced. Requests carry an allowlisted home location and quote purpose, which is recorded as a localised prefix in the existing Message column. The strict 22-column format is preserved. The request is pricing information, not a booking or confirmed quotation.
+
+Re-inspection of Websiteli CTASection.astro confirmed the exact existing URL and public `type: form` no-cors dispatch. The current source explicitly describes the opaque dispatch as not a server acknowledgement. A read-only SPC capabilities check reached the endpoint but did not verify its SPC handler. No POST was sent to the shared live sheet. Until the existing Google project is updated, authentication configured and actual operator/privacy facts supplied, the homepage form remains visibly unavailable with disabled inputs and submit. It cannot collect personal details or show fake success. Call and WhatsApp remain available.

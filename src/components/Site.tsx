@@ -47,8 +47,11 @@ export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
               )}
             </span>
           </a>
-          <a className="button small" href={pathFor(l, "contact")}>
-            {u.contact}
+          <a
+            className="button small"
+            href={id === "home" ? "#quote" : pathFor(l, "contact")}
+          >
+            {id === "home" ? u.quoteTitle : u.contact}
             <span aria-hidden="true">
               <Arrow />
             </span>

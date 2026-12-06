@@ -1,8 +1,16 @@
+import EnquiryForm from "./EnquiryForm";
+import { enquiriesReady } from "@/lib/business";
 import Image from "next/image";
 import { Arrow } from "./Icons";
 import { Call, WhatsApp } from "./Site";
 import { content, pathFor, type Locale } from "@/lib/site";
-export default function Home({ l }: { l: Locale }) {
+export default function Home({
+  l,
+  root = false,
+}: {
+  l: Locale;
+  root?: boolean;
+}) {
   const c = content[l],
     u = c.ui;
   return (
@@ -19,8 +27,8 @@ export default function Home({ l }: { l: Locale }) {
           </h1>
           <p className="lead">{u.intro}</p>
           <div className="actions">
-            <a className="button" href={pathFor(l, "contact")}>
-              {u.contact}
+            <a className="button" href="#quote">
+              {u.quoteTitle}
               <Arrow />
             </a>
             <WhatsApp locale={l} />
@@ -161,17 +169,27 @@ export default function Home({ l }: { l: Locale }) {
         </div>
       </section>
 
-      <section className="human-contact section">
-        <div>
-          <h2>{u.aboutHelpTitle}</h2>
-          <p>{u.aboutHelpBody}</p>
-          <p className="human-note">{u.aboutHelpNote}</p>
+      <section
+        className="human-contact quote-section section"
+        id="quote"
+        aria-labelledby="quote-title"
+      >
+        <div className="quote-copy">
+          <h2 id="quote-title">{u.quoteTitle}</h2>
+          <p>{u.quoteIntro}</p>
+          <div className="actions">
+            <Call locale={l} />
+            <WhatsApp locale={l} />
+          </div>
         </div>
-        <div className="direct-contact">
-          <p>{u.contact}</p>
-          <Call locale={l} />
-          <WhatsApp locale={l} />
-          <span>{u.noBooking}</span>
+        <div className="quote-form">
+          <EnquiryForm
+            locale={l}
+            ui={u}
+            enabled={enquiriesReady()}
+            formPage={root ? "root" : "home"}
+            purpose="quote"
+          />
         </div>
       </section>
     </>

@@ -49,7 +49,7 @@ export default function Page() {
             }),
           }}
         />
-        <Home l="en" />
+        <Home l="en" root />
       </main>
       <Footer locale="en" />
       <WhatsApp locale="en" floating />
