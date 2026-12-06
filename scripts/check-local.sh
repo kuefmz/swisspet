@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+mkdir -p .cache/tmp
 SPC_PORT=${SPC_PORT:-$((3200 + RANDOM % 1000))}
 export TEST_ORIGIN="http://127.0.0.1:$SPC_PORT"
 node node_modules/next/dist/bin/next start --hostname 127.0.0.1 --port "$SPC_PORT" >.cache/server.log 2>&1 &

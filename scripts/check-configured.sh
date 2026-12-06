@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+mkdir -p .cache/tmp
 # Dedicated local fixtures only. Never deploy this configuration or point it at a live spreadsheet.
 export SPC_TEST_BUILD_DIR=.next-configured
 export OPERATOR_NAME='Local test fixture'
