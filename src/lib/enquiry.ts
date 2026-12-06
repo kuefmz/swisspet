@@ -1,7 +1,9 @@
 import { createHmac, randomUUID, timingSafeEqual } from "node:crypto";
-import { isLocale, origin, pathFor, type Locale } from "./site";
+import { content, isLocale, origin, pathFor, type Locale } from "./site";
 export const fields = [
   "name",
+  "petName",
+  "interest",
   "email",
   "phone",
   "municipality",
@@ -19,6 +21,8 @@ export type Lead = Record<Field, string> & {
 };
 const limits: Record<Field, number> = {
   name: 100,
+  petName: 100,
+  interest: 20,
   email: 254,
   phone: 40,
   municipality: 120,
@@ -62,6 +66,12 @@ export function validate(input: Record<string, unknown>): {
       Number(values.weight.replace(",", ".")) > 2000)
   )
     errors.push("weight");
+  if (
+    !["", "individual", "communal", "urns", "transport"].includes(
+      values.interest,
+    )
+  )
+    errors.push("interest");
   if (values.phone && !/^[+\d\s().-]{5,40}$/.test(values.phone))
     errors.push("phone");
   if (errors.length || !isLocale(String(input.locale)))
@@ -162,7 +172,15 @@ export function leadRow(lead: Lead, id: string, utc: string, version: string) {
     lead.animal,
     lead.weight,
     lead.preferredLanguage,
-    lead.message,
+    [
+      lead.petName ? `${content[lead.locale].ui.petName}: ${lead.petName}` : "",
+      lead.interest
+        ? `${content[lead.locale].ui.interest}: ${content[lead.locale].ui.interestOptions[["", "individual", "communal", "urns", "transport"].indexOf(lead.interest)]}`
+        : "",
+      lead.message,
+    ]
+      .filter(Boolean)
+      .join("\n"),
     lead.utm.source,
     lead.utm.medium,
     lead.utm.campaign,

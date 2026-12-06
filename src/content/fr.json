@@ -10,12 +10,12 @@
     "reviewed": "Contenu vérifié",
     "sources": "Sources",
     "independent": "Informations indépendantes pour la Suisse",
-    "hero": "Des repères pour un adieu difficile.",
-    "intro": "Quand un compagnon aimé nous quitte, même les petites décisions peuvent sembler lourdes. Découvrez vos possibilités, préparez vos questions et avancez à votre rythme.",
+    "hero": "Il faisait partie de la famille.\nSon départ mérite de la douceur.",
+    "intro": "Ses petits pas familiers. Sa place à côté de vous sur le canapé. Quand un animal nous quitte, tout peut manquer. Et les démarches semblent parfois de trop. Trouvez ici un premier repère, sans pression.",
     "role": "Swiss Pet Cremation est un site indépendant d’information et de mise en relation. Nous n’exploitons ni crématorium ni cabinet vétérinaire. Toute crémation est réalisée par un prestataire distinct, selon son propre accord.",
-    "unavailable": "Les demandes en ligne ne sont pas encore disponibles. Nos guides vous aident à préparer vos questions pour un prestataire ou votre cabinet vétérinaire.",
-    "options": "Un choix qui vous correspond",
-    "optionsIntro": "La différence essentielle concerne la restitution des cendres. Demandez au prestataire de préciser ce que comprend sa prestation.",
+    "unavailable": "Le formulaire en ligne n’est pas encore disponible. Vous pouvez appeler ou ouvrir WhatsApp pour poser vos questions. Aucun transport ni aucune crémation ne sont réservés par ce contact.",
+    "options": "Comprendre les possibilités avant de choisir",
+    "optionsIntro": "Voici des possibilités courantes à discuter avec un prestataire de crémation. Leur disponibilité et leurs modalités varient ; elles ne se réservent pas sur ce site.",
     "steps": "Une étape à la fois",
     "costTitle": "Comprendre les frais, sans surprise",
     "costIntro": "Demandez un total écrit comprenant crémation, transport, taxes, urne et prestations facultatives. Il n’existe pas de tarif unique.",
@@ -56,7 +56,31 @@
     "weightError": "Indiquez un poids supérieur à 0 et jusqu’à 2000 kg, avec deux décimales au maximum.",
     "preferredLanguageError": "Choisissez l’une des quatre langues de contact.",
     "messageError": "Indiquez votre question (3000 caractères au maximum).",
-    "call": "Appeler"
+    "call": "Appeler",
+    "eyebrow": "Pour cet amour qui reste",
+    "note": "Vous pouvez nous contacter même si vous ne savez pas encore quoi demander.",
+    "firstTitle": "Mon animal est mort. Que faire maintenant ?",
+    "firstLink": "Lire le guide des premières démarches",
+    "rememberTitle": "Une place pour les petits souvenirs.",
+    "rememberBody": "Une photo que vous aimez. Son collier près d’une bougie. Une urne choisie tranquillement, quand vous vous sentirez prêt. Il n’existe pas une seule manière de se souvenir d’un animal qui partageait votre quotidien.",
+    "rememberLink": "Urnes et souvenirs",
+    "remembrance": "Urnes et objets de souvenir",
+    "remembranceBody": "Renseignez-vous sur une urne simple, un modèle personnalisé ou un souvenir facultatif. Vérifiez ce qui est compris et ce qui doit être convenu avant la crémation.",
+    "contactTitle": "Dites-nous ce que vous souhaitez comprendre.",
+    "contactBody": "Une question suffit pour commencer. Appelez ou ouvrez WhatsApp pour vous renseigner. Ce contact ne remplace pas une urgence vétérinaire et ne confirme aucune réservation.",
+    "dogAlt": "Un golden retriever tenant une fleur jaune dans sa gueule, à l’extérieur",
+    "catAlt": "Un chat noir et blanc posant ses pattes sur une chaise en bois",
+    "petName": "Nom de l’animal",
+    "petNameError": "Utilisez au maximum 100 caractères pour le nom de votre animal.",
+    "interest": "De quoi souhaitez-vous parler ?",
+    "interestOptions": [
+      "Je ne sais pas encore",
+      "Crémation individuelle",
+      "Crémation collective",
+      "Urnes et souvenirs",
+      "Prise en charge et transport"
+    ],
+    "interestError": "Choisissez l’un des sujets proposés."
   },
   "pages": {
     "home": {
@@ -68,7 +92,7 @@
           "body": "Après la perte d’un animal, les décisions pratiques peuvent sembler lourdes. Découvrez la différence entre crémation individuelle et collective, puis demandez des dispositions écrites au prestataire. Prenez le temps dont vous avez besoin."
         }
       ],
-      "reviewed": "2026-12-05"
+      "reviewed": "2026-12-06"
     },
     "overview": {
       "title": "Comprendre la crémation animale",
@@ -339,6 +363,33 @@
         }
       ],
       "reviewed": "2026-12-05"
+    },
+    "firstSteps": {
+      "title": "Mon animal est mort : que faire en Suisse ?",
+      "description": "Les premières démarches après le décès d’un animal en Suisse : conseil vétérinaire, choix de crémation, transport et règles locales.",
+      "sections": [
+        {
+          "heading": "Contacter votre cabinet vétérinaire",
+          "body": "Si vous avez un doute sur le décès de votre animal, demandez immédiatement une aide vétérinaire. Sinon, demandez à votre cabinet comment procéder et garder votre compagnon en sécurité avant sa prise en charge."
+        },
+        {
+          "heading": "Réfléchir à la restitution des cendres",
+          "body": "Si vous souhaitez récupérer les cendres, renseignez-vous sur la crémation individuelle. La crémation collective ne permet pas de restituer des cendres individuelles. Posez vos questions avant de choisir."
+        },
+        {
+          "heading": "Faire confirmer les modalités directement",
+          "body": "Demandez au prestataire comment sont assurés l’identification, le transport, les délais et le prix total écrit. Ce site informe ; il ne réserve ni crémation ni prise en charge."
+        },
+        {
+          "heading": "Les autres possibilités et les règles locales",
+          "body": "Renseignez-vous auprès de votre commune ou du service vétérinaire cantonal sur l’inhumation, les cimetières animaliers et les centres de collecte officiels. Les conditions varient selon le lieu : ne présumez pas qu’un animal peut être enterré dans un jardin ou un espace public."
+        },
+        {
+          "heading": "Se souvenir à votre manière",
+          "body": "Vous pouvez garder une photo, écrire un souvenir heureux ou parler avec une personne qui connaissait votre animal. Un objet de souvenir reste facultatif. Si les décisions vous semblent trop lourdes, demandez à un proche de vous aider à comparer les modalités."
+        }
+      ],
+      "reviewed": "2026-12-06"
     }
   }
 }

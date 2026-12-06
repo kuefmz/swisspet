@@ -31,3 +31,13 @@ All four language files are complete implementation copy. Swiss German uses ss. 
 Review provider-specific facts when editing; links are citations, not endorsements or confirmed relationships. Record date, changed claims, source URL and geographic scope in a pull request. Change reviewed/lastmod only on affected pages. A future price example must name its source, date checked, inclusions, exclusions and independent-example status.
 
 Urn material/size suitability reference: https://www.tierkrematorium-schweiz.ch/assets/Uploads/kremation/urnen/2024-06-25_Tierkrematorium-Schafisheim_Flyer-Urnen_2024.pdf checked 2026-12-05. Historical catalogue used only to illustrate variation, not current availability or prices. Confirm all products directly; no catalogue prices reproduced.
+
+## Personal design and first-steps guide — reviewed 2026-12-06
+
+The four-language first-steps guide and homepage were reviewed against Swiss Animal Protection STS (https://sts-psa.ch/de/ratgeber/tiernotfall/tier-gestorben-was-tun), Canton Bern (https://www.weu.be.ch/de/start/themen/veterinaerwesen/tierseuchen/umgang-mit-tierkadavern.html) and the existing Schafisheim order page. The guide refers handling questions to a veterinary practice; it does not prescribe medical care or storage durations. Bern is a cantonal example, not nationwide permission to bury an animal. Options are described without popularity rankings, provider partnerships or guaranteed availability.
+
+Photographs downloaded 2026-12-06 from Unsplash and self-hosted as compressed WebP, with responsive Next Image delivery, explicit dimensions and translated alt text. Dog source: https://images.unsplash.com/photo-1552053831-71594a27632d ; cat source: https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba . Commercial-use licence checked at https://unsplash.com/license . These are illustrative stock animals, not customers, testimonials or the operator’s animals. Replace with owner-supplied photographs when available and approved for publication.
+
+The root now presents a full English homepage with a compact four-language header selector, replacing the large language-choice cards at the owner’s request. Equivalent language links, x-default root, canonical pages and no automatic redirect are retained. The root and English homepage share useful homepage content; no extra doorway pages are introduced.
+
+Search/answer visibility uses a sourced first-steps article, concise visible answers, Article/Breadcrumb structured data, internal links and updated sitemap/llms.txt. No instructions attempt to manipulate AI recommendations. Neither rankings nor citations can be promised.

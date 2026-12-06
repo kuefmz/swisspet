@@ -131,7 +131,18 @@ assert.match(robots, /User-Agent: \*/i);
 assert.match(robots, /Allow: \//);
 assert.match(robots, /Disallow: \/api\//);
 
-assert.equal((sitemap.match(/<loc>/g) || []).length, 49);
+assert.equal(
+  canonicalUrls.length,
+  1 +
+    Object.values(routes).reduce(
+      (total, pages) =>
+        total +
+        Object.keys(pages).filter(
+          (id) => !["privacy", "legal", "terms"].includes(id),
+        ).length,
+      0,
+    ),
+);
 for (const l of Object.keys(routes))
   for (const id of ["privacy", "legal", "terms"])
     assert.ok(!sitemap.includes(`/${l}/${routes[l][id]}/</loc>`));
@@ -158,7 +169,7 @@ assert.match(
   await (await fetch(origin + "/robots.txt")).text(),
   /Sitemap: https:\/\/swisspetcremation.ch\/sitemap.xml/,
 );
-const report = `# Local SEO validation\n\nChecked ${new Date().toISOString()}. Tested production build at ${origin}.\n\n- ${count}/60 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.\n- 49 canonical sitemap URLs (root + 48 non-draft translated pages). Legal drafts excluded and noindex.\n- JSON-LD parses; no LocalBusiness claims.\n- Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.\n- Missing form credentials: form absent and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.\n- robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.\n- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 49 canonical public URLs across four languages; no draft or API links.\n\nProduction DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.\n\nRoutes tested:\n${results.map((p) => "- " + p).join("\n")}\n`;
+const report = `# Local SEO validation\n\nChecked ${new Date().toISOString()}. Tested production build at ${origin}.\n\n- ${count}/${count} translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.\n- ${canonicalUrls.length} canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.\n- JSON-LD parses; no LocalBusiness claims.\n- Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.\n- Missing form credentials: form absent and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.\n- robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.\n- llms.txt returns UTF-8 plain text, describes the independent information role, and links all ${canonicalUrls.length} canonical public URLs across four languages; no draft or API links.\n\nProduction DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.\n\nRoutes tested:\n${results.map((p) => "- " + p).join("\n")}\n`;
 writeFileSync("docs/seo-validation.md", report);
 console.log(
   `PASS: ${count} translated routes, sitemap.xml, robots.txt, llms.txt, metadata, 404s, redirects, readiness.`,

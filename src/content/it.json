@@ -10,12 +10,12 @@
     "reviewed": "Contenuto verificato",
     "sources": "Fonti",
     "independent": "Informazioni indipendenti per la Svizzera",
-    "hero": "Un aiuto per un addio difficile.",
-    "intro": "Quando muore un compagno amato, anche le piccole decisioni possono pesare. Scoprite le possibilità, preparate le domande e scegliete il prossimo passo con i vostri tempi.",
+    "hero": "Era parte della famiglia.\nIl suo addio merita cura.",
+    "intro": "I suoi passi familiari. Il posto accanto a voi sul divano. Quando un animale muore, manca tutto questo. E le decisioni pratiche possono sembrare troppo difficili. Qui trovate un primo punto di riferimento, senza pressioni.",
     "role": "Swiss Pet Cremation è un sito indipendente di informazione e intermediazione. Non gestiamo un crematorio né uno studio veterinario. L’eventuale cremazione è eseguita da un fornitore distinto, in base al proprio accordo.",
-    "unavailable": "Le richieste online non sono ancora disponibili. Le guide vi aiutano a preparare le domande per un fornitore o per lo studio veterinario.",
-    "options": "Una scelta adatta a voi",
-    "optionsIntro": "La differenza principale riguarda la restituzione delle ceneri. Chiedete al fornitore cosa comprende il servizio.",
+    "unavailable": "Il modulo online non è ancora disponibile. Potete chiamare o aprire WhatsApp per fare una domanda. Il contatto non prenota ritiri né cremazioni.",
+    "options": "Capire le possibilità prima di decidere",
+    "optionsIntro": "Queste sono possibilità comuni da discutere con un fornitore di cremazione. Disponibilità e modalità variano; non si prenotano attraverso questo sito.",
     "steps": "Un passo alla volta",
     "costTitle": "Capire i costi, senza sorprese",
     "costIntro": "Chiedete un totale scritto comprensivo di cremazione, trasporto, imposte, urna e servizi facoltativi. Non esiste un prezzo unico.",
@@ -56,7 +56,31 @@
     "weightError": "Inserite un peso superiore a 0 e fino a 2000 kg, con al massimo due decimali.",
     "preferredLanguageError": "Scegliete una delle quattro lingue di contatto.",
     "messageError": "Inserite la domanda (massimo 3000 caratteri).",
-    "call": "Telefonare"
+    "call": "Telefonare",
+    "eyebrow": "Per l’amore che rimane",
+    "note": "Non occorre avere già tutte le risposte prima di contattarci.",
+    "firstTitle": "Il mio animale è morto. Cosa faccio adesso?",
+    "firstLink": "Leggere la guida ai primi passi",
+    "rememberTitle": "Uno spazio per i piccoli ricordi.",
+    "rememberBody": "Una fotografia a cui tenete. Il collare accanto a una candela. Un’urna scelta con calma, quando ve la sentirete. Non esiste un solo modo di ricordare un animale che ha condiviso la vostra quotidianità.",
+    "rememberLink": "Urne e ricordi",
+    "remembrance": "Urne e oggetti ricordo",
+    "remembranceBody": "Chiedete informazioni su un’urna semplice, un modello personalizzato o un ricordo facoltativo. Verificate cosa è incluso e cosa va concordato prima della cremazione.",
+    "contactTitle": "Cosa desiderate sapere?",
+    "contactBody": "Per iniziare basta una domanda. Chiamate o aprite WhatsApp per informarvi sulle possibilità. Questo contatto non è un servizio veterinario d’urgenza e non conferma alcuna prenotazione.",
+    "dogAlt": "Un golden retriever all’aperto con un fiore giallo in bocca",
+    "catAlt": "Un gatto bianco e nero con le zampe appoggiate su una sedia di legno",
+    "petName": "Nome dell’animale",
+    "petNameError": "Usate al massimo 100 caratteri per il nome dell’animale.",
+    "interest": "Di cosa desiderate parlare?",
+    "interestOptions": [
+      "Non so ancora",
+      "Cremazione individuale",
+      "Cremazione collettiva",
+      "Urne e ricordi",
+      "Ritiro e trasporto"
+    ],
+    "interestError": "Scegliete uno degli argomenti elencati."
   },
   "pages": {
     "home": {
@@ -68,7 +92,7 @@
           "body": "Dopo la perdita di un animale, le decisioni pratiche possono pesare. Scoprite la cremazione individuale e collettiva, poi chiedete accordi scritti a un fornitore. Prendete il tempo di cui avete bisogno."
         }
       ],
-      "reviewed": "2026-12-05"
+      "reviewed": "2026-12-06"
     },
     "overview": {
       "title": "Capire la cremazione animale",
@@ -339,6 +363,33 @@
         }
       ],
       "reviewed": "2026-12-05"
+    },
+    "firstSteps": {
+      "title": "Il mio animale è morto: cosa fare in Svizzera?",
+      "description": "I primi passi dopo la morte di un animale in Svizzera: consiglio veterinario, tipi di cremazione, trasporto e regole locali.",
+      "sections": [
+        {
+          "heading": "Contattare il veterinario",
+          "body": "Se non siete sicuri che il vostro animale sia morto, chiedete immediatamente assistenza veterinaria. Altrimenti, chiedete allo studio come procedere e custodire in sicurezza il vostro compagno fino alla consegna."
+        },
+        {
+          "heading": "Pensare alla restituzione delle ceneri",
+          "body": "Se desiderate ricevere le ceneri, informatevi sulla cremazione individuale. Con la cremazione collettiva non vengono restituite ceneri individuali. Potete fare domande prima di scegliere."
+        },
+        {
+          "heading": "Confermare direttamente gli accordi",
+          "body": "Chiedete al fornitore come gestisce identificazione, trasporto, tempi e preventivo completo scritto. Questo sito informa; non prenota cremazioni e non organizza ritiri."
+        },
+        {
+          "heading": "Altre possibilità e regole locali",
+          "body": "Informatevi presso il Comune o il servizio veterinario cantonale su sepoltura, cimiteri per animali e centri ufficiali di raccolta. Le condizioni variano secondo il luogo: non date per scontato che sia possibile seppellire un animale in giardino o su un terreno pubblico."
+        },
+        {
+          "heading": "Ricordarlo a modo vostro",
+          "body": "Potete conservare una fotografia, scrivere un bel ricordo o parlare con qualcuno che conosceva il vostro animale. Un oggetto ricordo è facoltativo. Se le decisioni vi pesano, chiedete a una persona fidata di aiutarvi a confrontare gli accordi."
+        }
+      ],
+      "reviewed": "2026-12-06"
     }
   }
 }

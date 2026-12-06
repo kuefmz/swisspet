@@ -40,6 +40,9 @@ for (const viewport of [
       const data = route.request().postDataJSON();
       if (!firstToken) firstToken = data.token;
       assert.equal(data.token, firstToken);
+      assert.equal(data.petName, "Milo");
+      assert.equal(data.weight, "12.5");
+      assert.equal(data.interest, "individual");
       if (writes === 1)
         await route.fulfill({ status: 502, json: { error: "test-only" } });
       else await route.fulfill({ status: 200, json: { success: true } });
@@ -95,10 +98,15 @@ for (const viewport of [
     await page.locator("#email").fill("mock@example.invalid");
     await page.locator("#municipality").fill("3000 Bern");
     await page.locator("#animal").selectOption("dog");
+    await page.locator("#petName").fill("Milo");
+    await page.locator("#weight").fill("12.5");
+    await page.locator("#interest").selectOption("individual");
     await page.locator("#message").fill("Dedicated browser mock only");
     await page.getByRole("button", { name: ui.submit }).click();
     await page.getByRole("status").filter({ hasText: ui.failure }).waitFor();
     assert.equal(await page.locator("#name").inputValue(), "Mock name");
+    assert.equal(await page.locator("#petName").inputValue(), "Milo");
+    assert.equal(await page.locator("#weight").inputValue(), "12.5");
     assert.equal(
       await page.locator("#message").inputValue(),
       "Dedicated browser mock only",

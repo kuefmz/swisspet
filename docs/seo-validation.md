@@ -1,14 +1,14 @@
 # Local SEO validation
 
-Checked 2026-12-06T17:45:27.958Z. Tested production build at http://127.0.0.1:3363.
+Checked 2026-12-06T19:30:50.062Z. Tested production build at http://127.0.0.1:3276.
 
-- 60/60 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
-- 49 canonical sitemap URLs (root + 48 non-draft translated pages). Legal drafts excluded and noindex.
+- 64/64 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
+- 53 canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.
 - JSON-LD parses; no LocalBusiness claims.
 - Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.
 - Missing form credentials: form absent and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.
 - robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.
-- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 49 canonical public URLs across four languages; no draft or API links.
+- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 53 canonical public URLs across four languages; no draft or API links.
 
 Production DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.
 
@@ -28,6 +28,7 @@ Routes tested:
 - /de/datenschutz/
 - /de/impressum/
 - /de/nutzungsbedingungen/
+- /de/tier-gestorben-was-tun/
 - /fr/
 - /fr/cremation-animale/
 - /fr/cremation-chien/
@@ -43,6 +44,7 @@ Routes tested:
 - /fr/confidentialite/
 - /fr/mentions-legales/
 - /fr/conditions-utilisation/
+- /fr/animal-mort-que-faire/
 - /it/
 - /it/cremazione-animali/
 - /it/cremazione-cane/
@@ -58,6 +60,7 @@ Routes tested:
 - /it/privacy/
 - /it/note-legali/
 - /it/condizioni-utilizzo/
+- /it/animale-morto-cosa-fare/
 - /en/
 - /en/pet-cremation/
 - /en/dog-cremation/
@@ -73,3 +76,4 @@ Routes tested:
 - /en/privacy/
 - /en/legal-notice/
 - /en/terms/
+- /en/pet-died-what-to-do/

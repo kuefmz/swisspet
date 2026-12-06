@@ -14,7 +14,8 @@
     "contact": "kontakt",
     "privacy": "datenschutz",
     "legal": "impressum",
-    "terms": "nutzungsbedingungen"
+    "terms": "nutzungsbedingungen",
+    "firstSteps": "tier-gestorben-was-tun"
   },
   "fr": {
     "home": "",
@@ -31,7 +32,8 @@
     "contact": "contact",
     "privacy": "confidentialite",
     "legal": "mentions-legales",
-    "terms": "conditions-utilisation"
+    "terms": "conditions-utilisation",
+    "firstSteps": "animal-mort-que-faire"
   },
   "it": {
     "home": "",
@@ -48,7 +50,8 @@
     "contact": "contatti",
     "privacy": "privacy",
     "legal": "note-legali",
-    "terms": "condizioni-utilizzo"
+    "terms": "condizioni-utilizzo",
+    "firstSteps": "animale-morto-cosa-fare"
   },
   "en": {
     "home": "",
@@ -65,6 +68,7 @@
     "contact": "contact",
     "privacy": "privacy",
     "legal": "legal-notice",
-    "terms": "terms"
+    "terms": "terms",
+    "firstSteps": "pet-died-what-to-do"
   }
 }

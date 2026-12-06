@@ -33,8 +33,11 @@ const valid = {
 };
 test("all languages have complete distinct content, routes and equivalent links", () => {
   for (const l of locales) {
-    assert.equal(Object.keys(content[l].pages).length, 15);
-    assert.equal(new Set(pageIds.map((id) => pathFor(l, id))).size, 15);
+    assert.equal(Object.keys(content[l].pages).length, pageIds.length);
+    assert.equal(
+      new Set(pageIds.map((id) => pathFor(l, id))).size,
+      pageIds.length,
+    );
     for (const id of pageIds) {
       const p = content[l].pages[id];
       assert.ok(p.title && p.description && p.sections.length);
@@ -128,4 +131,22 @@ test("WhatsApp is hidden until a valid number and contains only correct fixed me
     assert.equal(url.searchParams.get("text"), whatsappMessages[l]);
     assert.match(whatsappMessages[l], new RegExp(`SPC-${l.toUpperCase()}`));
   }
+});
+
+test("optional animal name and topic are validated and preserved in the existing message column", () => {
+  const result = validate({
+    ...valid,
+    petName: "Milo",
+    interest: "individual",
+  });
+  assert.deepEqual(result.errors, []);
+  const row = leadRow(result.lead!, "test-id", "2026-12-06T12:00:00Z", "v1");
+  assert.equal(row.length, 22);
+  assert.match(String(row[14]), /Milo/);
+  assert.ok(
+    validate({ ...valid, petName: "x".repeat(101) }).errors.includes("petName"),
+  );
+  assert.ok(
+    validate({ ...valid, interest: "booking" }).errors.includes("interest"),
+  );
 });

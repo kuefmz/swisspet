@@ -15,7 +15,7 @@ The initial attempt to download a Playwright-managed browser was blocked by the 
 
 ## Meaningful checks
 
-Initial HTML is inspected over HTTP, not just inferred from React components. Metadata uniqueness, HTML language, canonical URLs, hreflang and equivalent navigation are audited for each of 60 translated routes. The root language page plus 48 non-draft translated pages make 49 sitemap entries. Twelve legal pages remain noindex drafts. Unknown locale and path checks assert real 404 statuses, not merely error text. Missing slash asserts 308. Query duplicates assert a noindex header. Missing credentials assert no visible form and a 503 API response.
+Initial HTML is inspected over HTTP, not just inferred from React components. Metadata uniqueness, HTML language, canonical URLs, hreflang and equivalent navigation are audited for each of 64 translated routes. The root homepage plus 52 non-draft translated pages make 53 sitemap entries. Twelve legal pages remain noindex drafts. Unknown locale and path checks assert real 404 statuses, not merely error text. Missing slash asserts 308. Query duplicates assert a noindex header. Missing credentials assert no visible form and a 503 API response.
 
 Browser checks include no-JavaScript navigation, page errors, horizontal overflow, axe WCAG AA rules, desktop/mobile screenshots, failure-preserved inputs and retry-token reuse. Double-clicks are guarded in the browser. Mock adapter checks assert RAW append, exact dedicated tab and 22-column contract, confirmed-ID deduplication, authentication failure, rate limiting, append failure and recovery. No existing spreadsheet rows are modified by tests.
 

@@ -27,13 +27,20 @@ export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
             </span>
             Swiss Pet
             <br />
-            Cremation<span className="brand-country">SWITZERLAND</span>
+            Cremation<span className="brand-country">CH</span>
           </a>
           <nav aria-label={u.guides}>
-            <a href={pathFor(l, "overview")}>{u.guides}</a>
+            <a href={pathFor(l, "firstSteps")}>{u.firstLink}</a>
             <a href={pathFor(l, "costs")}>{content[l].pages.costs.title}</a>
             <a href={pathFor(l, "about")}>{content[l].pages.about.title}</a>
           </nav>
+          <a
+            className="header-phone"
+            href={`tel:${business.phone}`}
+            data-event="click_to_call"
+          >
+            {u.call} <span>{business.phone}</span>
+          </a>
           <a className="button small" href={pathFor(l, "contact")}>
             {u.contact}
             <span aria-hidden="true">

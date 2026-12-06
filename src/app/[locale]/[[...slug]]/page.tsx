@@ -17,7 +17,7 @@ import {
 } from "@/lib/site";
 import { business, enquiriesReady } from "@/lib/business";
 import { Header, Footer, WhatsApp, Call } from "@/components/Site";
-import Nature from "@/components/Nature";
+import Home from "@/components/Home";
 import Analytics from "@/components/Analytics";
 import EnquiryForm from "@/components/EnquiryForm";
 type Params = { locale: string; slug?: string[] };
@@ -135,135 +135,6 @@ function JsonLd({ l, id }: { l: Locale; id: PageId }) {
     />
   );
 }
-function Home({ l }: { l: Locale }) {
-  const c = content[l],
-    u = c.ui;
-  return (
-    <>
-      <section className="hero">
-        <div className="hero-copy">
-          <p className="eyebrow">
-            <span /> {u.independent}
-          </p>
-          <h1>{u.hero}</h1>
-          <p className="lead">{u.intro}</p>
-          <div className="actions">
-            <a className="button" href={pathFor(l, "contact")}>
-              {u.contact}
-              <span aria-hidden="true">
-                <Arrow />
-              </span>
-            </a>
-            <WhatsApp locale={l} />
-          </div>
-          <p className="quiet">{u.noBooking}</p>
-        </div>
-        <div className="hero-art">
-          <Nature />
-          <span className="art-caption" aria-hidden="true">
-            SWISS PET CREMATION
-          </span>
-        </div>
-      </section>
-      <div className="role-strip">
-        <span aria-hidden="true">
-          <Leaf />
-        </span>
-        <p>{u.role}</p>
-      </div>
-      <section className="section">
-        <p className="eyebrow">01 · {u.guides}</p>
-        <div className="section-head">
-          <h2>{u.options}</h2>
-          <p>{u.optionsIntro}</p>
-        </div>
-        <div className="option-grid">
-          {c.pages.types.sections.slice(0, 2).map((s, i) => (
-            <article className="option-card" key={s.heading}>
-              <span className="card-icon" aria-hidden="true">
-                {i === 0 ? "◯" : "◌"}
-              </span>
-              <h3>{s.heading}</h3>
-              <p>{s.body}</p>
-              <a className="text-link" href={pathFor(l, "types")}>
-                {u.more}
-                <span aria-hidden="true">
-                  <Arrow />
-                </span>
-              </a>
-            </article>
-          ))}
-        </div>
-        <div className="animal-links">
-          {(["dog", "cat", "overview"] as PageId[]).map((id) => (
-            <a key={id} href={pathFor(l, id)}>
-              {c.pages[id].title}
-              <span aria-hidden="true">
-                <Arrow />
-              </span>
-            </a>
-          ))}
-        </div>
-      </section>
-      <section className="process-section section">
-        <p className="eyebrow">02 · {c.pages.process.title}</p>
-        <h2>{u.steps}</h2>
-        <div className="steps">
-          {c.pages.process.sections.map((s, i) => (
-            <article key={s.heading}>
-              <span className="step-number">0{i + 1}</span>
-              <h3>{s.heading.slice(3)}</h3>
-              <p>{s.body}</p>
-            </article>
-          ))}
-        </div>
-        <a className="text-link" href={pathFor(l, "process")}>
-          {u.more} <Arrow />
-        </a>
-      </section>
-      <section className="section cost-section">
-        <div className="cost-motif" aria-hidden="true">
-          <span>
-            <Leaf />
-          </span>
-        </div>
-        <div>
-          <p className="eyebrow">03 · {c.pages.costs.title}</p>
-          <h2>{u.costTitle}</h2>
-          <p>{u.costIntro}</p>
-          <a className="text-link" href={pathFor(l, "costs")}>
-            {u.more} <Arrow />
-          </a>
-        </div>
-      </section>
-      <section className="section faq-section">
-        <div>
-          <p className="eyebrow">04 · {c.pages.faq.title}</p>
-          <h2>{u.faqTitle}</h2>
-          <a className="text-link" href={pathFor(l, "faq")}>
-            {u.more} <Arrow />
-          </a>
-        </div>
-        <div>
-          {c.pages.faq.sections.slice(0, 4).map((s) => (
-            <details key={s.heading}>
-              <summary>{s.heading}</summary>
-              <p>{s.body}</p>
-            </details>
-          ))}
-        </div>
-      </section>
-      <section className="contact-band">
-        <p className="eyebrow">Swiss Pet Cremation</p>
-        <h2>{u.contact}</h2>
-        <p>{enquiriesReady() ? u.noBooking : u.unavailable}</p>
-        <a className="button ivory" href={pathFor(l, "contact")}>
-          {u.contact} <Arrow />
-        </a>
-      </section>
-    </>
-  );
-}
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { l, id } = await get(params);
   const c = content[l],
@@ -345,6 +216,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                 <h2>{u.related}</h2>
                 {(
                   [
+                    "firstSteps",
                     "types",
                     "costs",
                     "process",

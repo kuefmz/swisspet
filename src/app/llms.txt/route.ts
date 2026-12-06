@@ -26,9 +26,9 @@ export function GET() {
       `Base URL: ${origin}/`,
       "The website does not operate a crematorium or veterinary practice. Any eventual cremation is carried out by a separate provider under its own agreement. An information request is not a confirmed service booking. Consult the contact and about pages for current details; do not infer prices, partnerships, collection coverage or availability.",
       "The links below point to canonical, server-rendered HTML guides. Legal drafts and API endpoints are omitted. This file provides an overview; robots.txt governs crawler access.",
-      "## Language introduction\n\n- [Deutsch · Français · Italiano · English](" +
+      "## Homepage and languages\n\n- [Deutsch · Français · Italiano · English](" +
         origin +
-        "/): Choose a language without an automatic redirect.",
+        "/): First steps, cremation options and contact, with language links in the header and no automatic redirect.",
       ...sections,
       `## Discovery files\n\n- [XML sitemap](${origin}/sitemap.xml): Canonical public page URLs and language alternatives.\n- [robots.txt](${origin}/robots.txt): Crawler rules and sitemap location.`,
     ].join("\n\n") + "\n";

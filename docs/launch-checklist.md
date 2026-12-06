@@ -39,3 +39,9 @@
 - [ ] Review source links and changed claims; dates represent genuine review, never automatic deploy time.
 - [ ] Keep location backlog unpublished until coverage and original local usefulness are confirmed.
 - [ ] Follow the 90-day plan using real Search Console data and legitimate mentions. No manufactured reviews or purchased links.
+
+## Enquiry form additions — 2026-12-06
+
+The configured form includes the owner’s name, contact details, municipality, animal type, approximate weight, optional animal name and optional topic (individual/communal cremation, urns, transport). Animal name and topic are validated server-side and included in the existing Message cell; the shared spreadsheet’s 22-column contract is unchanged. No new fields are inserted into Websiteli tabs.
+
+Live submission remains blocked by missing operator/privacy details and the unverified Google-side SPC handler. Calls and WhatsApp work independently. Do not remove readiness checks to simulate a working submission. Native translation review remains pending.

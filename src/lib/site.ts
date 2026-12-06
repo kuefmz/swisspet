@@ -6,6 +6,14 @@ export * from "./routing";
 import { type Locale, type PageId } from "./routing";
 export const content = { de, fr, it, en };
 export const sourceRefs = {
+  canton: {
+    url: "https://www.weu.be.ch/de/start/themen/veterinaerwesen/tierseuchen/umgang-mit-tierkadavern.html",
+    label: "Kanton Bern · DE",
+  },
+  firstSteps: {
+    url: "https://sts-psa.ch/de/ratgeber/tiernotfall/tier-gestorben-was-tun",
+    label: "Schweizer Tierschutz STS · DE",
+  },
   cremation: {
     url: "https://www.tierkrematorium-schweiz.ch/kremation/auftrag/",
     label: "Tierkrematorium Schafisheim · DE",
@@ -36,17 +44,19 @@ export const sourceRefs = {
   },
 };
 export function sourcesFor(id: PageId) {
-  return id === "urns"
-    ? [sourceRefs.urns]
-    : id === "transport"
-      ? [sourceRefs.national, sourceRefs.local]
-      : id === "costs"
-        ? [sourceRefs.costs]
-        : ["overview", "dog", "cat", "types", "process", "faq"].includes(id)
-          ? [sourceRefs.cremation, sourceRefs.costs]
-          : id === "privacy"
-            ? [sourceRefs.privacy, sourceRefs.transfers]
-            : [];
+  return id === "firstSteps"
+    ? [sourceRefs.firstSteps, sourceRefs.canton, sourceRefs.cremation]
+    : id === "urns"
+      ? [sourceRefs.urns]
+      : id === "transport"
+        ? [sourceRefs.national, sourceRefs.local]
+        : id === "costs"
+          ? [sourceRefs.costs]
+          : ["overview", "dog", "cat", "types", "process", "faq"].includes(id)
+            ? [sourceRefs.cremation, sourceRefs.costs]
+            : id === "privacy"
+              ? [sourceRefs.privacy, sourceRefs.transfers]
+              : [];
 }
 export const whatsappMessages = {
   en: "Hello, I found you through swisspetcremation.ch.\nI would like information about pet cremation.\nReference: SPC-EN",

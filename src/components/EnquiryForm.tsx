@@ -210,7 +210,28 @@ export default function EnquiryForm({
             </select>
             {error("animal")}
           </div>
+          {input("petName", "text", false, 100)}
           {input("weight", "text", false, 8)}
+          <div className="form-field">
+            <label htmlFor="interest">
+              {u.interest} ({u.optional})
+            </label>
+            <select
+              name="interest"
+              id="interest"
+              defaultValue=""
+              {...attrs("interest")}
+            >
+              {["", "individual", "communal", "urns", "transport"].map(
+                (value, i) => (
+                  <option key={value} value={value}>
+                    {u.interestOptions[i]}
+                  </option>
+                ),
+              )}
+            </select>
+            {error("interest")}
+          </div>
           <div className="form-field">
             <label htmlFor="preferredLanguage">{u.preferredLanguage} *</label>
             <select

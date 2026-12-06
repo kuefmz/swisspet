@@ -10,12 +10,12 @@
     "reviewed": "Inhalt geprüft",
     "sources": "Quellen",
     "independent": "Unabhängige Informationen für die Schweiz",
-    "hero": "Orientierung für einen schweren Abschied.",
-    "intro": "Wenn ein geliebtes Tier stirbt, können selbst kleine Entscheidungen schwerfallen. Lernen Sie Ihre Möglichkeiten kennen und finden Sie in Ihrem eigenen Tempo den nächsten Schritt.",
+    "hero": "Sie waren Familie.\nIhr Abschied zählt.",
+    "intro": "Die vertrauten Schritte. Der Platz neben Ihnen auf dem Sofa. Wenn ein Tier stirbt, fehlt so vieles. Und ausgerechnet dann stehen Entscheidungen an. Hier finden Sie einen ruhigen Anfang — mit verständlichen Informationen und ohne Druck.",
     "role": "Swiss Pet Cremation ist eine unabhängige Informations- und Vermittlungswebsite. Wir betreiben weder ein Tierkrematorium noch eine Tierarztpraxis. Eine allfällige Kremation übernimmt ein separater Anbieter auf Grundlage seiner eigenen Vereinbarung.",
-    "unavailable": "Online-Anfragen sind noch nicht verfügbar. Unsere Ratgeber helfen Ihnen, Fragen an einen Anbieter oder Ihre Tierarztpraxis vorzubereiten.",
-    "options": "Eine Entscheidung, die zu Ihnen passt",
-    "optionsIntro": "Der wichtigste Unterschied ist, ob Sie die Asche Ihres Tieres zurückerhalten möchten. Lassen Sie sich den Leistungsumfang erklären.",
+    "unavailable": "Das Onlineformular ist noch nicht verfügbar. Für Ihre Fragen können Sie anrufen oder WhatsApp öffnen. Dadurch wird keine Abholung oder Kremation gebucht.",
+    "options": "Die Möglichkeiten verstehen, bevor Sie entscheiden",
+    "optionsIntro": "Diese etablierten Möglichkeiten können Sie mit einem Kremationsanbieter besprechen. Verfügbarkeit und Ablauf unterscheiden sich; über diese Website werden sie nicht gebucht.",
     "steps": "Ein Schritt nach dem anderen",
     "costTitle": "Kosten verstehen, Überraschungen vermeiden",
     "costIntro": "Bitten Sie um einen schriftlichen Gesamtpreis mit Kremation, Transport, Steuern, Urne und Zusatzleistungen. Es gibt keinen einheitlichen Preis.",
@@ -56,7 +56,31 @@
     "weightError": "Geben Sie ein Gewicht über 0 bis 2000 kg mit höchstens zwei Dezimalstellen ein.",
     "preferredLanguageError": "Wählen Sie eine der vier Kontaktsprachen.",
     "messageError": "Geben Sie Ihre Frage ein (höchstens 3000 Zeichen).",
-    "call": "Anrufen"
+    "call": "Anrufen",
+    "eyebrow": "Für die Liebe, die bleibt",
+    "note": "Sie müssen nicht schon alles wissen, bevor Sie sich melden.",
+    "firstTitle": "Mein Tier ist gestorben. Was soll ich jetzt tun?",
+    "firstLink": "Die ersten Schritte nachlesen",
+    "rememberTitle": "Raum für die kleinen, unvergesslichen Dinge.",
+    "rememberBody": "Ein Lieblingsfoto. Das Halsband neben einer Kerze. Eine Urne, die Sie in Ruhe auswählen, wenn Sie bereit sind. Es gibt nicht nur einen richtigen Weg, an ein Tier zu erinnern, das Ihren Alltag geteilt hat.",
+    "rememberLink": "Urnen & Erinnerungen",
+    "remembrance": "Urnen & Erinnerungsstücke",
+    "remembranceBody": "Fragen Sie nach einer schlichten Urne, einem personalisierten Gefäss oder einem Erinnerungsstück. Klären Sie, was enthalten ist und was vor der Kremation vereinbart werden muss.",
+    "contactTitle": "Was möchten Sie wissen?",
+    "contactBody": "Eine Frage genügt für den Anfang. Rufen Sie an oder öffnen Sie WhatsApp, um sich über die Möglichkeiten zu informieren. Dieser Kontakt ist kein tierärztlicher Notdienst und keine bestätigte Kremationsbuchung.",
+    "dogAlt": "Ein Golden Retriever mit einer gelben Blume im Maul im Freien",
+    "catAlt": "Eine schwarz-weisse Katze mit den Pfoten auf einem Holzstuhl",
+    "petName": "Name des Tieres",
+    "petNameError": "Verwenden Sie höchstens 100 Zeichen für den Namen Ihres Tieres.",
+    "interest": "Worüber möchten Sie sprechen?",
+    "interestOptions": [
+      "Noch unsicher",
+      "Einzelkremation",
+      "Sammelkremation",
+      "Urnen und Erinnerung",
+      "Abholung und Transport"
+    ],
+    "interestError": "Wählen Sie eines der aufgeführten Themen."
   },
   "pages": {
     "home": {
@@ -68,7 +92,7 @@
           "body": "Nach dem Verlust eines Tieres können praktische Entscheidungen schwerfallen. Informieren Sie sich in Ihrem Tempo über Einzel- und Sammelkremation. Lassen Sie konkrete Leistungen anschliessend schriftlich von einem Anbieter bestätigen."
         }
       ],
-      "reviewed": "2026-12-05"
+      "reviewed": "2026-12-06"
     },
     "overview": {
       "title": "Tierkremation verstehen",
@@ -339,6 +363,33 @@
         }
       ],
       "reviewed": "2026-12-05"
+    },
+    "firstSteps": {
+      "title": "Tier gestorben: Was tun in der Schweiz?",
+      "description": "Die ersten Schritte nach dem Tod eines Haustieres in der Schweiz: Tierarztpraxis, Kremationsarten, Transport und örtliche Regeln.",
+      "sections": [
+        {
+          "heading": "Die Tierarztpraxis kontaktieren",
+          "body": "Wenn Sie unsicher sind, ob Ihr Tier verstorben ist, holen Sie sofort tierärztliche Hilfe. Fragen Sie andernfalls Ihre Praxis nach dem weiteren Vorgehen und der sicheren Aufbewahrung bis zur Übergabe."
+        },
+        {
+          "heading": "Über die Rückgabe der Asche nachdenken",
+          "body": "Wenn Sie die Asche zurückerhalten möchten, fragen Sie nach einer Einzelkremation. Bei einer Sammelkremation wird keine individuelle Asche zurückgegeben. Lassen Sie sich die Unterschiede erklären."
+        },
+        {
+          "heading": "Die Vereinbarungen direkt bestätigen lassen",
+          "body": "Fragen Sie den Anbieter nach Kennzeichnung, Transport, Termin und dem schriftlichen Gesamtpreis. Diese Website informiert; sie reserviert keine Kremation und organisiert keine Abholung."
+        },
+        {
+          "heading": "Weitere Möglichkeiten und örtliche Regeln",
+          "body": "Fragen Sie Ihre Gemeinde oder den kantonalen Veterinärdienst nach Tierbestattung, Tierfriedhöfen und offiziellen Sammelstellen. Die Bedingungen hängen vom Ort ab. Gehen Sie nicht davon aus, dass ein Tier im Garten oder auf öffentlichem Grund bestattet werden darf."
+        },
+        {
+          "heading": "Auf Ihre eigene Weise erinnern",
+          "body": "Vielleicht möchten Sie ein Foto aufbewahren, eine schöne Erinnerung aufschreiben oder mit jemandem sprechen, der Ihr Tier kannte. Ein Erinnerungsstück ist freiwillig. Bitten Sie einen vertrauten Menschen um Hilfe beim Vergleichen der Möglichkeiten, wenn Ihnen die Entscheidungen schwerfallen."
+        }
+      ],
+      "reviewed": "2026-12-06"
     }
   }
 }

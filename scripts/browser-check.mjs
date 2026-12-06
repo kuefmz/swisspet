@@ -26,6 +26,7 @@ for (const viewport of [
     "/en/",
     "/de/",
     "/fr/contact/",
+    "/it/animale-morto-cosa-fare/",
     "/it/costi/",
     "/en/missing-page/",
   ]) {
@@ -34,6 +35,31 @@ for (const viewport of [
     await page.goto(base + path);
     await page.waitForLoadState("networkidle");
     await verifyTagManager(page);
+    if (["/", "/en/", "/de/"].includes(path)) {
+      assert.equal(await page.locator(".language-cards").count(), 0);
+      assert.equal(await page.locator(".languages a").count(), 4);
+      const animalPhotos = page.locator(
+        ".personal-hero img, .memory-section img",
+      );
+      assert.equal(await animalPhotos.count(), 2);
+      await animalPhotos.last().scrollIntoViewIfNeeded();
+      await page.waitForFunction(() =>
+        [
+          ...document.querySelectorAll(
+            ".personal-hero img, .memory-section img",
+          ),
+        ].every((img) => img.complete && img.naturalWidth > 0),
+      );
+      await page.evaluate(() => window.scrollTo(0, 0));
+      assert.ok(
+        await page.locator(".hero-call a[href='tel:+41772653306']").count(),
+      );
+      assert.ok(
+        await page
+          .locator(".personal-copy a[href^='https://wa.me/41772653306']")
+          .count(),
+      );
+    }
     assert.ok(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,
