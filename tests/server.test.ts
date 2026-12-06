@@ -1,18 +1,22 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-// All values here are dedicated mocks. No network request reaches a live sheet.
-Object.assign(process.env, {
-  OPERATOR_NAME: "Test operator",
-  OPERATOR_ADDRESS: "Test address",
-  OPERATOR_EMAIL: "test@example.invalid",
-  PRIVACY_CONTACT_EMAIL: "privacy@example.invalid",
-  PRIVACY_NOTICE_VERSION: "test-v1",
-  LEGAL_CONTENT_APPROVED: "true",
-  ENQUIRIES_ENABLED: "true",
-  SHEETS_WEB_APP_URL: "https://script.google.com/macros/s/test/exec",
-  SHEETS_SHARED_SECRET: "test-only-server-secret-more-than-32-characters",
-  TRUSTED_CLIENT_IP_HEADER: "x-test-ip",
+import configuration from "../src/content/business.json";
+// Isolated, in-memory test configuration. No real config file or live sheet is modified.
+Object.assign(configuration.operator, {
+  name: "Test operator",
+  address: "Test address",
+  email: "test@example.invalid",
+  privacyContact: "privacy@example.invalid",
 });
+configuration.privacyNoticeVersion = "test-v1";
+configuration.features.legalContentApproved = true;
+configuration.features.enquiries = true;
+configuration.googleSheets.webAppUrl =
+  "https://script.google.com/macros/s/test/exec";
+configuration.googleSheets.adapterVerified = true;
+configuration.trustedClientIpHeader = "x-test-ip";
+process.env.SHEETS_SHARED_SECRET =
+  "test-only-server-secret-more-than-32-characters";
 const modulePromise = import("../src/lib/submit");
 async function handle(request: Request, tokenOnly = false) {
   return (await modulePromise).handle(request, tokenOnly);
@@ -39,10 +43,12 @@ const req = (data: unknown, headers: Record<string, string> = {}) =>
     body: JSON.stringify(data),
   });
 test("enquiry endpoint requires configuration and validates before network access", async () => {
-  const url = process.env.SHEETS_WEB_APP_URL;
-  delete process.env.SHEETS_WEB_APP_URL;
+  await modulePromise;
+  const { business } = await import("../src/lib/business");
+  const url = business.sheetsWebAppUrl;
+  business.sheetsWebAppUrl = "";
   assert.equal((await handle(req(payload))).status, 503);
-  process.env.SHEETS_WEB_APP_URL = url;
+  business.sheetsWebAppUrl = url;
   assert.equal(
     (await handle(req(payload, { Origin: "https://evil.invalid" }))).status,
     403,

@@ -52,8 +52,8 @@ export async function generateMetadata({
     robots: legalIds.includes(id)
       ? { index: false, follow: true }
       : { index: true, follow: true },
-    verification: process.env.GOOGLE_SITE_VERIFICATION
-      ? { google: process.env.GOOGLE_SITE_VERIFICATION }
+    verification: business.googleSiteVerification
+      ? { google: business.googleSiteVerification }
       : undefined,
     openGraph: {
       title: p.title,
@@ -273,10 +273,9 @@ export default async function Page({ params }: { params: Promise<Params> }) {
   return (
     <>
       <Header locale={l} id={id} />
-      {process.env.ANALYTICS_ENABLED === "true" &&
-        process.env.ANALYTICS_COLLECTOR_URL && (
-          <Analytics locale={l} pageId={id} />
-        )}
+      {business.analyticsEnabled && business.analyticsCollectorUrl && (
+        <Analytics locale={l} pageId={id} />
+      )}
       <main id="main">
         <JsonLd l={l} id={id} />
         {id === "home" ? (

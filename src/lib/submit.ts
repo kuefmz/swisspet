@@ -53,7 +53,7 @@ export async function handle(request: Request, tokenOnly = false) {
   if (!token)
     return json({ error: content[locale].ui.failure, renewToken: true }, 400);
   // Hosting must overwrite this header; see deployment instructions. Fail closed without it.
-  const ipHeader = process.env.TRUSTED_CLIENT_IP_HEADER;
+  const ipHeader = business.trustedClientIpHeader;
   const ip = ipHeader
     ? request.headers.get(ipHeader)?.split(",")[0].trim()
     : null;
@@ -72,11 +72,12 @@ export async function handle(request: Request, tokenOnly = false) {
   const body = JSON.stringify(payload);
   const timestamp = Date.now().toString();
   try {
-    const result = await fetch(process.env.SHEETS_WEB_APP_URL!, {
+    const result = await fetch(business.sheetsWebAppUrl, {
       method: "POST",
       redirect: "follow",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
+        type: "swiss-pet-cremation",
         body,
         timestamp,
         signature: digest({ body, timestamp }, secret),

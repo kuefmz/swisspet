@@ -1,4 +1,26 @@
 {
   "phone": "+41772653306",
-  "whatsapp": "+41772653306"
+  "whatsapp": "+41772653306",
+  "operator": {
+    "name": "",
+    "address": "",
+    "email": "",
+    "privacyContact": ""
+  },
+  "privacyNoticeVersion": "",
+  "features": {
+    "enquiries": false,
+    "legalContentApproved": false,
+    "analytics": false
+  },
+  "googleSheets": {
+    "webAppUrl": "https://script.google.com/macros/s/AKfycbyAMZy4vPe56lUmFA8-Q_MDJ-AS4aJJb0vOeiViGPneWtkYn9LKXla2BmSWflsvuE-lyw/exec",
+    "adapterVerified": false
+  },
+  "trustedClientIpHeader": "x-vercel-forwarded-for",
+  "analytics": {
+    "collectorUrl": ""
+  },
+  "googleSiteVerification": "",
+  "deploymentEnvironment": "preview"
 }

@@ -1,6 +1,6 @@
 # Browser checks
 
-Checked 2026-12-06T02:19:26.541Z against the local production build in headless Chromium.
+Checked 2026-12-06T17:15:13.145Z against the local production build in headless Chromium.
 
 - 1440px /en/: no horizontal overflow, no page JS errors, no automated WCAG AA violations
 - 1440px /de/: no horizontal overflow, no page JS errors, no automated WCAG AA violations

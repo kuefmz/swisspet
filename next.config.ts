@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import configuration from "./src/content/business.json";
 const nextConfig: NextConfig = {
   distDir: process.env.SPC_TEST_BUILD_DIR || ".next",
   trailingSlash: true,
@@ -20,8 +21,11 @@ const nextConfig: NextConfig = {
           "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none'",
       },
     ];
-    // Explicit deployment switch: production must set DEPLOYMENT_ENV=production.
-    if ((process.env.VERCEL_ENV || process.env.DEPLOYMENT_ENV) !== "production")
+    // Vercel supplies VERCEL_ENV automatically. Self-hosted deployments use the code setting.
+    if (
+      (process.env.VERCEL_ENV || configuration.deploymentEnvironment) !==
+      "production"
+    )
       headers.push({ key: "X-Robots-Tag", value: "noindex, nofollow" });
     return [{ source: "/:path*", headers }];
   },

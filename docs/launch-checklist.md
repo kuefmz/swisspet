@@ -24,7 +24,7 @@
 ## Technical and publication checks
 
 - [ ] Connect intended production hosting, DNS, TLS and apex/alternate-host redirects; no public production deployment was requested or performed.
-- [ ] Set DEPLOYMENT_ENV=production only in production, verify no staging noindex leaks. Require platform authentication/access control for previews.
+- [ ] Set the `deploymentEnvironment` code setting to `production` only for a self-hosted production deployment, verify no staging noindex leaks. Require platform authentication/access control for previews.
 - [ ] Confirm production HTTP responses, sitemap, robots, canonicals, reciprocal hreflang, 404s and query duplicate policy.
 - [ ] Manually inspect desktop/mobile and keyboard/screen-reader experience, configured form, floating WhatsApp and 200% zoom. Automated checks do not prove WCAG conformance.
 - [ ] Confirm social preview images on sharing platforms, favicon and no default Next.js branding.

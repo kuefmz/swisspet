@@ -7,7 +7,7 @@ Tests run against this repository on 2026-12-05, Node 24.22.0+, Next.js 16.5.0. 
 - `npm run build`: production compilation and static page generation, no credentials required.
 - `npm run typecheck`: TypeScript, including tests.
 - `npm run lint`: Next.js, TypeScript and accessibility lint rules. Plain anchor links are an intentional exception for minimal-JS full-document language navigation.
-- `npm test`: ten tests for route/content completeness, server validation, source metadata, signed idempotency tokens, safe cell values, WhatsApp messages, missing credentials, failure/success confirmation and Google adapter behaviour using an in-process mock. No Google account or live sheet involved.
+- `npm test`: twelve tests for route/content completeness, server validation, source metadata, signed idempotency tokens, safe cell values, WhatsApp messages, missing credentials, failure/success confirmation and Google adapter behaviour using an in-process mock. No Google account or live sheet involved.
 - `bash scripts/check-local.sh`: starts a local production server, audits all translated routes and sitemap, then runs browser checks with bundled headless Chromium. Uses a random local port, configurable by `SPC_PORT`. Logs and screenshots are ignored local artifacts.
 - `bash scripts/check-configured.sh`: isolated `.next-configured` fixture build, synthetic operator and phone, mock Sheets URL; browser intercepts token/submission calls. Never use these fixture environment values for deployment. All four language forms tested at desktop and two mobile widths. The test build remains noindex.
 
@@ -36,3 +36,9 @@ A subsequent local build and configured browser run also verified the strengthen
 The owner supplied the public Swiss phone number, now the default for call and WhatsApp links. The HTTP SEO audit verifies that number, localised WhatsApp references and all three discovery files: sitemap.xml, robots.txt and llms.txt. The sitemap and llms.txt share the same public-route allowlist, excluding legal drafts and API endpoints.
 
 The Websiteli-specific repository and connected spreadsheet were inspected with owner authorisation. Only spreadsheet metadata and header rows were read. The dedicated SPC tab was created and its 22 headers read back; no fabricated enquiry was appended. Existing-tab setup is tested to preserve all data and refuse mismatched headers. Native spreadsheet rendering and Apps Script deployment require a Google browser sign-in, which is currently unavailable. The live form connection remains incomplete until deployment and server-side configuration are verified.
+
+## Code configuration and Websiteli endpoint follow-up
+
+Non-secret settings now come from `src/content/business.json`; no feature-switch or contact environment variables are needed for publication. Tests use isolated in-memory configuration or a temporary configuration file that the browser-test script restores on exit. Server authentication secrets remain outside the repository.
+
+The existing Websiteli form endpoint was located in its named GitHub repository and checked read-only (HTTP 200 JSON health response). The website is configured to use that exact endpoint, with an explicit SPC request type. Additional routing tests verify that existing Websiteli requests are delegated unchanged and only SPC submissions reach the new namespaced handler. The live Google-side SPC update is still not installed or verified; no test lead was posted to it.

@@ -5,7 +5,7 @@ Checked official documentation on 2026-12-06. No DNS, Hostpoint account, hosting
 ## Recommended: keep the domain at Hostpoint, run Next.js on Vercel
 
 1. In Vercel, import the GitHub repository **kuefmz/swisspet**, select the Next.js preset and production branch `main`, and use Node 24. Build with `npm run build`; Vercel runs the server routes automatically. Choose a hosting plan whose terms fit this business website.
-2. Add the required environment variables from `.env.example`. The supplied call/WhatsApp number is already the default. Keep `ENQUIRIES_ENABLED=false`, `LEGAL_CONTENT_APPROVED=false` and analytics off until their launch requirements are complete. Keep preview deployments access-protected.
+2. No environment variables are required to publish the information site. Public settings and feature switches are hardcoded in `src/content/business.json`, including the supplied call/WhatsApp number. Keep the form and analytics switches off until their documented requirements are complete. Keep preview deployments access-protected.
 3. Deploy, review the preview, then open the project's domain settings. Add **swisspetcremation.ch** and **www.swisspetcremation.ch**. Configure www to redirect permanently to the apex domain, which is the site's canonical origin.
 4. Copy the exact DNS values shown for this project. They are project-specific: do not substitute a remembered generic Vercel IP or CNAME target.
 
@@ -23,11 +23,11 @@ Resolve conflicting website records only after reviewing their purpose. Preserve
 
 ## Before opening enquiries
 
-The shared Websiteli spreadsheet now has the dedicated SPC tab, but the authenticated Apps Script web app still needs deployment. Set `SHEETS_WEB_APP_URL` and `SHEETS_SHARED_SECRET` on the website server, with the matching `SPREADSHEET_ID` and `SPC_SECRET` in Google Script Properties. Do not point the SPC adapter at Websiteli's unmodified opaque form endpoint.
+The shared Websiteli spreadsheet already has the dedicated SPC tab. The exact existing Websiteli Apps Script endpoint is now configured in code. Install the provided namespaced SPC handler and router in that same Google project, preserving the legacy handlers. Set its private `SPC_SPREADSHEET_ID` and `SPC_SECRET` properties. The matching authentication secret must stay in secure server-side hosting configuration; it cannot be put in this public repository. Run the read-only `npm run verify:sheets` check before marking the adapter verified in code.
 
-Supply the operator name, postal address, monitored email, privacy contact and actual retention/processor/transfer practices. Replace and review the legal drafts in all four languages. Set the approved privacy notice version. Verify the host-overwritten client-IP header before setting `TRUSTED_CLIENT_IP_HEADER`. Test appends and retries against a dedicated test spreadsheet first, then verify the live destination without fabricated lead rows. Only then enable enquiries and rebuild.
+Supply the operator name, postal address, monitored email, privacy contact and actual retention/processor/transfer practices. Replace and review the legal drafts in all four languages. Set the approved privacy notice version. Verify the host-overwritten client-IP header before choosing `trustedClientIpHeader` in the code configuration. Test appends and retries against a dedicated test spreadsheet first, then verify the live destination without fabricated lead rows. Only then enable enquiries and rebuild.
 
-Vercel production/preview detection uses `VERCEL_ENV`. For another host, explicitly set `DEPLOYMENT_ENV=production` only on the real public deployment. Confirm production responses have no staging noindex header. The privacy/legal drafts remain noindex until their content and central draft policy are updated deliberately.
+Vercel production/preview detection uses `VERCEL_ENV`. For another host, set `deploymentEnvironment` to `production` in `src/content/business.json` only on the real public deployment. Confirm production responses have no staging noindex header. The privacy/legal drafts remain noindex until their content and central draft policy are updated deliberately.
 
 ## Alternative: run everything on Hostpoint
 

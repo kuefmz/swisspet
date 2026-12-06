@@ -1,6 +1,6 @@
 # Local SEO validation
 
-Checked 2026-12-06T02:19:10.636Z. Tested production build at http://127.0.0.1:3224.
+Checked 2026-12-06T17:14:55.795Z. Tested production build at http://127.0.0.1:4084.
 
 - 60/60 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
 - 49 canonical sitemap URLs (root + 48 non-draft translated pages). Legal drafts excluded and noindex.

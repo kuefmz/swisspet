@@ -1,6 +1,6 @@
 # Measurement and Search Console
 
-Analytics is disabled unless `ANALYTICS_ENABLED=true` AND `ANALYTICS_COLLECTOR_URL` is configured. The optional aggregate HTTPS collector receives only `{event,language,pageId}` via a same-origin relay. No default collector is supplied. Optional bearer credentials stay server-side. The CSP permits only same-origin client requests; no analytics scripts, cookies or external widgets are embedded.
+Analytics is disabled unless `features.analytics` is `true` AND `analytics.collectorUrl` is configured in `src/content/business.json`. The optional aggregate HTTPS collector receives only `{event,language,pageId}` via a same-origin relay. No default collector is supplied. Optional bearer credentials stay server-side. The CSP permits only same-origin client requests; no analytics scripts, cookies or external widgets are embedded.
 
 Review and disclose the actual collector, hosting logs, retention and transfers before enabling. The relay sends no raw IP, identifier, UTM, full URL, referrer, email, phone or message. Third-party collector access logs and forwarded request metadata still need review. The event receiver should enforce its own quotas. Analytics must never affect submission success.
 
@@ -14,7 +14,7 @@ Review and disclose the actual collector, hosting logs, retention and transfers 
 
 ## Google Search Console
 
-1. Add Domain property `swisspetcremation.ch` in the operator's Google Search Console account. Publish the exact DNS TXT token supplied there. Do not invent a token. The optional `GOOGLE_SITE_VERIFICATION` supports URL-prefix HTML meta verification if that method is chosen instead; rebuild after setting it.
+1. Add Domain property `swisspetcremation.ch` in the operator's Google Search Console account. Publish the exact DNS TXT token supplied there. Do not invent a token. The optional `googleSiteVerification` code setting supports URL-prefix HTML meta verification if that method is chosen instead; rebuild after setting it.
 2. Verify production DNS/TLS and host redirects. Confirm `X-Robots-Tag` does not contain noindex on production, while preview deployments are access-protected and noindex.
 3. Submit `https://swisspetcremation.ch/sitemap.xml` after launch. It contains root and public canonical translated pages, not legal drafts or hypothetical regional pages.
 4. Inspect the root and a sample of each language/page family. Check rendered HTML, selected canonical and crawl availability. Verify equivalent language navigation and hreflang using independent tools where helpful. No automatic indexing is promised.

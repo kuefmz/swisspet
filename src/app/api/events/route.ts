@@ -1,9 +1,7 @@
+import { business } from "@/lib/business";
 import { isLocale, pageIds } from "@/lib/site";
 export async function POST(request: Request) {
-  if (
-    process.env.ANALYTICS_ENABLED !== "true" ||
-    !process.env.ANALYTICS_COLLECTOR_URL
-  )
+  if (!business.analyticsEnabled || !business.analyticsCollectorUrl)
     return new Response(null, { status: 204 });
   if (request.headers.get("origin") !== new URL(request.url).origin)
     return new Response(null, { status: 403 });
@@ -24,7 +22,7 @@ export async function POST(request: Request) {
     )
       return new Response(null, { status: 400 });
     // Deliberately omit IP, URL, referrer, identifiers and all enquiry content. Never forward input wholesale.
-    const url = new URL(process.env.ANALYTICS_COLLECTOR_URL);
+    const url = new URL(business.analyticsCollectorUrl);
     if (url.protocol !== "https:") return new Response(null, { status: 503 });
     await fetch(url, {
       method: "POST",

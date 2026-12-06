@@ -10,7 +10,9 @@
     "typecheck": "tsc --noEmit",
     "test": "node --conditions=react-server --import tsx --test tests/*.test.ts",
     "validate:seo": "node scripts/validate-seo.mjs",
-    "test:browser": "node scripts/browser-check.mjs"
+    "test:browser": "node scripts/browser-check.mjs",
+    "verify:sheets": "node scripts/verify-sheets.mjs",
+    "build:sheets-adapter": "node scripts/build-websiteli-adapter.mjs"
   },
   "dependencies": {
     "next": "16.5.0",
