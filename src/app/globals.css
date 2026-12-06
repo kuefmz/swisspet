@@ -1004,3 +1004,10 @@ body:has(.whatsapp-floating) footer {
   min-height: 32px;
   padding: 3px 0;
 }
+
+.enquiry-fields {
+  border: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}

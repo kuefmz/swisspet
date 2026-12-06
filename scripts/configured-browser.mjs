@@ -117,6 +117,23 @@ for (const viewport of [
     );
     await context.close();
   }
+const noJs = await browser.newContext({
+  javaScriptEnabled: false,
+  viewport: { width: 390, height: 844 },
+});
+const noJsPage = await noJs.newPage();
+const routeMap = JSON.parse(readFileSync("src/content/routes.json"));
+for (const language of ["de", "fr", "it", "en"]) {
+  await noJsPage.goto(base + `/${language}/${routeMap[language].contact}/`);
+  assert.equal(await noJsPage.locator("form").getAttribute("method"), "post");
+  assert.ok(await noJsPage.locator("#name").isDisabled());
+  assert.ok(await noJsPage.locator("form button[type=submit]").isDisabled());
+  assert.ok(await noJsPage.locator("noscript").textContent());
+}
+await noJs.close();
+checks.push(
+  "JavaScript disabled, all four languages: form fields and submit stay disabled; method=POST prevents enquiry values in URLs.",
+);
 await browser.close();
 writeFileSync(
   "docs/configured-browser-results.md",

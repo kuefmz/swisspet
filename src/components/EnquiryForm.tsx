@@ -1,9 +1,13 @@
 "use client";
 import { Arrow } from "@/components/Icons";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { languages, locales, pathFor, type Locale } from "@/lib/routing";
 import type { Field } from "@/lib/enquiry";
+const subscribeToHydration = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
+
 export default function EnquiryForm({
   locale,
   ui: u,
@@ -11,6 +15,11 @@ export default function EnquiryForm({
   locale: Locale;
   ui: (typeof import("@/content/en.json"))["ui"];
 }) {
+  const hydrated = useSyncExternalStore(
+    subscribeToHydration,
+    clientReady,
+    serverReady,
+  );
   const [errors, setErrors] = useState<Field[]>([]);
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
@@ -141,89 +150,110 @@ export default function EnquiryForm({
     );
   }
   return (
-    <form onSubmit={submit} noValidate aria-label={u.contact}>
+    <form
+      method="post"
+      action="/api/enquiries/"
+      onSubmit={submit}
+      noValidate
+      aria-label={u.contact}
+    >
       <noscript>
         <p className="nojs">{u.nojs}</p>
       </noscript>
-      <p className="form-notice">{u.required}</p>
-      {errors.length > 0 && (
-        <div className="error-summary" ref={summary} tabIndex={-1} role="alert">
-          <p>{u.errors}</p>
-          <ul>
-            {errors.map((f) => (
-              <li key={f}>
-                <a href={`#${f}`}>{u[f]}</a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
-      <div className="honeypot" aria-hidden="true">
-        <label htmlFor="website">Website</label>
-        <input id="website" name="website" tabIndex={-1} autoComplete="off" />
-      </div>
-      <div className="form-grid">
-        {input("name", "text", true, 100)}
-        {input("email", "email", true, 254)}
-        {input("phone", "tel", false, 40)}
-        {input("municipality", "text", true, 120)}
-        <div className="form-field">
-          <label htmlFor="animal">{u.animal} *</label>
-          <select
-            name="animal"
-            id="animal"
-            required
-            defaultValue=""
-            {...attrs("animal")}
+      <fieldset
+        className="enquiry-fields"
+        disabled={!hydrated}
+        aria-label={u.contact}
+      >
+        <p className="form-notice">{u.required}</p>
+        {errors.length > 0 && (
+          <div
+            className="error-summary"
+            ref={summary}
+            tabIndex={-1}
+            role="alert"
           >
-            <option value="">{u.choose}</option>
-            {(["dog", "cat", "other"] as const).map((x) => (
-              <option key={x} value={x}>
-                {u[x]}
-              </option>
-            ))}
-          </select>
-          {error("animal")}
+            <p>{u.errors}</p>
+            <ul>
+              {errors.map((f) => (
+                <li key={f}>
+                  <a href={`#${f}`}>{u[f]}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <div className="honeypot" aria-hidden="true">
+          <label htmlFor="website">Website</label>
+          <input id="website" name="website" tabIndex={-1} autoComplete="off" />
         </div>
-        {input("weight", "text", false, 8)}
+        <div className="form-grid">
+          {input("name", "text", true, 100)}
+          {input("email", "email", true, 254)}
+          {input("phone", "tel", false, 40)}
+          {input("municipality", "text", true, 120)}
+          <div className="form-field">
+            <label htmlFor="animal">{u.animal} *</label>
+            <select
+              name="animal"
+              id="animal"
+              required
+              defaultValue=""
+              {...attrs("animal")}
+            >
+              <option value="">{u.choose}</option>
+              {(["dog", "cat", "other"] as const).map((x) => (
+                <option key={x} value={x}>
+                  {u[x]}
+                </option>
+              ))}
+            </select>
+            {error("animal")}
+          </div>
+          {input("weight", "text", false, 8)}
+          <div className="form-field">
+            <label htmlFor="preferredLanguage">{u.preferredLanguage} *</label>
+            <select
+              id="preferredLanguage"
+              name="preferredLanguage"
+              required
+              defaultValue={locale}
+              {...attrs("preferredLanguage")}
+            >
+              {locales.map((l) => (
+                <option lang={l} value={l} key={l}>
+                  {languages[l]}
+                </option>
+              ))}
+            </select>
+            {error("preferredLanguage")}
+          </div>
+        </div>
         <div className="form-field">
-          <label htmlFor="preferredLanguage">{u.preferredLanguage} *</label>
-          <select
-            id="preferredLanguage"
-            name="preferredLanguage"
+          <label htmlFor="message">{u.message} *</label>
+          <textarea
+            id="message"
+            name="message"
             required
-            defaultValue={locale}
-            {...attrs("preferredLanguage")}
-          >
-            {locales.map((l) => (
-              <option lang={l} value={l} key={l}>
-                {languages[l]}
-              </option>
-            ))}
-          </select>
-          {error("preferredLanguage")}
+            maxLength={3000}
+            {...attrs("message")}
+          />
+          {error("message")}
         </div>
-      </div>
-      <div className="form-field">
-        <label htmlFor="message">{u.message} *</label>
-        <textarea
-          id="message"
-          name="message"
-          required
-          maxLength={3000}
-          {...attrs("message")}
-        />
-        {error("message")}
-      </div>
-      <p className="form-notice">
-        {u.notice} <a href={pathFor(locale, "privacy")}>{u.privacyLink}</a>
-      </p>
-      <button className="button" disabled={busy || saved} type="submit">
-        {busy ? u.saving : u.submit}
-        <span aria-hidden="true">
-          <Arrow />
-        </span>
-      </button>
+        <p className="form-notice">
+          {u.notice} <a href={pathFor(locale, "privacy")}>{u.privacyLink}</a>
+        </p>
+        <button
+          className="button"
+          disabled={!hydrated || busy || saved}
+          type="submit"
+        >
+          {busy ? u.saving : u.submit}
+          <span aria-hidden="true">
+            <Arrow />
+          </span>
+        </button>
+      </fieldset>
       <div
         className="form-status notice"
         ref={statusRef}

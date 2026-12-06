@@ -24,3 +24,9 @@ Browser checks include no-JavaScript navigation, page errors, horizontal overflo
 Automated accessibility checks do not prove full WCAG 2.2 AA compliance. Human keyboard, screen-reader, zoom and actual-device testing remains required. Browser response mocks establish UI behaviour, not Google delivery. Apps Script locking is implemented with Google's ScriptLock; true parallel calls, timeout ambiguity and Google quotas need verification against a dedicated test deployment, not the live Websiteli sheet.
 
 No production deployment, DNS/TLS check, live Google authentication/destination verification, Search Console verification or live WhatsApp recipient verification was performed. No guaranteed field CWV or SEO ranking results are claimed. Core Web Vitals require production measurement and representative traffic.
+
+## Follow-up verification on 2026-12-06
+
+GitHub Actions run 47595722456 passed the production build, type check, lint, ten automated tests, 60-route SEO audit and both browser suites on a clean runner. The test scripts now create their temporary directories themselves.
+
+A subsequent local build and configured browser run also verified the strengthened no-JavaScript fallback in all four languages: form controls stay disabled until hydration, and an explicit POST method prevents personal values appearing in a URL. Local lint, type checking and all ten automated tests passed with that change. No live Google Sheet was read or written.
