@@ -1,6 +1,10 @@
 # Measurement and Search Console
 
-Analytics is disabled unless `features.analytics` is `true` AND `analytics.collectorUrl` is configured in `src/content/business.json`. The optional aggregate HTTPS collector receives only `{event,language,pageId}` via a same-origin relay. No default collector is supplied. Optional bearer credentials stay server-side. The CSP permits only same-origin client requests; no analytics scripts, cookies or external widgets are embedded.
+Google Tag Manager container `GTM-ND5MHH2S` is configured in `src/content/business.json` and loads asynchronously on the language gateway, translated pages and 404 page. Clear `googleTagManagerId` to disable it; no environment variable is required. The data layer and denied defaults for analytics/ad storage, ad user data and ad personalisation are set before the loader. This does not prevent all Google network requests or establish legal compliance. Review and publish the actual container tags and implement consent updates where required. Custom tags must respect consent; their behaviour cannot be verified from this repository. No enquiry data is added to the data layer by the website.
+
+CSP permits the exact Google Tag Manager host for scripts, images and connections. Other tag destinations require explicit CSP changes after review; arbitrary hosts and unsafe-eval are not enabled. Browser tests mock the Google loader, so they verify installation without executing the live container.
+
+The separate aggregate event relay is disabled unless `features.analytics` is `true` AND `analytics.collectorUrl` is configured in `src/content/business.json`. The optional aggregate HTTPS collector receives only `{event,language,pageId}` via a same-origin relay. No default collector is supplied. Optional bearer credentials stay server-side. This relay is independent of the configured Google Tag Manager container.
 
 Review and disclose the actual collector, hosting logs, retention and transfers before enabling. The relay sends no raw IP, identifier, UTM, full URL, referrer, email, phone or message. Third-party collector access logs and forwarded request metadata still need review. The event receiver should enforce its own quotas. Analytics must never affect submission success.
 

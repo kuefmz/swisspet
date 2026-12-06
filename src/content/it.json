@@ -298,6 +298,10 @@
         {
           "heading": "Telefono e WhatsApp",
           "body": "WhatsApp è un canale di contatto esterno facoltativo. Il collegamento apre WhatsApp, un servizio di Meta soggetto alla propria informativa sulla privacy. Il messaggio precompilato non contiene dati inseriti nel modulo del sito. Un clic non invia messaggi e non crea una richiesta in Google Sheets. Le chiamate passano dal vostro servizio telefonico."
+        },
+        {
+          "heading": "Google Tag Manager",
+          "body": "Questo sito carica Google Tag Manager, un servizio di Google per gestire i tag del sito. Il caricamento del contenitore trasmette informazioni tecniche di connessione a Google. Il consenso alla memorizzazione per analisi e pubblicità è inizialmente impostato su negato. Ogni ulteriore trattamento dipende dai tag e dalle impostazioni di consenso pubblicati nel contenitore. Il sito non aggiunge nomi, indirizzi e-mail, numeri di telefono o messaggi delle richieste al proprio livello dati. L’informativa completa specifica del gestore e la configurazione del contenitore devono ancora essere verificate."
         }
       ],
       "reviewed": "2026-12-06"

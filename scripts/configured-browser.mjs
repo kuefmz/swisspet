@@ -1,3 +1,4 @@
+import { mockTagManager, verifyTagManager } from "./mock-tag-manager.mjs";
 import { chromium } from "@playwright/test";
 import serverChromium from "@sparticuz/chromium";
 import AxeBuilder from "@axe-core/playwright";
@@ -19,6 +20,7 @@ for (const viewport of [
     const ui = JSON.parse(readFileSync(`src/content/${l}.json`)).ui;
     const routes = JSON.parse(readFileSync("src/content/routes.json"));
     const context = await browser.newContext({ viewport });
+    await mockTagManager(context);
     const page = await context.newPage();
     let writes = 0;
     let firstToken = "";
@@ -44,6 +46,7 @@ for (const viewport of [
     });
     await page.goto(base + `/${l}/${routes[l].contact}/`);
     await page.waitForLoadState("networkidle");
+    await verifyTagManager(page);
     await page.getByRole("button", { name: ui.submit }).click();
     await page.locator(".error-summary").waitFor({ state: "visible" });
     assert.equal(

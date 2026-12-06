@@ -1,3 +1,4 @@
+import GoogleTagManager from "@/components/GoogleTagManager";
 import { isLocale, locales } from "@/lib/site";
 import { notFound } from "next/navigation";
 export function generateStaticParams() {
@@ -14,7 +15,10 @@ export default async function Layout({
   if (!isLocale(locale)) notFound();
   return (
     <html lang={locale}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <GoogleTagManager />
+      </body>
     </html>
   );
 }

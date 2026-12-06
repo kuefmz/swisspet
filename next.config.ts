@@ -8,6 +8,8 @@ const nextConfig: NextConfig = {
     rules: { "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" } },
   },
   async headers() {
+    const gtmEnabled = /^GTM-[A-Z0-9]+$/.test(configuration.googleTagManagerId);
+    const gtmOrigin = gtmEnabled ? " https://www.googletagmanager.com" : "";
     const headers = [
       { key: "X-Content-Type-Options", value: "nosniff" },
       { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
@@ -17,8 +19,7 @@ const nextConfig: NextConfig = {
       },
       {
         key: "Content-Security-Policy",
-        value:
-          "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none'",
+        value: `default-src 'self'; script-src 'self' 'unsafe-inline'${gtmOrigin}; style-src 'self' 'unsafe-inline'; img-src 'self' data:${gtmOrigin}; font-src 'self'; connect-src 'self'${gtmOrigin}; frame-ancestors 'none'; form-action 'self'; base-uri 'self'; object-src 'none'`,
       },
     ];
     // Vercel supplies VERCEL_ENV automatically. Self-hosted deployments use the code setting.

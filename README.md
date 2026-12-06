@@ -1,6 +1,6 @@
 # Swiss Pet Cremation
 
-Four-language independent information and referral website for Switzerland. Next.js 16.5 App Router, React 19.3, TypeScript, Tailwind 4.3; npm lockfile committed. Editorial content is statically generated. No editorial database, remote fonts, third-party widgets or default analytics.
+Four-language independent information and referral website for Switzerland. Next.js 16.5 App Router, React 19.3, TypeScript, Tailwind 4.3; npm lockfile committed. Editorial content is statically generated. No editorial database, remote fonts, third-party widgets. Google Tag Manager `GTM-ND5MHH2S` is installed with denied default consent; see docs/measurement.md.
 
 ## Local setup
 
@@ -61,4 +61,4 @@ See `docs/hostpoint-deployment.md` for connecting the Hostpoint-registered domai
 
 `src/content/business.json` is the single editable configuration for public operator details, the phone/WhatsApp number, feature switches, the existing Websiteli endpoint, analytics destination, Search Console token and non-Vercel deployment mode. Do not add these settings as environment variables. Vercel supplies `VERCEL_ENV` automatically; it is not a setting you need to enter.
 
-The form remains off because the operator/legal content and Google-side SPC adapter are not complete. Legal approval is not a technical switch that can replace a real review. Analytics stays off because no collector is configured. Calls and WhatsApp are already enabled. `.env.example` lists only optional server authentication secrets, which must never be committed to this public repository.
+The form remains off because the operator/legal content and Google-side SPC adapter are not complete. Legal approval is not a technical switch that can replace a real review. The aggregate event relay stays off because no collector is configured. Google Tag Manager is configured separately via `googleTagManagerId`; clear this code setting to disable it. Its published tags and consent setup still need verification. Calls and WhatsApp are already enabled. `.env.example` lists only optional server authentication secrets, which must never be committed to this public repository.

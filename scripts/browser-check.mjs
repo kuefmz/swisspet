@@ -1,3 +1,4 @@
+import { mockTagManager, verifyTagManager } from "./mock-tag-manager.mjs";
 import serverChromium from "@sparticuz/chromium";
 import { chromium } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
@@ -18,12 +19,21 @@ for (const viewport of [
   { width: 320, height: 740 },
 ]) {
   const context = await browser.newContext({ viewport });
+  await mockTagManager(context);
   const page = await context.newPage();
-  for (const path of ["/en/", "/de/", "/fr/contact/", "/it/costi/"]) {
+  for (const path of [
+    "/",
+    "/en/",
+    "/de/",
+    "/fr/contact/",
+    "/it/costi/",
+    "/en/missing-page/",
+  ]) {
     const errors = [];
     page.on("pageerror", (err) => errors.push(err.message));
     await page.goto(base + path);
     await page.waitForLoadState("networkidle");
+    await verifyTagManager(page);
     assert.ok(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= window.innerWidth,
@@ -49,7 +59,7 @@ for (const viewport of [
         fullPage: true,
       });
     checks.push(
-      `${viewport.width}px ${path}: no horizontal overflow, no page JS errors, no automated WCAG AA violations`,
+      `${viewport.width}px ${path}: GTM initialised once (Google loader mocked), no horizontal overflow, no page JS errors, no automated WCAG AA violations`,
     );
   }
   await context.close();

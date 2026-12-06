@@ -1,6 +1,10 @@
+import GoogleTagManager from "@/components/GoogleTagManager";
 export default function NotFound() {
   return (
     <html lang="en">
+      <head>
+        <title>Page not found · Swiss Pet Cremation</title>
+      </head>
       <body>
         <main className="not-found">
           <p className="eyebrow">404 · Swiss Pet Cremation</p>
@@ -23,6 +27,7 @@ export default function NotFound() {
             </a>
           </nav>
         </main>
+        <GoogleTagManager />
       </body>
     </html>
   );

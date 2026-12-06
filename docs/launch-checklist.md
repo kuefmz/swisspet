@@ -31,7 +31,7 @@
 - [ ] Verify CSP/security headers and monitoring. Keep payloads/secrets out of logs. No database or customer Google login is required.
 - [ ] Confirm Search Console ownership and submit sitemap. Check indexing without claiming guaranteed results.
 - [ ] Measure production field CWV when traffic permits: LCP <2.5s, INP <200ms, CLS <0.1 are targets, not guaranteed lab results.
-- [ ] Keep analytics off until an actual privacy-reviewed collector is configured. Validate event payloads contain no personal information.
+- [ ] Review the configured GTM-ND5MHH2S container, published tags, consent updates and Google privacy disclosures. Keep the separate aggregate relay off until an actual privacy-reviewed collector is configured. Validate event payloads contain no personal information.
 
 ## Editorial maintenance
 
