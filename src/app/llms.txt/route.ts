@@ -16,7 +16,7 @@ export function GET() {
       const page = translation.pages[id];
       return `- [${page.title}](${origin}${pathFor(locale, id)}): ${page.description}`;
     });
-    return `## ${languages[locale]} (${locale}-CH)\n\n${translation.ui.role}\n\n${links.join("\n")}`;
+    return `## ${languages[locale]} (${locale}-CH)\n\n${links.join("\n")}`;
   });
 
   const text =

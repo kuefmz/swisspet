@@ -143,7 +143,6 @@ export function Footer({ locale: l }: { locale: Locale }) {
             </span>
           </a>
           <p className="footer-line">{c.ui.footer}</p>
-          <p className="role">{c.ui.role}</p>
           {business.operator && (
             <address>
               {business.operator}
