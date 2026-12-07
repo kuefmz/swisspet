@@ -114,7 +114,7 @@ function doPost(e) {
       row[3] !== data.id ||
       row[4] !== data.at ||
       !["de", "fr", "it", "en"].includes(row[6]) ||
-      !/^https:\/\/swisspetcremation\.ch\/(de\/kontakt|fr\/contact|it\/contatti|en\/contact)\/$/.test(
+      !/^https:\/\/swisspetcremation\.ch\/(?:|(?:de|fr|it|en)\/|(?:de\/kontakt|fr\/contact|it\/contatti|en\/contact)\/)$/.test(
         row[5],
       )
     )

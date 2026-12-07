@@ -168,6 +168,6 @@ await nojs.close();
 await browser.close();
 writeFileSync(
   "docs/browser-results.md",
-  `# Browser checks\n\nChecked ${new Date().toISOString()} against the local production build in headless Chromium.\n\n${checks.map((s) => "- " + s).join("\n")}\n\nScreenshots are local test artifacts in test-results/. Automated accessibility checks do not establish full WCAG compliance. Human screen-reader, mobile-device and production field-performance checks remain pending. Missing form credentials expose no enquiry form; owner-supplied call/WhatsApp channels are configured. Configured fixture mode is checked separately in configured-browser-results.md.\n`,
+  `# Browser checks\n\nChecked ${new Date().toISOString()} against the local production build in headless Chromium.\n\n${checks.map((s) => "- " + s).join("\n")}\n\nScreenshots are local test artifacts in test-results/. Automated accessibility checks do not establish full WCAG compliance. Human screen-reader, mobile-device and production field-performance checks remain pending. Without direct-delivery credentials, homepage and contact forms offer explicit device-only WhatsApp drafts; the server refuses collection. Owner-supplied call/WhatsApp channels are configured. Configured fixture mode is checked separately in configured-browser-results.md.\n`,
 );
 console.log(checks.join("\n"));

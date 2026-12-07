@@ -73,7 +73,11 @@ for (const [l, pages] of Object.entries(routes))
       );
     }
     if (id === "contact") {
-      assert.ok(!html.includes("<form"), path + " disabled form");
+      assert.ok(html.includes("<form"), path + " enabled draft form");
+      assert.ok(
+        html.includes('class="form-notice draft-explanation"'),
+        path + " explicit draft delivery",
+      );
     }
     if (["privacy", "legal", "terms"].includes(id))
       assert.match(html, /<meta name="robots" content="noindex, follow"/);

@@ -112,7 +112,13 @@ test("Google adapter confirms append, deduplicates retries, checks auth, throttl
   assert.throws(() => context.setupSpcTab(), /different headers/);
   headers[0] = "Source";
   assert.equal(rows.length, 0);
-  function send(id: string, client = "a".repeat(64), signatureValid = true) {
+  function send(
+    id: string,
+    client = "a".repeat(64),
+    signatureValid = true,
+    formPage = "contact",
+    locale = "fr",
+  ) {
     const lead = validate({
       name: "=1+1",
       email: "test@example.invalid",
@@ -120,7 +126,8 @@ test("Google adapter confirms append, deduplicates retries, checks auth, throttl
       animal: "cat",
       preferredLanguage: "fr",
       message: "Mock only",
-      locale: "fr",
+      locale,
+      formPage,
     }).lead!;
     const at = new Date().toISOString();
     const body = JSON.stringify({
@@ -154,4 +161,26 @@ test("Google adapter confirms append, deduplicates retries, checks auth, throttl
   assert.equal(rows.length, 4);
   assert.equal(send("92345678-1234-1234-1234-123456789012").code, "rate");
   assert.equal(rows[0][7], "'=1+1");
+  for (const [index, locale] of ["de", "fr", "it", "en"].entries()) {
+    const response = send(
+      `${index + 1}2345678-5678-1234-1234-123456789012`,
+      "c".repeat(64),
+      true,
+      "home",
+      locale,
+    );
+    assert.equal(response.ok, true, `homepage quote accepted: ${locale}`);
+    assert.equal(rows.at(-1)![6], locale);
+    assert.equal(rows.at(-1)![5], `https://swisspetcremation.ch/${locale}/`);
+  }
+  assert.equal(
+    send(
+      "12345678-9999-1234-1234-123456789012",
+      "d".repeat(64),
+      true,
+      "root",
+      "en",
+    ).ok,
+    true,
+  );
 });

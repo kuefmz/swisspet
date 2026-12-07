@@ -1,6 +1,6 @@
 # Analytics browser validation
 
-Checked 2026-12-07T10:32:00.614Z on the local production build, with Google mocked. These checks do not verify receipt inside the private GA4 property.
+Checked 2026-12-07T11:31:39.852Z on the local production build, with Google mocked. These checks do not verify receipt inside the private GA4 property.
 
 - de: no Google before consent or after decline/reload, accessible mobile consent, optional acceptance loads one GA tag, one clean page view and WhatsApp event, withdrawal unloads Google.
 - fr: no Google before consent or after decline/reload, accessible mobile consent, optional acceptance loads one GA tag, one clean page view and WhatsApp event, withdrawal unloads Google.

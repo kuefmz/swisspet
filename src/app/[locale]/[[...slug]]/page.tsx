@@ -13,6 +13,7 @@ import {
   alternates,
   legalIds,
   sourcesFor,
+  whatsappUrl,
   type Locale,
   type PageId,
 } from "@/lib/site";
@@ -233,11 +234,16 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                 )}
                 {id === "contact" && (
                   <div className="enquiry-panel">
-                    {enquiriesReady() ? (
-                      <EnquiryForm locale={l} ui={u} />
-                    ) : (
-                      <p className="notice">{u.unavailable}</p>
-                    )}
+                    <EnquiryForm
+                      locale={l}
+                      ui={u}
+                      enabled={
+                        enquiriesReady() ||
+                        Boolean(whatsappUrl(business.whatsapp, l))
+                      }
+                      delivery={enquiriesReady() ? "sheets" : "whatsappDraft"}
+                      whatsappHref={whatsappUrl(business.whatsapp, l) || ""}
+                    />
                     <div className="actions">
                       <Call locale={l} />
                       <WhatsApp locale={l} />

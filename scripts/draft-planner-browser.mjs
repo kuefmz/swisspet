@@ -101,6 +101,19 @@ for (const locale of ["de", "fr", "it", "en"]) {
   checks.push(
     `${locale}: enabled draft validates, makes no submission request, keeps private data out of WhatsApp URLs and analytics, requires manual send; planner toggles/reset and stores no choices.`,
   );
+  const contactSlug = {
+    de: "kontakt",
+    fr: "contact",
+    it: "contatti",
+    en: "contact",
+  }[locale];
+  await page.goto(base + `/${locale}/${contactSlug}/`);
+  assert.ok(await page.locator("#name").isEnabled());
+  assert.ok(await page.locator(".draft-explanation").isVisible());
+  assert.equal(requests, 0);
+  checks.push(
+    `${locale}: contact-page form is enabled with explicit local draft delivery.`,
+  );
   await context.close();
 }
 await browser.close();
