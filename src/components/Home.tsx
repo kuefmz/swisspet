@@ -1,9 +1,12 @@
+import Planner from "./Planner";
+import BlogList from "./BlogList";
+import { business } from "@/lib/business";
 import EnquiryForm from "./EnquiryForm";
 import { enquiriesReady } from "@/lib/business";
 import Image from "next/image";
 import { Arrow } from "./Icons";
 import { Call, WhatsApp } from "./Site";
-import { content, pathFor, type Locale } from "@/lib/site";
+import { content, pathFor, type Locale, whatsappUrl } from "@/lib/site";
 export default function Home({
   l,
   root = false,
@@ -66,6 +69,7 @@ export default function Home({
           ))}
         </nav>
       </section>
+      <Planner copy={u} />
       <section className="first-steps section">
         <div className="section-head">
           <div>
@@ -118,6 +122,7 @@ export default function Home({
           ))}
         </nav>
       </section>
+      <BlogList locale={l} compact />
       <section className="memory-section section">
         <figure>
           <Image
@@ -186,7 +191,11 @@ export default function Home({
           <EnquiryForm
             locale={l}
             ui={u}
-            enabled={enquiriesReady()}
+            enabled={
+              enquiriesReady() || Boolean(whatsappUrl(business.whatsapp, l))
+            }
+            delivery={enquiriesReady() ? "sheets" : "whatsappDraft"}
+            whatsappHref={whatsappUrl(business.whatsapp, l) || ""}
             formPage={root ? "root" : "home"}
             purpose="quote"
           />

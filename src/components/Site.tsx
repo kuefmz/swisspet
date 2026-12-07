@@ -10,6 +10,7 @@ import {
   type PageId,
   pageIds,
   legalIds,
+  blogPosts,
 } from "@/lib/site";
 import { business } from "@/lib/business";
 export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
@@ -32,6 +33,7 @@ export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
           <nav aria-label={u.guides}>
             <a href={pathFor(l, "firstSteps")}>{u.firstLink}</a>
             <a href={pathFor(l, "costs")}>{content[l].pages.costs.title}</a>
+            <a href={pathFor(l, "blog")}>{u.blogLabel}</a>
             <a href={pathFor(l, "about")}>{content[l].pages.about.title}</a>
           </nav>
           <a
@@ -161,7 +163,9 @@ export function Footer({ locale: l }: { locale: Locale }) {
           {pageIds
             .filter(
               (id) =>
-                !["home", "contact"].includes(id) && !legalIds.includes(id),
+                !["home", "contact"].includes(id) &&
+                !legalIds.includes(id) &&
+                !blogPosts.includes(id as (typeof blogPosts)[number]),
             )
             .map((id) => (
               <a key={id} href={pathFor(l, id)}>

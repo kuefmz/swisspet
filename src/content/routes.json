@@ -15,7 +15,13 @@
     "privacy": "datenschutz",
     "legal": "impressum",
     "terms": "nutzungsbedingungen",
-    "firstSteps": "tier-gestorben-was-tun"
+    "firstSteps": "tier-gestorben-was-tun",
+    "blog": "journal",
+    "blogCall": "journal/erster-anruf-nach-tod-des-tieres",
+    "blogQuote": "journal/tierkremation-offerten-vergleichen",
+    "blogIdentity": "journal/kennzeichnung-bei-tierkremation",
+    "blogMemory": "journal/erinnerung-ohne-erinnerungsartikel",
+    "blogHandover": "journal/uebergabe-vor-tierkremation"
   },
   "fr": {
     "home": "",
@@ -33,7 +39,13 @@
     "privacy": "confidentialite",
     "legal": "mentions-legales",
     "terms": "conditions-utilisation",
-    "firstSteps": "animal-mort-que-faire"
+    "firstSteps": "animal-mort-que-faire",
+    "blog": "conseils",
+    "blogCall": "conseils/premier-appel-apres-deces-animal",
+    "blogQuote": "conseils/comparer-devis-cremation-animale",
+    "blogIdentity": "conseils/identification-animal-cremation",
+    "blogMemory": "conseils/souvenir-animal-sans-achat",
+    "blogHandover": "conseils/remise-animal-avant-cremation"
   },
   "it": {
     "home": "",
@@ -51,7 +63,13 @@
     "privacy": "privacy",
     "legal": "note-legali",
     "terms": "condizioni-utilizzo",
-    "firstSteps": "animale-morto-cosa-fare"
+    "firstSteps": "animale-morto-cosa-fare",
+    "blog": "articoli",
+    "blogCall": "articoli/prima-telefonata-dopo-morte-animale",
+    "blogQuote": "articoli/confrontare-preventivi-cremazione-animali",
+    "blogIdentity": "articoli/identificazione-animale-cremazione",
+    "blogMemory": "articoli/ricordare-animale-senza-acquisti",
+    "blogHandover": "articoli/consegna-animale-prima-cremazione"
   },
   "en": {
     "home": "",
@@ -69,6 +87,12 @@
     "privacy": "privacy",
     "legal": "legal-notice",
     "terms": "terms",
-    "firstSteps": "pet-died-what-to-do"
+    "firstSteps": "pet-died-what-to-do",
+    "blog": "blog",
+    "blogCall": "blog/first-phone-call-after-a-pet-dies",
+    "blogQuote": "blog/compare-pet-cremation-quotes",
+    "blogIdentity": "blog/pet-cremation-identification-questions",
+    "blogMemory": "blog/remembering-a-pet-without-buying-anything",
+    "blogHandover": "blog/pet-cremation-handover-checklist"
   }
 }

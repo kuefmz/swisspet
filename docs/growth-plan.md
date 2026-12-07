@@ -21,3 +21,7 @@ Publish a regional page only if coverage is confirmed and the local research gat
 ## Measures and decisions
 
 Track organic impressions/clicks, qualified information requests saved successfully, WhatsApp clicks separately and failures by language without personal data. A WhatsApp click is not a lead. Field Core Web Vitals require production traffic; use lab tools to investigate rather than guarantee results. Prefer fewer accurate pages over a doorway-page programme. No fake reviews, link buying, invented Google Business Profiles or ranking guarantees.
+
+## Notebook follow-up from 2026-12-07
+
+The five new posts cover the first call, quote comparison, identification, remembrance without purchases and handover. Use their language-specific landing pages in Search Console to discover which questions actually bring useful visits. Check the current Search Console controls and eligibility guidance for Google’s generative AI features. Refresh unclear answers after real feedback, and seek legitimate mentions from relevant animal-welfare resources where the material is useful. Do not trade referrals for deceptive endorsements. No special AI schema, llms.txt file or wording can force Google, Gemini or other systems to cite or recommend the site.

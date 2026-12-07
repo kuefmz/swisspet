@@ -26,6 +26,8 @@ for (const viewport of [
     "/en/",
     "/de/",
     "/fr/contact/",
+    "/en/blog/",
+    "/fr/conseils/identification-animal-cremation/",
     "/it/animale-morto-cosa-fare/",
     "/it/costi/",
     "/en/missing-page/",
@@ -37,11 +39,10 @@ for (const viewport of [
     await verifyTagManager(page);
     if (["/", "/en/", "/de/"].includes(path)) {
       assert.equal(await page.locator("#quote form").count(), 1);
-      assert.ok(await page.locator("#quote #name").isDisabled());
-      assert.ok(
-        await page.locator('#quote button[type="submit"]').isDisabled(),
-      );
-      assert.ok(await page.locator("#quote-unavailable").isVisible());
+      assert.ok(await page.locator("#quote #name").isEnabled());
+      assert.ok(await page.locator('#quote button[type="submit"]').isEnabled());
+      assert.equal(await page.locator("#quote-unavailable").count(), 0);
+      assert.ok(await page.locator(".draft-explanation").isVisible());
     }
     if (["/", "/en/", "/de/"].includes(path)) {
       assert.equal(await page.locator(".language-cards").count(), 0);
@@ -94,6 +95,7 @@ for (const viewport of [
       });
     if (path === "/en/") {
       for (const selector of [
+        ".planner",
         ".start-here",
         ".personal-options",
         ".human-contact",
@@ -137,6 +139,18 @@ for (const viewport of [
   }
   await context.close();
 }
+const reduced = await browser.newContext({ reducedMotion: "reduce" });
+await mockTagManager(reduced);
+const reducedPage = await reduced.newPage();
+await reducedPage.goto(base + "/en/");
+assert.equal(
+  await reducedPage
+    .locator(".personal-copy")
+    .evaluate((el) => getComputedStyle(el).animationName),
+  "none",
+);
+checks.push("Reduced-motion preference disables the headline animation.");
+await reduced.close();
 const nojs = await browser.newContext({
   javaScriptEnabled: false,
   viewport: { width: 390, height: 844 },

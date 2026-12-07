@@ -1,14 +1,14 @@
 # Local SEO validation
 
-Checked 2026-12-06T21:06:03.691Z. Tested production build at http://127.0.0.1:3564.
+Checked 2026-12-07T10:31:03.737Z. Tested production build at http://127.0.0.1:4077.
 
-- 64/64 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
-- 53 canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.
+- 88/88 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
+- 77 canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.
 - JSON-LD parses; no LocalBusiness claims.
 - Unsupported locale and unknown paths return 404. Missing trailing slash redirects 308. Query duplicates get X-Robots-Tag noindex.
-- Missing form credentials: contact form absent, homepage quote fields disabled, and API returns 503. Owner-supplied call/WhatsApp number and four-language message references verified.
+- Missing form credentials: direct-delivery API returns 503; homepage offers an enabled, device-only WhatsApp draft without claiming a sent/saved request. Owner-supplied call/WhatsApp number and four-language message references verified.
 - robots.txt returns plain text, permits public crawling, excludes /api/ and points to the production sitemap.
-- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 53 canonical public URLs across four languages; no draft or API links.
+- llms.txt returns UTF-8 plain text, describes the independent information role, and links all 77 canonical public URLs across four languages; no draft or API links.
 
 Production DNS, HTTPS, Search Console, indexing, field performance and live Sheets access remain unverified. Preview access protection must be configured at the host.
 
@@ -29,6 +29,12 @@ Routes tested:
 - /de/impressum/
 - /de/nutzungsbedingungen/
 - /de/tier-gestorben-was-tun/
+- /de/journal/
+- /de/journal/erster-anruf-nach-tod-des-tieres/
+- /de/journal/tierkremation-offerten-vergleichen/
+- /de/journal/kennzeichnung-bei-tierkremation/
+- /de/journal/erinnerung-ohne-erinnerungsartikel/
+- /de/journal/uebergabe-vor-tierkremation/
 - /fr/
 - /fr/cremation-animale/
 - /fr/cremation-chien/
@@ -45,6 +51,12 @@ Routes tested:
 - /fr/mentions-legales/
 - /fr/conditions-utilisation/
 - /fr/animal-mort-que-faire/
+- /fr/conseils/
+- /fr/conseils/premier-appel-apres-deces-animal/
+- /fr/conseils/comparer-devis-cremation-animale/
+- /fr/conseils/identification-animal-cremation/
+- /fr/conseils/souvenir-animal-sans-achat/
+- /fr/conseils/remise-animal-avant-cremation/
 - /it/
 - /it/cremazione-animali/
 - /it/cremazione-cane/
@@ -61,6 +73,12 @@ Routes tested:
 - /it/note-legali/
 - /it/condizioni-utilizzo/
 - /it/animale-morto-cosa-fare/
+- /it/articoli/
+- /it/articoli/prima-telefonata-dopo-morte-animale/
+- /it/articoli/confrontare-preventivi-cremazione-animali/
+- /it/articoli/identificazione-animale-cremazione/
+- /it/articoli/ricordare-animale-senza-acquisti/
+- /it/articoli/consegna-animale-prima-cremazione/
 - /en/
 - /en/pet-cremation/
 - /en/dog-cremation/
@@ -77,3 +95,9 @@ Routes tested:
 - /en/legal-notice/
 - /en/terms/
 - /en/pet-died-what-to-do/
+- /en/blog/
+- /en/blog/first-phone-call-after-a-pet-dies/
+- /en/blog/compare-pet-cremation-quotes/
+- /en/blog/pet-cremation-identification-questions/
+- /en/blog/remembering-a-pet-without-buying-anything/
+- /en/blog/pet-cremation-handover-checklist/

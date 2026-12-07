@@ -1,6 +1,6 @@
 # Configured fixture browser checks
 
-Checked 2026-12-06T21:05:40.658Z. Local-only fixture build; all form endpoints intercepted, no Google requests and no live rows. Test number is synthetic and never in production configuration.
+Checked 2026-12-07T10:26:21.266Z. Local-only fixture build; all form endpoints intercepted, no Google requests and no live rows. Test number is synthetic and never in production configuration.
 
 - 1440px de: labelled form, no axe violations/overflow, failure preserves values, retry reuses token, double-click guarded, WhatsApp clear of controls/footer.
 - 1440px fr: labelled form, no axe violations/overflow, failure preserves values, retry reuses token, double-click guarded, WhatsApp clear of controls/footer.

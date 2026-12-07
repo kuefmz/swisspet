@@ -10,8 +10,8 @@
     "reviewed": "Contenu vérifié",
     "sources": "Sources",
     "independent": "Informations indépendantes pour la Suisse",
-    "hero": "Dire au revoir\nà votre animal.",
-    "intro": "Après le décès de votre animal, vous vous demandez peut-être qui appeler, comment se déroule une crémation ou si vous pouvez garder les cendres. Ce site présente les possibilités en Suisse. Vous pouvez aussi appeler ou poser une question sur WhatsApp.",
+    "hero": "Votre animal est mort.\nQue faire ensuite ?",
+    "intro": "Commencez par les questions pratiques. Comprenez les types de crémation, réfléchissez à la restitution des cendres et préparez vos questions. Vous pouvez lire tranquillement, faire un petit plan ou nous parler.",
     "role": "Swiss Pet Cremation est un site indépendant d’information et de mise en relation. Nous n’exploitons ni crématorium ni cabinet vétérinaire. Toute crémation est réalisée par un prestataire distinct, selon son propre accord.",
     "unavailable": "Le formulaire en ligne n’est pas encore disponible. Vous pouvez appeler ou ouvrir WhatsApp pour poser vos questions. Aucun transport ni aucune crémation ne sont réservés par ce contact.",
     "options": "Les deux types de crémation",
@@ -106,7 +106,29 @@
     "quoteUnavailable": "Les demandes de devis en ligne ne sont pas encore disponibles. Vous pouvez appeler ou poser vos questions sur WhatsApp. Aucune donnée ne peut être saisie ni envoyée par ce formulaire tant qu’il est indisponible.",
     "quoteSubmit": "Demander des informations tarifaires",
     "quoteSuccess": "Votre demande d’information tarifaire a été enregistrée. Aucun prix ni aucune réservation ne sont confirmés. Un prestataire distinct doit confirmer toute offre.",
-    "quotePurpose": "Demande d’information tarifaire"
+    "quotePurpose": "Demande d’information tarifaire",
+    "plannerTitle": "Votre liste pour la suite",
+    "plannerIntro": "Facultatif. Cochez ce que vous avez noté, dans l’ordre qui vous convient. Rien n’est enregistré ni partagé.",
+    "plannerProgress": "{done} éléments notés sur 4",
+    "plannerPrint": "Imprimer ma liste",
+    "plannerReset": "Effacer mes choix",
+    "plannerItems": [
+      "Je sais quel cabinet vétérinaire contacter.",
+      "J’ai noté mes questions pour un prestataire.",
+      "Je comprends la différence pour la restitution des cendres.",
+      "J’ai réfléchi à ce qui compte pour moi."
+    ],
+    "blogLabel": "Carnet des propriétaires",
+    "blogMore": "Les cinq articles",
+    "quoteDraftIntro": "Ce formulaire prépare votre demande sur votre appareil. Copiez-la, ouvrez WhatsApp, collez-la dans la conversation et envoyez-la depuis WhatsApp. Ce site n’envoie ni n’enregistre ce brouillon.",
+    "quotePrepare": "Préparer une demande WhatsApp",
+    "quoteReview": "Relire votre demande",
+    "quoteSendSteps": "1. Copier la demande. 2. Ouvrir WhatsApp. 3. Coller et envoyer dans la conversation. La demande n’a pas encore été envoyée.",
+    "quoteCopy": "Copier la demande",
+    "quoteCopied": "Copié. Ouvrez WhatsApp, collez le texte et envoyez-le quand vous le souhaitez.",
+    "quoteCopyFailure": "Sélectionnez le texte ci-dessous et copiez-le manuellement.",
+    "quoteDraftReady": "Votre brouillon est prêt à être relu. Rien n’a été envoyé.",
+    "quoteDraftPrivacy": "Ces informations restent sur cette page jusqu’à ce que vous choisissiez de les copier. WhatsApp reçoit uniquement ce que vous envoyez dans sa conversation."
   },
   "pages": {
     "home": {
@@ -118,7 +140,7 @@
           "body": "Après la perte d’un animal, les décisions pratiques peuvent sembler lourdes. Découvrez la différence entre crémation individuelle et collective, puis demandez des dispositions écrites au prestataire. Prenez le temps dont vous avez besoin."
         }
       ],
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-07"
     },
     "overview": {
       "title": "Comprendre la crémation animale",
@@ -352,9 +374,13 @@
         {
           "heading": "Google Analytics 4",
           "body": "Avec votre accord, Google Analytics 4 (G-Y7GZDGN37D), un service de Google, mesure les visites et les actions de contact. Il reçoit des données techniques de connexion, une adresse de page sans paramètres, la langue et les noms des événements. Le site ne transmet ni contenu des demandes, ni nom, téléphone, adresse e-mail ou URL de provenance complète. Les cookies statistiques ne sont autorisés qu’après acceptation. Votre choix est enregistré dans le navigateur pendant 180 jours et peut être modifié dans Préférences statistiques. Les signaux publicitaires sont désactivés. L’ancien conteneur Tag Manager n’est pas chargé lorsque Analytics est configuré directement. Les informations propres à l’exploitant, au traitement par Google et aux transferts internationaux restent à compléter."
+        },
+        {
+          "heading": "Brouillon WhatsApp sur votre appareil",
+          "body": "Lorsque l’envoi direct au tableur n’est pas disponible, le formulaire prépare uniquement un brouillon dans la mémoire de cette page. Cette préparation n’envoie aucune demande au site ni à Google Sheets. Vous décidez de copier le texte et de l’envoyer vous-même dans WhatsApp. Vos saisies ne sont intégrées ni à un lien WhatsApp ni aux données statistiques. Fermer ou recharger la page efface le brouillon non envoyé. WhatsApp traite ensuite les messages que vous choisissez d’envoyer selon ses propres conditions. La liste de préparation facultative reste également dans la mémoire de la page, sans transmission aux statistiques."
         }
       ],
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-07"
     },
     "legal": {
       "title": "Mentions légales",
@@ -416,6 +442,132 @@
         }
       ],
       "reviewed": "2026-12-06"
+    },
+    "blog": {
+      "title": "Articles pour les propriétaires d’animaux",
+      "description": "Des articles pratiques pour les questions qui suivent la perte d’un animal en Suisse.",
+      "sections": [
+        {
+          "heading": "Articles pour les propriétaires d’animaux",
+          "body": "Choisissez la question qui vous préoccupe. Ces articles proposent des informations, des aides pour vos appels et des listes pratiques, pas de traitement vétérinaire ni de réservation."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogCall": {
+      "title": "Le premier appel après le décès de votre animal",
+      "description": "Une aide pour appeler votre cabinet vétérinaire ou un prestataire de crémation en Suisse.",
+      "sections": [
+        {
+          "heading": "Commencer par votre question principale",
+          "body": "Vous n’avez pas besoin d’avoir tout décidé avant d’appeler. Si vous avez un doute sur le décès de votre animal, demandez immédiatement une aide vétérinaire. Après un décès confirmé, commencez par expliquer ce qui s’est passé et demandez qui peut vous renseigner sur la suite. Swiss Pet Cremation fournit des informations ; ce n’est pas un service d’urgence vétérinaire."
+        },
+        {
+          "heading": "Une formulation simple",
+          "body": "Vous pouvez expliquer que votre animal est mort, préciser votre localité et demander comment procéder. Indiquez l’espèce et le poids approximatif si vous le connaissez. Dites si votre compagnon est chez vous ou dans un cabinet vétérinaire. Demandez quelles informations seront nécessaires ensuite. Une première demande générale ne nécessite pas l’envoi de votre adresse complète."
+        },
+        {
+          "heading": "Vérifier les possibilités réelles",
+          "body": "Avant de donner votre accord, demandez qui réalise la crémation, si un transport est disponible dans votre localité, comment votre animal est identifié et ce que comprend le prix total écrit. Si vous souhaitez récupérer les cendres, renseignez-vous précisément sur la crémation individuelle et leur restitution. Une crémation collective ne permet pas une restitution individuelle. Un site destiné à la Suisse n’implique pas une prise en charge partout."
+        },
+        {
+          "heading": "Noter autre chose que le prix",
+          "body": "Gardez le nom et les coordonnées du prestataire, la prochaine démarche convenue et toute référence. Demandez qui reprendra contact et faites confirmer les conditions par écrit. Si une décision peut attendre, demandez quelle est l’échéance réelle. Une conversation ou un message à ce site ne réserve ni transport ni crémation. Une personne de confiance peut écouter avec vous et prendre des notes."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogQuote": {
+      "title": "Comment comparer deux devis de crémation animale",
+      "description": "Comparer les montants écrits, le transport, la restitution des cendres et les suppléments plutôt que les seuls prix de départ.",
+      "sections": [
+        {
+          "heading": "Comparer les mêmes modalités",
+          "body": "Deux montants ne sont pas comparables si l’un concerne une crémation individuelle et l’autre une crémation collective. Notez d’abord le type de crémation de chaque devis. Indiquez le poids approximatif et demandez quelle tranche sera appliquée. Si le prestataire pèse lui-même l’animal, renseignez-vous sur la conséquence possible pour le montant final. Cet article ne donne ni fourchette de prix ni offre commerciale."
+        },
+        {
+          "heading": "Utiliser la même liste pour les deux devis",
+          "body": "Demandez le coût de la crémation, du lieu et de la distance de prise en charge, des suppléments horaires, du contenant nécessaire, de l’urne, de la restitution ou livraison, des taxes et des options. Notez pour chaque poste : compris, supplément ou à confirmer. Un petit prix affiché peut couvrir des modalités différentes. Demandez un total écrit au lieu d’estimer vous-même les éléments manquants."
+        },
+        {
+          "heading": "Distinguer un souhait d’une obligation",
+          "body": "Une urne personnalisée, une gravure ou un souvenir peuvent être facultatifs. Demandez si une solution simple existe et si vous pouvez apporter votre propre contenant. Vérifiez aussi les changements qui pourraient modifier le prix après votre accord. Vous n’avez pas besoin d’acheter un objet commémoratif pour montrer l’importance de votre animal. Choisissez selon vos besoins pratiques et vos souhaits personnels."
+        },
+        {
+          "heading": "Conserver ensemble le devis et les conditions",
+          "body": "Vérifiez quelle entreprise émet le devis et laquelle effectue la crémation. Posez directement vos questions sur le paiement, l’annulation et les modifications : chaque prestataire a ses conditions. Conservez le total écrit, les inclusions et la référence de contact ensemble. Swiss Pet Cremation aide à comprendre les questions, mais un prestataire distinct doit émettre et confirmer toute offre définitive. Une demande ici ne conclut pas un contrat de crémation."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogIdentity": {
+      "title": "Comment mon animal est-il identifié pendant la crémation ?",
+      "description": "Les questions à poser sur les documents de remise, la référence de suivi et la restitution des cendres.",
+      "sections": [
+        {
+          "heading": "Demander une explication compréhensible",
+          "body": "La question utile ne porte pas uniquement sur des mots rassurants, mais sur l’identification depuis la première remise jusqu’au retour des cendres. Demandez une explication que vous pouvez suivre. Les procédures varient. Ce site n’a audité aucun système de suivi et ne peut pas le certifier. Une procédure expliquée permet de vérifier des points concrets avant de donner votre accord."
+        },
+        {
+          "heading": "Examiner chaque remise",
+          "body": "Demandez quand une référence unique est attribuée et comment elle relie l’animal aux documents. Qui la contrôle au départ, à l’arrivée et lors de la crémation ? Si un cabinet vétérinaire ou un transporteur intervient, demandez comment cette référence circule entre les organisations et qui contacter en cas d’écart. Gardez votre exemplaire du document de remise ou de prise en charge."
+        },
+        {
+          "heading": "Préciser la crémation individuelle",
+          "body": "Si vous souhaitez récupérer les cendres, demandez si votre animal est seul dans la chambre de crémation et comment l’identification est maintenue ensuite. Le Kleintier-Krematorium Duggingen décrit publiquement un repère numéroté accompagné de documents. C’est un exemple de procédure annoncée, pas un partenariat, un audit indépendant ou la garantie que tous les prestataires utilisent cette méthode."
+        },
+        {
+          "heading": "Vérifier aussi la restitution",
+          "body": "Demandez comment la référence figure sur l’urne ou le contenant, quels documents l’accompagnent et qui peut recevoir les cendres. Confirmez le retrait ou la livraison et la procédure de changement de destinataire. Une crémation collective ne permet pas de séparer des cendres individuelles. Si un point reste flou, redemandez une réponse écrite avant de choisir. Il n’est pas nécessaire de connaître le vocabulaire technique pour obtenir une explication claire."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogMemory": {
+      "title": "Se souvenir de son animal sans rien acheter",
+      "description": "Des idées simples et facultatives pour garder des souvenirs, sans pression pour acheter une urne ou un objet commémoratif.",
+      "sections": [
+        {
+          "heading": "Aucun achat n’est nécessaire",
+          "body": "Une urne ou un souvenir est une possibilité, pas une mesure de votre affection. Vous pouvez préférer un objet que vous avez déjà, ou ne pas vouloir décider maintenant. Cet article propose des idées, pas une bonne manière obligatoire de vivre le deuil. Le choix entre crémation individuelle et collective ne détermine pas la valeur des souvenirs que vous gardez."
+        },
+        {
+          "heading": "Partir d’un souvenir ordinaire",
+          "body": "Choisissez une photo qui ressemble à votre animal : son coin de repos, une promenade sous la pluie ou une expression familière. Écrivez quelques mots sur ce moment. Vous pouvez demander un souvenir à quelqu’un qui connaissait votre compagnon. Cela peut rester sur papier ou dans un dossier privé. Vous n’avez pas besoin de rendre votre perte publique ni de partager des photos en ligne."
+        },
+        {
+          "heading": "Créer un petit espace si vous le souhaitez",
+          "body": "Un collier, une photo et un souvenir écrit peuvent être réunis. Vous n’êtes pas obligé de créer un lieu permanent. Vous pouvez ranger ces objets puis y revenir plus tard. Si vous souhaitez une empreinte de patte ou un souvenir lié au corps, demandez avant la crémation si c’est possible, avec quels accords, délais et frais. Il ne faut pas supposer que cela restera possible après."
+        },
+        {
+          "heading": "Demander de la compagnie",
+          "body": "Vous pouvez proposer à un proche de regarder des photos, de marcher sur un chemin familier ou de rester simplement avec vous. La Protection Suisse des Animaux évoque les souvenirs, les rituels personnels et les échanges après une perte. Ces idées ne sont pas un traitement psychologique et n’imposent aucun calendrier. Pour un soutien professionnel, renseignez-vous auprès d’une personne qualifiée de votre région. Les démarches de crémation et les choix de souvenir peuvent rester distincts."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogHandover": {
+      "title": "Avant de confier votre animal pour une crémation",
+      "description": "Une liste pratique sur le prestataire, l’identification, le type de crémation, les objets personnels et les documents.",
+      "sections": [
+        {
+          "heading": "Savoir qui prend la responsabilité",
+          "body": "Avant le transport ou le dépôt, demandez le nom de l’entreprise de crémation et de l’organisation qui reçoit votre animal. Elles peuvent être différentes si un cabinet vétérinaire ou un transporteur intervient. Confirmez directement le lieu et l’heure avec le prestataire responsable. Ce site n’organise ni ne garantit une prise en charge et ne peut pas confirmer les disponibilités locales."
+        },
+        {
+          "heading": "Faire correspondre l’animal et l’accord écrit",
+          "body": "Vérifiez sur le document de remise le nom de l’animal, l’espèce, le poids approximatif, vos coordonnées et la référence d’identification. Confirmez le type de crémation et la restitution éventuelle des cendres. Demandez qui peut autoriser une modification ultérieure. Gardez une copie des documents signés. Si les termes diffèrent de votre conversation, faites-les préciser avant le transfert de responsabilité."
+        },
+        {
+          "heading": "Parler des objets à l’avance",
+          "body": "Si un collier, une couverture ou un jouet accompagne l’animal, demandez ce que le prestataire accepte et si l’objet sera rendu, retiré ou traité séparément. Ne supposez pas que toute matière peut accompagner une crémation. Pour conserver un objet ou un souvenir précis, formulez la demande par écrit et faites-la confirmer. Les questions sur le corps avant le transport doivent être adressées au cabinet vétérinaire ou au prestataire responsable."
+        },
+        {
+          "heading": "Repartir avec un contact clair",
+          "body": "Notez la prochaine information attendue, la personne ou l’équipe à contacter, le prix total écrit et les modalités de retour des cendres si elles s’appliquent. Si vous envisagez plutôt une inhumation ou un centre officiel de collecte, renseignez-vous auprès de la commune ou du service vétérinaire cantonal. Les procédures dépendent du prestataire : cette liste aide à poser les questions, sans remplacer ses instructions ni un accord de service."
+        }
+      ],
+      "reviewed": "2026-12-07"
     }
   }
 }

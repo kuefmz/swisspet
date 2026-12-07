@@ -1,4 +1,9 @@
 "use client";
+import {
+  buildQuoteDraft,
+  validateQuoteDraft,
+  type DraftValues,
+} from "@/lib/quote-draft";
 import { Arrow } from "@/components/Icons";
 
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
@@ -12,11 +17,15 @@ export default function EnquiryForm({
   locale,
   ui: u,
   enabled = true,
+  delivery = "sheets",
+  whatsappHref = "",
   formPage = "contact",
   purpose = "information",
 }: {
   locale: Locale;
   enabled?: boolean;
+  delivery?: "sheets" | "whatsappDraft";
+  whatsappHref?: string;
   formPage?: "root" | "home" | "contact";
   purpose?: "information" | "quote";
   ui: (typeof import("@/content/en.json"))["ui"];
@@ -26,6 +35,8 @@ export default function EnquiryForm({
     clientReady,
     serverReady,
   );
+  const [draft, setDraft] = useState("");
+  const [copyState, setCopyState] = useState("");
   const [errors, setErrors] = useState<Field[]>([]);
   const [status, setStatus] = useState("");
   const [busy, setBusy] = useState(false);
@@ -41,6 +52,33 @@ export default function EnquiryForm({
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!enabled || inFlight.current || saved) return;
+    if (delivery === "whatsappDraft") {
+      const data = new FormData(event.currentTarget);
+      const values = Object.fromEntries(
+        [
+          "name",
+          "petName",
+          "interest",
+          "email",
+          "phone",
+          "municipality",
+          "animal",
+          "weight",
+          "preferredLanguage",
+          "message",
+        ].map((key) => [key, String(data.get(key) || "").trim()]),
+      ) as DraftValues;
+      const problems = validateQuoteDraft(values);
+      setErrors(problems);
+      setCopyState("");
+      if (problems.length) {
+        setDraft("");
+        return;
+      }
+      setDraft(buildQuoteDraft(values, u));
+      setStatus(u.quoteDraftReady);
+      return;
+    }
     inFlight.current = true;
     setBusy(true);
     setErrors([]);
@@ -162,6 +200,13 @@ export default function EnquiryForm({
       method="post"
       action="/api/enquiries/"
       onSubmit={submit}
+      onChange={() => {
+        if (delivery === "whatsappDraft") {
+          setDraft("");
+          setCopyState("");
+          setStatus("");
+        }
+      }}
       noValidate
       aria-describedby={!enabled ? "quote-unavailable" : undefined}
       aria-label={purpose === "quote" ? u.quoteTitle : u.contact}
@@ -170,6 +215,9 @@ export default function EnquiryForm({
         <p className="notice" id="quote-unavailable">
           {u.quoteUnavailable}
         </p>
+      )}
+      {delivery === "whatsappDraft" && (
+        <p className="form-notice draft-explanation">{u.quoteDraftIntro}</p>
       )}
       <noscript>
         <p className="nojs">{u.nojs}</p>
@@ -279,19 +327,62 @@ export default function EnquiryForm({
           {error("message")}
         </div>
         <p className="form-notice">
-          {u.notice} <a href={pathFor(locale, "privacy")}>{u.privacyLink}</a>
+          {delivery === "whatsappDraft" ? u.quoteDraftPrivacy : u.notice}{" "}
+          <a href={pathFor(locale, "privacy")}>{u.privacyLink}</a>
         </p>
         <button
           className="button"
           disabled={!hydrated || !enabled || busy || saved}
           type="submit"
         >
-          {busy ? u.saving : purpose === "quote" ? u.quoteSubmit : u.submit}
+          {busy
+            ? u.saving
+            : delivery === "whatsappDraft"
+              ? u.quotePrepare
+              : purpose === "quote"
+                ? u.quoteSubmit
+                : u.submit}
           <span aria-hidden="true">
             <Arrow />
           </span>
         </button>
       </fieldset>
+      {draft && (
+        <section className="quote-draft" aria-labelledby="quote-review">
+          <h3 id="quote-review">{u.quoteReview}</h3>
+          <p>{u.quoteSendSteps}</p>
+          <label htmlFor="quote-draft-text" className="sr-only">
+            {u.quoteReview}
+          </label>
+          <textarea id="quote-draft-text" readOnly value={draft} rows={12} />
+          <div className="actions">
+            <button
+              type="button"
+              className="button"
+              onClick={async () => {
+                try {
+                  await navigator.clipboard.writeText(draft);
+                  setCopyState(u.quoteCopied);
+                } catch {
+                  setCopyState(u.quoteCopyFailure);
+                }
+              }}
+            >
+              {u.quoteCopy}
+            </button>
+            <a
+              className="button secondary"
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-event="whatsapp_click"
+            >
+              {u.whatsapp}
+            </a>
+          </div>
+          <p role="status">{copyState}</p>
+        </section>
+      )}
       <div
         className="form-status notice"
         ref={statusRef}

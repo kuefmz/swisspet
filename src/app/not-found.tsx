@@ -1,6 +1,7 @@
+import { editorialFont } from "@/lib/fonts";
 export default function NotFound() {
   return (
-    <html lang="en">
+    <html lang="en" className={editorialFont.variable}>
       <head>
         <title>Page not found · Swiss Pet Cremation</title>
       </head>

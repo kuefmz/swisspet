@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: origin + "/",
-      lastModified: "2026-12-06",
+      lastModified: "2026-12-07",
       alternates: { languages: alternates("en", "home").languages },
     },
     ...locales.flatMap((l) =>

@@ -3,9 +3,13 @@ import fr from "@/content/fr.json";
 import it from "@/content/it.json";
 import en from "@/content/en.json";
 export * from "./routing";
-import { type Locale, type PageId } from "./routing";
+import { blogPosts, type Locale, type PageId } from "./routing";
 export const content = { de, fr, it, en };
 export const sourceRefs = {
+  tracking: {
+    url: "https://www.kleintier-krematorium.ch/pin-sicherheits-system.html",
+    label: "Kleintier-Krematorium Duggingen · DE",
+  },
   canton: {
     url: "https://www.weu.be.ch/de/start/themen/veterinaerwesen/tierseuchen/umgang-mit-tierkadavern.html",
     label: "Kanton Bern · DE",
@@ -44,6 +48,14 @@ export const sourceRefs = {
   },
 };
 export function sourcesFor(id: PageId) {
+  if (blogPosts.includes(id as (typeof blogPosts)[number]))
+    return id === "blogIdentity"
+      ? [sourceRefs.tracking, sourceRefs.cremation]
+      : id === "blogQuote"
+        ? [sourceRefs.costs, sourceRefs.cremation]
+        : id === "blogMemory"
+          ? [sourceRefs.firstSteps]
+          : [sourceRefs.firstSteps, sourceRefs.cremation, sourceRefs.canton];
   return id === "firstSteps"
     ? [sourceRefs.firstSteps, sourceRefs.canton, sourceRefs.cremation]
     : id === "urns"

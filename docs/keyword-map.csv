@@ -63,3 +63,27 @@ firstSteps,en,/en/pet-died-what-to-do/,Immediate practical orientation,pet died 
 firstSteps,de,/de/tier-gestorben-was-tun/,Immediate practical orientation,Tier gestorben was tun Schweiz,unknown,unknown,yes
 firstSteps,fr,/fr/animal-mort-que-faire/,Immediate practical orientation,animal mort que faire Suisse,unknown,unknown,yes
 firstSteps,it,/it/animale-morto-cosa-fare/,Immediate practical orientation,animale morto cosa fare Svizzera,unknown,unknown,yes
+blog,de,/de/journal/,Browse practical articles,pet owner practical questions,unknown,unknown,yes
+blogCall,de,/de/journal/erster-anruf-nach-tod-des-tieres/,Focused practical editorial answer,Tier gestorben wen anrufen,unknown,unknown,yes
+blogQuote,de,/de/journal/tierkremation-offerten-vergleichen/,Focused practical editorial answer,Tierkremation Offerten vergleichen,unknown,unknown,yes
+blogIdentity,de,/de/journal/kennzeichnung-bei-tierkremation/,Focused practical editorial answer,Tierkremation Kennzeichnung Asche,unknown,unknown,yes
+blogMemory,de,/de/journal/erinnerung-ohne-erinnerungsartikel/,Focused practical editorial answer,Erinnerung Haustier ohne Kauf,unknown,unknown,yes
+blogHandover,de,/de/journal/uebergabe-vor-tierkremation/,Focused practical editorial answer,Tierkremation Übergabe Checkliste,unknown,unknown,yes
+blog,fr,/fr/conseils/,Browse practical articles,pet owner practical questions,unknown,unknown,yes
+blogCall,fr,/fr/conseils/premier-appel-apres-deces-animal/,Focused practical editorial answer,animal mort qui appeler Suisse,unknown,unknown,yes
+blogQuote,fr,/fr/conseils/comparer-devis-cremation-animale/,Focused practical editorial answer,comparer devis crémation animale,unknown,unknown,yes
+blogIdentity,fr,/fr/conseils/identification-animal-cremation/,Focused practical editorial answer,identification animal crémation cendres,unknown,unknown,yes
+blogMemory,fr,/fr/conseils/souvenir-animal-sans-achat/,Focused practical editorial answer,souvenir animal sans achat,unknown,unknown,yes
+blogHandover,fr,/fr/conseils/remise-animal-avant-cremation/,Focused practical editorial answer,remise animal crémation liste,unknown,unknown,yes
+blog,it,/it/articoli/,Browse practical articles,pet owner practical questions,unknown,unknown,yes
+blogCall,it,/it/articoli/prima-telefonata-dopo-morte-animale/,Focused practical editorial answer,animale morto chi chiamare Svizzera,unknown,unknown,yes
+blogQuote,it,/it/articoli/confrontare-preventivi-cremazione-animali/,Focused practical editorial answer,confrontare preventivi cremazione animali,unknown,unknown,yes
+blogIdentity,it,/it/articoli/identificazione-animale-cremazione/,Focused practical editorial answer,identificazione animale cremazione ceneri,unknown,unknown,yes
+blogMemory,it,/it/articoli/ricordare-animale-senza-acquisti/,Focused practical editorial answer,ricordare animale senza acquisti,unknown,unknown,yes
+blogHandover,it,/it/articoli/consegna-animale-prima-cremazione/,Focused practical editorial answer,consegna animale cremazione elenco,unknown,unknown,yes
+blog,en,/en/blog/,Browse practical articles,pet owner practical questions,unknown,unknown,yes
+blogCall,en,/en/blog/first-phone-call-after-a-pet-dies/,Focused practical editorial answer,pet died who to call Switzerland,unknown,unknown,yes
+blogQuote,en,/en/blog/compare-pet-cremation-quotes/,Focused practical editorial answer,compare pet cremation quotes,unknown,unknown,yes
+blogIdentity,en,/en/blog/pet-cremation-identification-questions/,Focused practical editorial answer,pet cremation identification tracking,unknown,unknown,yes
+blogMemory,en,/en/blog/remembering-a-pet-without-buying-anything/,Focused practical editorial answer,remembering a pet without buying anything,unknown,unknown,yes
+blogHandover,en,/en/blog/pet-cremation-handover-checklist/,Focused practical editorial answer,pet cremation handover checklist,unknown,unknown,yes

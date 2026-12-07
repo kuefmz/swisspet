@@ -2,6 +2,13 @@ import routes from "@/content/routes.json";
 export const locales = ["de", "fr", "it", "en"] as const;
 export type Locale = (typeof locales)[number];
 export type PageId = keyof typeof routes.en;
+export const blogPosts = [
+  "blogCall",
+  "blogQuote",
+  "blogIdentity",
+  "blogMemory",
+  "blogHandover",
+] as const satisfies readonly PageId[];
 export const pageIds = Object.keys(routes.en) as PageId[];
 export const languages = {
   de: "Deutsch",

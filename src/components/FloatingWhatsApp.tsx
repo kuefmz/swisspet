@@ -13,7 +13,7 @@ export default function FloatingWhatsApp({
 }) {
   const [visible, setVisible] = useState(false);
   useEffect(() => {
-    const targets = [...document.querySelectorAll("footer, form")];
+    const targets = [...document.querySelectorAll("footer, form, .planner")];
     const intersections = new Map<Element, boolean>();
     const update = () => {
       const left = Math.max(0, innerWidth - 312),

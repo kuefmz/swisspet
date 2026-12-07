@@ -10,8 +10,8 @@
     "reviewed": "Inhalt geprüft",
     "sources": "Quellen",
     "independent": "Unabhängige Informationen für die Schweiz",
-    "hero": "Wenn Sie von Ihrem Tier\nAbschied nehmen müssen.",
-    "intro": "Wenn Ihr Tier gestorben ist, stellen sich viele Fragen: Wen kann ich anrufen? Wie läuft eine Kremation ab? Kann ich die Asche behalten? Hier finden Sie Informationen zu den Möglichkeiten in der Schweiz. Sie können auch anrufen oder auf WhatsApp fragen.",
+    "hero": "Ihr Tier ist gestorben.\nWie geht es weiter?",
+    "intro": "Beginnen Sie mit den praktischen Fragen. Verstehen Sie die Kremationsarten, überlegen Sie die Ascherückgabe und notieren Sie Fragen an einen Anbieter. Sie können in Ruhe lesen, einen kleinen Plan machen oder mit uns sprechen.",
     "role": "Swiss Pet Cremation ist eine unabhängige Informations- und Vermittlungswebsite. Wir betreiben weder ein Tierkrematorium noch eine Tierarztpraxis. Eine allfällige Kremation übernimmt ein separater Anbieter auf Grundlage seiner eigenen Vereinbarung.",
     "unavailable": "Das Onlineformular ist noch nicht verfügbar. Für Ihre Fragen können Sie anrufen oder WhatsApp öffnen. Dadurch wird keine Abholung oder Kremation gebucht.",
     "options": "Die beiden Kremationsarten",
@@ -106,7 +106,29 @@
     "quoteUnavailable": "Online-Offertanfragen sind noch nicht verfügbar. Sie können stattdessen anrufen oder auf WhatsApp fragen. Solange das Formular nicht verfügbar ist, können keine Angaben eingegeben oder gesendet werden.",
     "quoteSubmit": "Informationen zur Offerte anfragen",
     "quoteSuccess": "Ihre Anfrage zur Preisauskunft wurde gespeichert. Damit ist weder ein Preis noch eine Buchung bestätigt. Ein separater Anbieter muss ein Angebot bestätigen.",
-    "quotePurpose": "Anfrage zur Preisauskunft"
+    "quotePurpose": "Anfrage zur Preisauskunft",
+    "plannerTitle": "Ihre Liste für den nächsten Schritt",
+    "plannerIntro": "Freiwillig. Haken Sie ab, was Sie sich notiert haben, in beliebiger Reihenfolge. Nichts wird gespeichert oder geteilt.",
+    "plannerProgress": "{done} von 4 notiert",
+    "plannerPrint": "Meine Liste drucken",
+    "plannerReset": "Auswahl löschen",
+    "plannerItems": [
+      "Ich weiss, welche Tierarztpraxis ich kontaktieren kann.",
+      "Ich habe meine Fragen an einen Anbieter notiert.",
+      "Ich verstehe den Unterschied bei der Ascherückgabe.",
+      "Ich habe überlegt, was mir wichtig ist."
+    ],
+    "blogLabel": "Notizen für Tierhaltende",
+    "blogMore": "Alle fünf Beiträge",
+    "quoteDraftIntro": "Dieses Formular bereitet Ihre Anfrage auf Ihrem Gerät vor. Kopieren Sie sie, öffnen Sie WhatsApp, fügen Sie den Text ein und senden Sie ihn dort. Diese Website sendet oder speichert diesen Entwurf nicht.",
+    "quotePrepare": "WhatsApp-Anfrage vorbereiten",
+    "quoteReview": "Ihre Anfrage prüfen",
+    "quoteSendSteps": "1. Anfrage kopieren. 2. WhatsApp öffnen. 3. Text im Chat einfügen und senden. Die Anfrage wurde noch nicht gesendet.",
+    "quoteCopy": "Anfrage kopieren",
+    "quoteCopied": "Kopiert. Öffnen Sie WhatsApp und fügen Sie den Text zum Senden ein.",
+    "quoteCopyFailure": "Markieren und kopieren Sie den Text unten von Hand.",
+    "quoteDraftReady": "Ihr Entwurf ist bereit zum Prüfen. Es wurde nichts gesendet.",
+    "quoteDraftPrivacy": "Diese Angaben bleiben auf der Seite, bis Sie sie selbst kopieren. WhatsApp erhält nur, was Sie im Chat senden."
   },
   "pages": {
     "home": {
@@ -118,7 +140,7 @@
           "body": "Nach dem Verlust eines Tieres können praktische Entscheidungen schwerfallen. Informieren Sie sich in Ihrem Tempo über Einzel- und Sammelkremation. Lassen Sie konkrete Leistungen anschliessend schriftlich von einem Anbieter bestätigen."
         }
       ],
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-07"
     },
     "overview": {
       "title": "Tierkremation verstehen",
@@ -352,9 +374,13 @@
         {
           "heading": "Google Analytics 4",
           "body": "Mit Ihrer Erlaubnis misst Google Analytics 4 (G-Y7GZDGN37D), ein Dienst von Google, Seitenbesuche und Kontaktaktionen. Übermittelt werden technische Verbindungsdaten, eine Seitenadresse ohne URL-Parameter, Sprache und Ereignisnamen. Diese Website sendet keine Anfrageinhalte, Namen, Telefonnummern, E-Mail-Adressen oder vollständigen Verweisadressen. Analyse-Cookies werden erst nach Zustimmung erlaubt. Ihre Wahl wird 180 Tage im Browser gespeichert und kann über Analyse-Einstellungen geändert werden. Werbesignale sind deaktiviert. Der bisherige Tag-Manager-Container wird bei direkt konfiguriertem Analytics nicht geladen. Angaben zum Betreiber, zur Google-Verarbeitung und zu Auslandübermittlungen müssen noch vervollständigt werden."
+        },
+        {
+          "heading": "WhatsApp-Entwurf auf Ihrem Gerät",
+          "body": "Ist die direkte Tabellenübermittlung nicht verfügbar, bereitet das Offertformular nur einen Entwurf im Arbeitsspeicher dieser Seite vor. Dabei wird keine Anfrage an die Website oder Google Sheets gesendet. Sie entscheiden, ob Sie den Text kopieren und selbst in WhatsApp senden. Formularangaben gelangen weder in einen WhatsApp-Link noch in Analysedaten. Schliessen oder Neuladen löscht den ungesendeten Entwurf. WhatsApp verarbeitet eine von Ihnen gesendete Nachricht nach eigenen Bedingungen. Auch die freiwillige Planungsliste bleibt im Seitenspeicher und wird nicht an Analysedienste übermittelt."
         }
       ],
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-07"
     },
     "legal": {
       "title": "Impressum",
@@ -416,6 +442,132 @@
         }
       ],
       "reviewed": "2026-12-06"
+    },
+    "blog": {
+      "title": "Beiträge für Tierhalterinnen und Tierhalter",
+      "description": "Praktische Beiträge zu Fragen nach dem Tod eines Haustieres in der Schweiz.",
+      "sections": [
+        {
+          "heading": "Beiträge für Tierhalterinnen und Tierhalter",
+          "body": "Wählen Sie die Frage, die Sie gerade beschäftigt. Die Beiträge bieten Informationen, Gesprächshilfen und Checklisten, keine tierärztliche Behandlung oder Buchung."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogCall": {
+      "title": "Der erste Anruf, wenn Ihr Tier gestorben ist",
+      "description": "Eine Gesprächshilfe für den Anruf bei der Tierarztpraxis oder einem Kremationsanbieter in der Schweiz.",
+      "sections": [
+        {
+          "heading": "Mit der wichtigsten Frage beginnen",
+          "body": "Sie müssen nicht schon alles entschieden haben, bevor Sie anrufen. Wenn Sie unsicher sind, ob Ihr Tier verstorben ist, holen Sie sofort tierärztliche Hilfe. Nach einem bestätigten Todesfall können Sie zunächst schildern, was passiert ist, und fragen, wer Ihnen das weitere Vorgehen erklärt. Swiss Pet Cremation informiert; die Website ist kein tierärztlicher Notdienst."
+        },
+        {
+          "heading": "Eine einfache Gesprächshilfe",
+          "body": "Sie können sagen: Mein Tier ist gestorben, ich wohne in diesem Ort und möchte das weitere Vorgehen verstehen. Nennen Sie Tierart und ungefähres Gewicht, soweit bekannt. Sagen Sie, ob Ihr Tier bei Ihnen oder in einer Tierarztpraxis ist. Fragen Sie, welche Angaben als Nächstes benötigt werden. Bei einer ersten allgemeinen Anfrage müssen Sie noch keine vollständige Wohnadresse übermitteln."
+        },
+        {
+          "heading": "Die tatsächlichen Möglichkeiten klären",
+          "body": "Fragen Sie vor einer Zusage, wer die Kremation durchführt, ob eine Abholung an Ihrem Ort möglich ist, wie Ihr Tier gekennzeichnet wird und was der schriftliche Gesamtpreis enthält. Wenn Sie die Asche zurückerhalten möchten, fragen Sie gezielt nach Einzelkremation und Rückgabe. Bei einer Sammelkremation ist keine individuelle Ascherückgabe möglich. Eine Website für die Schweiz belegt keine flächendeckende Abholung."
+        },
+        {
+          "heading": "Nicht nur den Preis notieren",
+          "body": "Notieren Sie den Namen und die Kontaktdaten des Anbieters, den vereinbarten nächsten Schritt und eine allfällige Referenznummer. Fragen Sie, wer sich bei wem meldet, und bitten Sie um schriftliche Bedingungen. Wenn etwas warten kann, lassen Sie sich die tatsächliche Frist nennen. Ein Gespräch oder eine Nachricht an diese Website bucht weder Transport noch Kremation. Eine vertraute Person kann beim Zuhören und Mitschreiben helfen."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogQuote": {
+      "title": "Zwei Offerten für eine Tierkremation vergleichen",
+      "description": "So vergleichen Sie schriftliche Gesamtpreise, Transport, Ascherückgabe und Zusatzleistungen statt blosser Einstiegspreise.",
+      "sections": [
+        {
+          "heading": "Gleiche Vereinbarungen vergleichen",
+          "body": "Zwei Beträge sind nicht vergleichbar, wenn einer eine Einzelkremation und der andere eine Sammelkremation betrifft. Schreiben Sie zunächst zu jeder Offerte die Kremationsart. Notieren Sie das ungefähre Gewicht und fragen Sie nach der verwendeten Gewichtsklasse. Wenn der Anbieter selbst wiegt, klären Sie, wie sich das auf den Endbetrag auswirken kann. Dieser Beitrag nennt keine Preisspanne und ist keine Offerte."
+        },
+        {
+          "heading": "Für beide Offerten dieselbe Liste verwenden",
+          "body": "Fragen Sie nach Kremation, Abholort und Strecke, zeitabhängigen Zuschlägen, einem benötigten Behälter, Urne, Rückgabe oder Versand der Asche, Steuern und freiwilligen Zusatzleistungen. Schreiben Sie jeweils dazu: enthalten, zusätzlich oder noch offen. Ein tiefer Einstiegspreis kann andere Leistungen umfassen. Bitten Sie um den vollständigen schriftlichen Betrag, statt fehlende Positionen selbst zu schätzen."
+        },
+        {
+          "heading": "Wunsch und Voraussetzung unterscheiden",
+          "body": "Eine personalisierte Urne, eine Gravur oder ein Erinnerungsstück kann freiwillig sein. Fragen Sie nach einer schlichten Alternative und danach, ob ein eigener Behälter möglich ist. Klären Sie auch, welche späteren Änderungen den Preis beeinflussen. Sie müssen keinen Erinnerungsartikel kaufen, um die Bedeutung Ihres Tieres zu zeigen. Entscheiden Sie nach Ihren praktischen Bedürfnissen und persönlichen Wünschen."
+        },
+        {
+          "heading": "Offerte und Vereinbarung zusammen aufbewahren",
+          "body": "Prüfen Sie, welches Unternehmen die Offerte ausstellt und welches die Kremation durchführt. Fragen zu Zahlung, Absage und Änderungen richten Sie direkt an den Anbieter; es gelten dessen Bedingungen. Bewahren Sie Gesamtpreis, enthaltene Positionen und Kontaktreferenz gemeinsam auf. Swiss Pet Cremation erklärt Fragen, aber ein separater Anbieter muss jedes verbindliche Angebot ausstellen und bestätigen. Eine Anfrage hier ist kein Vertragsabschluss für eine Kremation."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogIdentity": {
+      "title": "Wie wird mein Tier bei der Kremation identifiziert?",
+      "description": "Fragen zu Übergabeprotokoll, Referenznummer und Ascherückgabe, bevor Sie einen Anbieter wählen.",
+      "sections": [
+        {
+          "heading": "Den Ablauf verständlich erklären lassen",
+          "body": "Entscheidend ist nicht nur eine beruhigende Formulierung, sondern die konkrete Kennzeichnung von der ersten Übergabe bis zur Ascherückgabe. Bitten Sie um eine Erklärung, die Sie nachvollziehen können. Die Verfahren unterscheiden sich. Diese Website hat kein Identifikationssystem eines Anbieters geprüft und kann keines zertifizieren. Ein beschriebener Ablauf gibt Ihnen konkrete Punkte, die Sie vor einer Vereinbarung bestätigen lassen können."
+        },
+        {
+          "heading": "Jede Übergabe betrachten",
+          "body": "Fragen Sie, wann eine eindeutige Referenz vergeben wird und wie sie mit Tier und Dokumenten verbunden ist. Wer prüft sie bei Abholung, Ankunft und Kremation? Wenn Tierarztpraxis oder Transportunternehmen beteiligt sind, fragen Sie nach der Weitergabe zwischen den Organisationen und der Ansprechperson bei Unstimmigkeiten. Behalten Sie Ihre Kopie des Abhol- oder Übergabeprotokolls."
+        },
+        {
+          "heading": "Einzelkremation konkret klären",
+          "body": "Wenn Sie die Asche zurückerhalten möchten, fragen Sie, ob Ihr Tier allein in der Kremationskammer ist und wie die Zuordnung danach erhalten bleibt. Das Kleintier-Krematorium Duggingen beschreibt öffentlich eine nummerierte Kennzeichnung mit Begleitunterlagen. Dies ist ein Beispiel für ein beschriebenes Verfahren, keine Partnerschaft, unabhängige Prüfung oder Zusicherung, dass alle Anbieter gleich arbeiten."
+        },
+        {
+          "heading": "Auch die Rückgabe ansprechen",
+          "body": "Fragen Sie, wie die Referenz auf Urne oder Behälter erscheint, welche Unterlagen dazugehören und wer die Asche entgegennehmen darf. Klären Sie Abholung oder Zustellung und das Vorgehen bei einem Wechsel der empfangenden Person. Bei Sammelkremation gibt es keine individuell trennbare Asche. Bleibt etwas unklar, fragen Sie vor Ihrer Entscheidung nochmals schriftlich nach. Für eine verständliche Erklärung brauchen Sie keine Fachbegriffe."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogMemory": {
+      "title": "An Ihr Tier erinnern, ohne etwas zu kaufen",
+      "description": "Freiwillige, einfache Ideen für Erinnerungen nach dem Tod eines Haustieres, ohne Kaufdruck für Urnen oder Erinnerungsartikel.",
+      "sections": [
+        {
+          "heading": "Sie müssen nichts kaufen",
+          "body": "Eine Urne oder ein Erinnerungsstück ist eine Möglichkeit, kein Mass für Ihre Liebe. Vielleicht möchten Sie etwas Vorhandenes verwenden oder noch gar nichts entscheiden. Dieser Beitrag gibt Anregungen, keine Anleitung für die richtige Trauer. Ob Sie Einzel- oder Sammelkremation wählen, bestimmt nicht, ob Sie die Erinnerung an Ihr Tier auf eine für Sie passende Weise bewahren können."
+        },
+        {
+          "heading": "Mit einer alltäglichen Erinnerung anfangen",
+          "body": "Wählen Sie ein Foto, das zu Ihrem Tier passt: ein vertrauter Schlafplatz, ein Spaziergang im Regen oder ein typischer Blick. Schreiben Sie ein paar Worte zur Situation auf. Vielleicht mag jemand, der Ihr Tier kannte, eine Erinnerung beitragen. Das kann auf Papier oder in einem privaten Ordner bleiben. Sie müssen weder Ihren Verlust noch Fotos öffentlich teilen."
+        },
+        {
+          "heading": "Wenn Sie möchten, einen kleinen Platz schaffen",
+          "body": "Ein Halsband, ein Lieblingsfoto oder eine aufgeschriebene Erinnerung können beieinander liegen. Eine dauerhafte Ausstellung ist nicht nötig. Sie können Dinge auch weglegen und später wieder hervornehmen. Wünschen Sie einen Pfotenabdruck oder etwas, das mit dem Körper zusammenhängt, fragen Sie vor der Kremation nach Möglichkeit, Einwilligung, Zeitpunkt und Kosten. Nachher lässt sich dies nicht einfach voraussetzen."
+        },
+        {
+          "heading": "Um Gesellschaft bitten",
+          "body": "Vielleicht möchten Sie mit jemandem Fotos anschauen, einen vertrauten Weg gehen oder einfach zusammensitzen. Der Schweizer Tierschutz spricht über Erinnerungen, persönliche Rituale und Gespräche nach einem Verlust. Solche Anregungen sind keine psychologische Behandlung und geben keinen Zeitplan vor. Wenn Sie fachliche Unterstützung wünschen, erkundigen Sie sich bei einer qualifizierten Fachperson vor Ort. Praktische Kremationsfragen und Erinnerungswünsche dürfen getrennt bleiben."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogHandover": {
+      "title": "Vor der Übergabe an einen Kremationsanbieter",
+      "description": "Eine praktische Checkliste zu Anbieter, Kennzeichnung, Kremationsart, persönlichen Gegenständen und schriftlichen Unterlagen.",
+      "sections": [
+        {
+          "heading": "Die Verantwortung klären",
+          "body": "Fragen Sie vor Abholung oder Anlieferung nach dem Namen des Kremationsunternehmens und der Organisation, die Ihr Tier entgegennimmt. Bei Beteiligung einer Tierarztpraxis oder eines Transportunternehmens können dies unterschiedliche Stellen sein. Bestätigen Sie Ort und Zeit direkt mit dem zuständigen Anbieter. Diese Website organisiert oder garantiert keine Abholung und kann keine örtliche Verfügbarkeit bestätigen."
+        },
+        {
+          "heading": "Tier und Vereinbarung abgleichen",
+          "body": "Prüfen Sie auf dem Übergabeprotokoll Tiername, Tierart, ungefähres Gewicht, Kontaktdaten und Identifikationsreferenz. Bestätigen Sie die Kremationsart und eine allfällige Ascherückgabe. Fragen Sie, wer spätere Änderungen genehmigen darf. Behalten Sie eine Kopie Ihrer unterschriebenen Unterlagen. Weicht die Formulierung vom Gespräch ab, lassen Sie dies klären, bevor Sie die Verantwortung übergeben."
+        },
+        {
+          "heading": "Persönliche Gegenstände vorher besprechen",
+          "body": "Hat Ihr Tier ein Halsband, eine Decke oder ein Spielzeug bei sich, fragen Sie, was angenommen wird und ob es zurückgegeben, entfernt oder separat behandelt wird. Nicht jedes Material kann eine Kremation begleiten. Wünschen Sie einen Gegenstand oder ein Andenken zurück, halten Sie dies fest und bitten um Bestätigung. Fragen zum Umgang mit dem Körper bis zur Abholung gehören in die Tierarztpraxis oder zum verantwortlichen Anbieter."
+        },
+        {
+          "heading": "Mit einer klaren Kontaktmöglichkeit abschliessen",
+          "body": "Notieren Sie die nächste erwartete Nachricht, die zuständige Kontaktperson, den schriftlichen Gesamtpreis und gegebenenfalls die Rückgabe der Asche. Erwägen Sie stattdessen eine Bestattung oder eine offizielle Sammelstelle, fragen Sie Gemeinde oder kantonalen Veterinärdienst nach den örtlichen Regeln. Übergaben hängen vom Anbieter ab. Die Checkliste hilft beim Fragen und ersetzt weder dessen Anweisungen noch eine Dienstleistungsvereinbarung."
+        }
+      ],
+      "reviewed": "2026-12-07"
     }
   }
 }

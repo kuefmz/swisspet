@@ -11,3 +11,4 @@ npm run validate:seo
 PLAYWRIGHT_BROWSERS_PATH=$PWD/.cache/browsers TMPDIR=$PWD/.cache/tmp node scripts/browser-check.mjs
 
 TMPDIR=$PWD/.cache/tmp node scripts/analytics-browser.mjs
+TMPDIR=$PWD/.cache/tmp node scripts/draft-planner-browser.mjs

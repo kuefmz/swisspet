@@ -5,6 +5,7 @@ import {
   content,
   locales,
   pageIds,
+  blogPosts,
   isLocale,
   resolvePage,
   pathFor,
@@ -17,6 +18,7 @@ import {
 } from "@/lib/site";
 import { business, enquiriesReady } from "@/lib/business";
 import { Header, Footer, WhatsApp, Call } from "@/components/Site";
+import BlogList from "@/components/BlogList";
 import Home from "@/components/Home";
 import Analytics from "@/components/Analytics";
 import EnquiryForm from "@/components/EnquiryForm";
@@ -61,7 +63,7 @@ export async function generateMetadata({
       url: origin + pathFor(l, id),
       locale: `${l}_CH`,
       alternateLocale: locales.filter((x) => x !== l).map((x) => `${x}_CH`),
-      type: id === "home" ? "website" : "article",
+      type: ["home", "blog"].includes(id) ? "website" : "article",
       siteName: "Swiss Pet Cremation",
       images: [
         {
@@ -110,10 +112,27 @@ function JsonLd({ l, id }: { l: Locale; id: PageId }) {
           name: content[l].ui.home,
           item: origin + pathFor(l, "home"),
         },
-        { "@type": "ListItem", position: 2, name: p.title, item: url },
+        ...(blogPosts.includes(id as (typeof blogPosts)[number])
+          ? [
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: content[l].ui.blogLabel,
+                item: origin + pathFor(l, "blog"),
+              },
+            ]
+          : []),
+        {
+          "@type": "ListItem",
+          position: blogPosts.includes(id as (typeof blogPosts)[number])
+            ? 3
+            : 2,
+          name: p.title,
+          item: url,
+        },
       ],
     });
-  if (!["home", "about", "contact", ...legalIds].includes(id))
+  if (!["home", "about", "contact", "blog", ...legalIds].includes(id))
     graph.push({
       "@type": "Article",
       headline: p.title,
@@ -121,7 +140,24 @@ function JsonLd({ l, id }: { l: Locale; id: PageId }) {
       inLanguage: `${l}-CH`,
       mainEntityOfPage: url,
       dateModified: p.reviewed,
+      ...(blogPosts.includes(id as (typeof blogPosts)[number])
+        ? {
+            datePublished: "2026-12-07",
+            articleSection: content[l].ui.blogLabel,
+          }
+        : {}),
       citation: sourcesFor(id).map((s) => s.url),
+    });
+  if (id === "blog")
+    graph.push({
+      "@type": "CollectionPage",
+      name: p.title,
+      url,
+      hasPart: blogPosts.map((post) => ({
+        "@type": "Article",
+        headline: content[l].pages[post].title,
+        url: origin + pathFor(l, post),
+      })),
     });
   return (
     <script
@@ -157,6 +193,12 @@ export default async function Page({ params }: { params: Promise<Params> }) {
               <nav className="breadcrumbs" aria-label={u.home}>
                 <a href={pathFor(l, "home")}>{u.home}</a>
                 <span aria-hidden="true"> / </span>
+                {blogPosts.includes(id as (typeof blogPosts)[number]) && (
+                  <>
+                    <a href={pathFor(l, "blog")}>{u.blogLabel}</a>
+                    <span aria-hidden="true"> / </span>
+                  </>
+                )}
                 <span>{p.title}</span>
               </nav>
               <p className="eyebrow">{u.independent}</p>
@@ -166,12 +208,29 @@ export default async function Page({ params }: { params: Promise<Params> }) {
             <div className="article-grid">
               <article className="article-body">
                 {legalIds.includes(id) && <p className="notice">{u.draft}</p>}
+                {blogPosts.includes(id as (typeof blogPosts)[number]) && (
+                  <nav className="article-toc" aria-label={u.guides}>
+                    {p.sections.map((section, i) => (
+                      <a key={section.heading} href={`#section-${i}`}>
+                        {section.heading}
+                      </a>
+                    ))}
+                  </nav>
+                )}
                 {p.sections.map((s, i) => (
                   <section key={s.heading} id={`section-${i}`}>
                     <h2>{s.heading}</h2>
                     <p>{s.body}</p>
                   </section>
                 ))}
+                {id === "blog" && <BlogList locale={l} />}
+                {blogPosts.includes(id as (typeof blogPosts)[number]) && (
+                  <p className="article-next">
+                    <a href={pathFor(l, "blog")}>{u.blogMore}</a> ·{" "}
+                    <a href={pathFor(l, "firstSteps")}>{u.firstLink}</a> ·{" "}
+                    <a href={pathFor(l, "home") + "#quote"}>{u.quoteTitle}</a>
+                  </p>
+                )}
                 {id === "contact" && (
                   <div className="enquiry-panel">
                     {enquiriesReady() ? (
@@ -216,6 +275,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
                 <h2>{u.related}</h2>
                 {(
                   [
+                    "blog",
                     "firstSteps",
                     "types",
                     "costs",

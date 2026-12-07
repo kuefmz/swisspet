@@ -10,8 +10,8 @@
     "reviewed": "Content checked",
     "sources": "Sources",
     "independent": "Independent information for Switzerland",
-    "hero": "Saying goodbye\nto your pet.",
-    "intro": "If your animal has died, you may be wondering who to call, what cremation involves, or whether you can keep the ashes. This site explains the options in Switzerland. You can also call or ask a question on WhatsApp.",
+    "hero": "Your pet has died.\nWhat happens next?",
+    "intro": "Start with the practical questions. Understand cremation, decide whether you want the ashes returned, and know what to ask a provider. You can read quietly, make a small plan, or speak to us.",
     "role": "Swiss Pet Cremation is an independent information and referral website. We do not operate a crematorium or veterinary practice. Any cremation is carried out by a separate provider under its own agreement.",
     "unavailable": "The online form is not available yet. You can call or open WhatsApp to ask a question. No collection or cremation is booked by contacting this website.",
     "options": "The two types of cremation",
@@ -106,7 +106,29 @@
     "quoteUnavailable": "Online quote requests are not available yet. You can call or ask on WhatsApp instead. No details can be entered or sent through this form while it is unavailable.",
     "quoteSubmit": "Request quote information",
     "quoteSuccess": "Your request for pricing information has been saved. This is not a confirmed price or booking. A separate provider must confirm any offer.",
-    "quotePurpose": "Request for quote information"
+    "quotePurpose": "Request for quote information",
+    "plannerTitle": "Your next-step list",
+    "plannerIntro": "Optional. Tick off what you have noted, in any order. Nothing is saved or shared.",
+    "plannerProgress": "{done} of 4 noted",
+    "plannerPrint": "Print my list",
+    "plannerReset": "Clear my choices",
+    "plannerItems": [
+      "I know which veterinary practice to contact.",
+      "I have noted my questions for a provider.",
+      "I understand the difference in returning ashes.",
+      "I have thought about what matters to me."
+    ],
+    "blogLabel": "Owner’s notebook",
+    "blogMore": "All five articles",
+    "quoteDraftIntro": "This form prepares your request on this device. Copy it, open WhatsApp, paste it into the chat and press Send there. This website does not send or save this draft.",
+    "quotePrepare": "Prepare WhatsApp request",
+    "quoteReview": "Review your request",
+    "quoteSendSteps": "1. Copy the request. 2. Open WhatsApp. 3. Paste and send it in the chat. The request has not been sent yet.",
+    "quoteCopy": "Copy request",
+    "quoteCopied": "Copied. Open WhatsApp, paste and send when ready.",
+    "quoteCopyFailure": "Select the text below and copy it manually.",
+    "quoteDraftReady": "Your draft is ready to review. Nothing has been sent.",
+    "quoteDraftPrivacy": "These details stay on this page until you choose to copy them. WhatsApp receives only what you send in its chat."
   },
   "pages": {
     "home": {
@@ -118,7 +140,7 @@
           "body": "Losing a companion can make practical decisions feel overwhelming. Understand the choices at your own pace. Begin with individual and communal cremation, then ask a provider to confirm the arrangements in writing."
         }
       ],
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-07"
     },
     "overview": {
       "title": "Understanding pet cremation",
@@ -352,9 +374,13 @@
         {
           "heading": "Google Analytics 4",
           "body": "With your permission, Google Analytics 4 (G-Y7GZDGN37D), provided by Google, measures visits and contact actions. It receives technical connection data, a clean page URL without query strings, language and event names. The website does not send enquiry content, names, phone numbers, email addresses or full referrer URLs. Analytics cookies are permitted only after acceptance. Your choice is saved in your browser for 180 days; change it through Analytics preferences. Advertising signals are disabled. The former Tag Manager container is not loaded while direct Analytics is configured. Google processing, international transfers and the operator-specific privacy information still require completion."
+        },
+        {
+          "heading": "On-device WhatsApp request",
+          "body": "When direct spreadsheet delivery is unavailable, the quote form prepares a draft only in this page’s memory. Preparing it sends no request to the website or Google Sheets. You choose whether to copy the text and send it yourself in WhatsApp. Your form values are not inserted into a WhatsApp URL or analytics. Closing or reloading the page clears the unsent draft. WhatsApp then processes any message you choose to send under its own terms. The optional planning checklist also stays in page memory and is not sent to analytics."
         }
       ],
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-07"
     },
     "legal": {
       "title": "Legal notice",
@@ -416,6 +442,132 @@
         }
       ],
       "reviewed": "2026-12-06"
+    },
+    "blog": {
+      "title": "Notes for pet owners",
+      "description": "Practical articles for the questions that come after losing a pet in Switzerland.",
+      "sections": [
+        {
+          "heading": "Notes for pet owners",
+          "body": "Choose the question that is on your mind. These articles offer information, call prompts and checklists; they are not veterinary treatment or service bookings."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogCall": {
+      "title": "The first phone call after your pet dies",
+      "description": "A practical call script for speaking to your veterinary practice or a cremation provider in Switzerland.",
+      "sections": [
+        {
+          "heading": "Start with the question you need answered",
+          "body": "You do not need to choose every arrangement before making a call. If you are unsure whether your animal has died, contact a veterinary practice immediately. For arrangements after a confirmed death, begin by saying what has happened and asking who can explain the next step. Swiss Pet Cremation provides information; it is not a veterinary emergency service."
+        },
+        {
+          "heading": "A short script you can use",
+          "body": "You could say: my animal has died, I am in this town, and I need to understand the arrangements. Tell the practice or provider the species and approximate weight if known. Say whether the animal is with you or at a veterinary practice. Ask what information is needed next. There is no need to send a full home address in a first general enquiry."
+        },
+        {
+          "heading": "Ask what can actually be arranged",
+          "body": "Before agreeing, ask who performs the cremation, whether collection is available at your location, how your animal is identified and what a written total includes. If receiving the ashes matters to you, ask specifically about individual cremation and the return arrangements. Communal cremation does not allow an individual return of ashes. Do not assume a website covering Switzerland has collection available everywhere."
+        },
+        {
+          "heading": "Write down the answer, not just the price",
+          "body": "Keep the provider’s name, contact details, agreed next action and any reference number. Ask who will call whom, and request the terms in writing. If a decision can wait, ask the provider to tell you what its actual deadline is. A general conversation or a message to this website does not book transport or cremation. You can ask someone you trust to listen with you and note the answers."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogQuote": {
+      "title": "How to compare two pet cremation quotes",
+      "description": "A simple way to compare written totals, transport, ashes return and optional extras without relying on advertised starting prices.",
+      "sections": [
+        {
+          "heading": "Compare the same arrangements",
+          "body": "Two figures are not comparable if one covers individual cremation and the other communal cremation. Start by writing the chosen type beside each quote. Record the animal’s approximate weight and ask which weight band the provider will use. If the provider needs to weigh the animal itself, ask how that might change the final amount. This article does not publish a price range or offer a quotation."
+        },
+        {
+          "heading": "Give each quote the same list",
+          "body": "Ask both providers for the cremation charge, collection location and distance, timing surcharges, any required container, urn, return or delivery of ashes, taxes and optional extras. Next to each item write included, extra or not yet confirmed. A low headline figure may cover a different set of arrangements. Ask for the full amount in writing rather than adding guesses yourself."
+        },
+        {
+          "heading": "Separate a preference from a requirement",
+          "body": "A personalised urn, an engraving or another keepsake may be optional. Ask whether a simpler choice is available and whether bringing your own container is possible. Also ask which changes would affect the price after you agree. You should not need to purchase a memorial item to demonstrate what your animal meant to you. Choose the practical and personal arrangements that suit you."
+        },
+        {
+          "heading": "Keep the offer and agreement together",
+          "body": "Check the identity of the business issuing the quote and the business performing the cremation. Ask about payment, cancellation and changes directly; providers have their own terms. Keep the written total, the list of inclusions and the contact reference together. Swiss Pet Cremation can help explain the questions, but a separate provider must issue and confirm any final offer. An information request here is not acceptance of a cremation contract."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogIdentity": {
+      "title": "How is my pet identified during cremation?",
+      "description": "Questions about handover records, tracking references and return of ashes to ask before choosing a provider.",
+      "sections": [
+        {
+          "heading": "Ask for the process in ordinary language",
+          "body": "The useful question is not whether a provider uses reassuring words, but how identification works from the first handover to the return of ashes. Ask for an explanation you can follow. Procedures differ. This website has not audited a provider’s tracking system and cannot certify it. A clearly described process gives you something specific to confirm before entering an agreement."
+        },
+        {
+          "heading": "Follow each handover",
+          "body": "Ask when a unique reference is assigned and how it is linked to the animal and the paperwork. Ask who checks the reference at collection, arrival and cremation. If a veterinary practice or a transport company is involved, ask how the reference moves between organisations and whom you should contact about a discrepancy. Keep your copy of the collection or handover record."
+        },
+        {
+          "heading": "Clarify what individual means",
+          "body": "If you want the ashes returned, ask whether your animal is alone in the cremation chamber and how the provider maintains identification afterwards. One Swiss provider, Kleintier-Krematorium Duggingen, publicly describes a numbered marker and accompanying records. That is an example of a stated procedure, not a partnership, independent audit or promise that every provider uses the same method."
+        },
+        {
+          "heading": "Check the return details too",
+          "body": "Ask how the reference appears on the urn or container, which documents accompany it and who is authorised to receive it. Confirm whether you collect the ashes or whether they are delivered, and how a change of recipient is handled. Communal cremation does not provide individually separable ashes. If an answer remains unclear, ask again in writing before choosing; you do not need technical vocabulary to request a clear explanation."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogMemory": {
+      "title": "Remembering your pet without buying anything",
+      "description": "Simple, optional ways to keep memories after a pet dies, without pressure to purchase an urn or a memorial product.",
+      "sections": [
+        {
+          "heading": "There is nothing you have to buy",
+          "body": "An urn or keepsake is one possibility, not a measure of love. You may prefer something you already have, or you may not want to decide yet. This article offers ideas rather than a prescribed way to grieve. Your choice of individual or communal cremation does not determine whether you can remember your animal meaningfully."
+        },
+        {
+          "heading": "Begin with one ordinary memory",
+          "body": "Choose a photograph that feels like your animal: a familiar sleeping place, a muddy walk or an everyday expression. Write a few words about what was happening. You could ask someone who knew your companion for their memory too. Keep this on paper or in a private folder if you prefer. You do not need to publish your loss or share photographs online."
+        },
+        {
+          "heading": "Make a small place, if you want one",
+          "body": "A collar, a favourite photograph or a written memory can be kept together. There is no obligation to make a permanent display. You can put things away and return to them later. If you want a paw print or another item connected to the body, ask the provider before cremation whether it is possible and what consent, timing and charges apply; it cannot be assumed afterwards."
+        },
+        {
+          "heading": "Ask for company when it helps",
+          "body": "You might invite someone to look through photographs, take a familiar walk or simply sit with you. Swiss Animal Protection discusses memories, personal rituals and talking with others after a loss. These suggestions are not mental-health treatment and there is no timetable to follow. If you would like professional support, speak to a qualified local professional about the help available. Practical cremation questions can be kept separate from decisions about remembrance."
+        }
+      ],
+      "reviewed": "2026-12-07"
+    },
+    "blogHandover": {
+      "title": "Before handing your pet to a cremation provider",
+      "description": "A practical handover checklist: the named provider, identification, agreed cremation type, belongings and written records.",
+      "sections": [
+        {
+          "heading": "Confirm who is taking responsibility",
+          "body": "Before collection or delivery, ask for the name of the cremation business and the organisation receiving your animal. They may be different if a veterinary practice or transporter is involved. Confirm the place and time directly with the responsible provider. This website does not arrange or guarantee collection, and it cannot confirm provider availability in your area."
+        },
+        {
+          "heading": "Match the animal to the written arrangement",
+          "body": "Check the animal’s name, species, approximate weight, owner contact details and identification reference on the handover record. Confirm the cremation type and whether ashes will be returned. Ask who can authorise a later change. Keep a copy of what you sign. If the wording differs from what you discussed, ask for it to be clarified before handing over responsibility."
+        },
+        {
+          "heading": "Ask about belongings beforehand",
+          "body": "If your animal has a collar, blanket or toy with it, ask what the provider can accept and whether the item is returned, removed or handled separately. Do not assume every material can accompany a cremation. If you want a particular belonging or memento kept, record the request and ask for confirmation. Questions about handling or keeping the body until collection belong with your veterinary practice or the responsible provider."
+        },
+        {
+          "heading": "Leave with a clear next contact",
+          "body": "Record the expected next update, the person or team to contact, the agreed written total and the return arrangements if applicable. If you are considering burial or an official collection point instead, ask the municipality or cantonal veterinary authority about the local rules. Cremation handover procedures are provider-specific; the checklist helps you ask, rather than replacing their instructions or a service agreement."
+        }
+      ],
+      "reviewed": "2026-12-07"
     }
   }
 }

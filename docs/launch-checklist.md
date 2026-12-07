@@ -49,3 +49,11 @@ Live submission remains blocked by missing operator/privacy details and the unve
 ## Quote request activation
 
 The homepage quote form is implemented and connected in code to the same Websiteli endpoint. Activation still requires the existing Apps Script project’s router/handler update, matching server-side secret, verified destination acknowledgement and actual operator/contact/privacy details. The form is deliberately disabled until these requirements are complete. User-visible success means a confirmed saved request, never a confirmed provider price or booking.
+
+## 2026-12-07 status
+
+- Enabled homepage quote preparation through the on-device WhatsApp fallback. Visitor copy/paste/send is required; no delivery or saved lead is claimed.
+- Direct spreadsheet submission still requires authorised access to the existing Apps Script project, its verified SPC handler, the matching server secret, and actual operator/legal/privacy details. The supplied library link requires Google sign-in; it does not complete these steps.
+- Five notebook articles are available in all four languages. Source checks performed; independent native-language review remains pending.
+- Optional planning checklist uses four local checkmarks, a progress indicator, reset and print. No points, timers, pressure or tracking of choices.
+- New blue/rust editorial design and self-hosted Barlow fonts. Confirm real-device, screen-reader and production field-performance results after deployment.

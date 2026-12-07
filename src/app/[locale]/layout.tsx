@@ -1,3 +1,4 @@
+import { editorialFont } from "@/lib/fonts";
 import GoogleTagManager from "@/components/GoogleTagManager";
 import { isLocale, locales } from "@/lib/site";
 import { notFound } from "next/navigation";
@@ -14,7 +15,7 @@ export default async function Layout({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
-    <html lang={locale}>
+    <html lang={locale} className={editorialFont.variable}>
       <body>
         {children}
         <GoogleTagManager locale={locale} />
