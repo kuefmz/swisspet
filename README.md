@@ -1,5 +1,7 @@
 # Swiss Pet Cremation
 
+[Visit Swiss Pet Cremation](https://swisspetcremation.ch/).
+
 Four-language independent information and referral website for Switzerland. Next.js 16.5 App Router, React 19.3, TypeScript, Tailwind 4.3; npm lockfile committed. Editorial content is statically generated. No editorial database, remote fonts, third-party widgets. Google Analytics `G-Y7GZDGN37D` is configured with optional visitor consent; see docs/measurement.md.
 
 ## Local setup
