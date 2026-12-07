@@ -54,9 +54,6 @@ export default function Planner({ copy: u }: { copy: PlannerCopy }) {
           ))}
         </fieldset>
         <div className="planner-actions">
-          <button type="button" onClick={() => window.print()}>
-            {u.plannerPrint}
-          </button>
           <button
             type="button"
             onClick={() => setChecked([false, false, false, false])}

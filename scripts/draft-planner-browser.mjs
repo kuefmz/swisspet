@@ -87,13 +87,12 @@ for (const locale of ["de", "fr", "it", "en"]) {
     .getByRole("button", { name: ui.plannerReset, exact: true })
     .click();
   assert.equal(await planner.locator("progress").getAttribute("value"), "0");
-  await page.emulateMedia({ media: "print" });
-  assert.ok(await page.locator(".planner").isVisible());
-  assert.ok(
-    !(await page.locator("#quote").isVisible()),
-    "Printed planner excludes private form details",
+  assert.equal(
+    await page
+      .getByRole("button", { name: ui.plannerPrint, exact: true })
+      .count(),
+    0,
   );
-  await page.emulateMedia({ media: "screen" });
   await page.reload();
   await verifyTagManager(page);
   assert.equal(await page.locator("#name").inputValue(), "");

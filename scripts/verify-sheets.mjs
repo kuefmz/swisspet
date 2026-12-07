@@ -9,6 +9,10 @@ try {
     signal: AbortSignal.timeout(25000),
     redirect: "follow",
   });
+  if (!response.headers.get("content-type")?.includes("application/json"))
+    throw new Error(
+      "The configured Web app returns HTML instead of SPC JSON. Update this Google deployment with scripts/websiteli-combined.gs; a Google error page is not a confirmed save. No lead was submitted.",
+    );
   const data = await response.json();
   if (
     !response.ok ||

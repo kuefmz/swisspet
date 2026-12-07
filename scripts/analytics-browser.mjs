@@ -25,8 +25,20 @@ for (const locale of ["de", "fr", "it", "en"]) {
     0,
   );
   assert.ok(
-    !(await page.locator(".whatsapp-floating").isVisible()),
-    "Shortcut does not cover consent",
+    await page.locator(".whatsapp-floating").isVisible(),
+    "Shortcut stays visible beside consent",
+  );
+  assert.ok(
+    await page.evaluate(() => {
+      const panel = document
+        .querySelector(".analytics-consent")
+        .getBoundingClientRect();
+      const shortcut = document
+        .querySelector(".whatsapp-floating")
+        .getBoundingClientRect();
+      return panel.bottom <= shortcut.top;
+    }),
+    "Consent controls remain above the persistent shortcut",
   );
   const axe = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"])

@@ -271,12 +271,12 @@ header {
 .section {
   max-width: 1180px;
   margin: auto;
-  padding: 58px 0;
+  padding: 36px 0;
 }
 .section-head {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 80px;
+  gap: 40px;
   margin-bottom: 32px;
 }
 .section-head p {
@@ -290,9 +290,9 @@ header {
   margin: 38px auto 0;
   display: grid;
   grid-template-columns: 1.25fr 0.75fr;
-  gap: 70px;
+  gap: 40px;
   align-items: center;
-  padding: 18px 0 56px;
+  padding: 12px 0 32px;
 }
 .personal-copy h1 span {
   display: block;
@@ -376,7 +376,7 @@ header {
   background: var(--blue);
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
-  gap: 70px;
+  gap: 40px;
   padding: 38px 42px;
   border-top: 4px solid var(--ink);
 }
@@ -484,7 +484,7 @@ header {
 .personal-options {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 50px;
+  gap: 32px;
 }
 .personal-options article {
   border-top: 2px solid var(--ink);
@@ -521,7 +521,7 @@ header {
   display: grid;
   grid-template-columns: 0.75fr 1.25fr;
   align-items: center;
-  gap: 70px;
+  gap: 40px;
 }
 .memory-section figure {
   overflow: hidden;
@@ -540,7 +540,7 @@ header {
 .personal-cost {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 70px;
+  gap: 40px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -550,7 +550,7 @@ header {
 .faq-section {
   display: grid;
   grid-template-columns: 0.8fr 1.2fr;
-  gap: 90px;
+  gap: 45px;
 }
 .faq-section h2 {
   font-size: 36px;
@@ -587,7 +587,7 @@ details p {
   display: grid;
   grid-template-columns: 0.7fr 1.3fr;
   align-items: start;
-  gap: 70px;
+  gap: 40px;
   border-top: 4px solid var(--accent);
   padding-top: 42px;
   padding-bottom: 70px;
@@ -809,7 +809,7 @@ details p {
   padding: 0 24px 65px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 250px;
-  gap: 65px;
+  gap: 36px;
 }
 .article-body > section {
   margin-bottom: 35px;
@@ -926,7 +926,7 @@ footer {
 .footer-top {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 90px;
+  gap: 45px;
   padding-bottom: 35px;
 }
 .footer-line {
@@ -1060,7 +1060,10 @@ body:has(.whatsapp-floating) footer {
   min-height: 48px;
 }
 body:has(.analytics-consent) .whatsapp-floating {
-  display: none;
+  display: flex;
+}
+body:has(.analytics-consent) .analytics-consent {
+  bottom: 86px;
 }
 body:has(.analytics-consent) {
   padding-bottom: 260px;
@@ -1435,36 +1438,6 @@ body:has(.analytics-consent) {
     transition: none !important;
   }
 }
-@media print {
-  body:has(.planner) {
-    background: white;
-    padding: 0;
-    color: black;
-  }
-  body:has(.planner) header,
-  body:has(.planner) footer,
-  body:has(.planner) .whatsapp-floating,
-  body:has(.planner) .analytics-controls,
-  body:has(.planner) main > :not(.planner) {
-    display: none !important;
-  }
-  body:has(.planner) .planner {
-    display: block;
-    margin: 0;
-    padding: 20px;
-    background: white;
-    border: 0;
-  }
-  .planner-actions {
-    display: none !important;
-  }
-  .planner-item {
-    break-inside: avoid;
-  }
-  .planner-item input {
-    print-color-adjust: exact;
-  }
-}
 
 .brand > svg {
   flex: 0 0 48px;
@@ -1474,4 +1447,45 @@ body:has(.analytics-consent) {
 .button > svg,
 .whatsapp-floating > svg {
   flex-shrink: 0;
+}
+
+/* The contact shortcut is always present, including with consent controls open. */
+.whatsapp-floating {
+  z-index: 40;
+  border-radius: 30px;
+  gap: 9px;
+}
+input,
+select,
+textarea,
+button,
+footer a {
+  scroll-margin-bottom: 110px;
+}
+@media (max-width: 700px) {
+  .whatsapp-floating {
+    width: 54px;
+    height: 54px;
+    padding: 13px;
+    justify-content: center;
+  }
+  .whatsapp-floating > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+/* Reserve a bottom contact rail: content scrolls above, never underneath the shortcut. */
+html:has(.whatsapp-floating) {
+  height: 100%;
+  overflow: hidden;
+}
+body:has(.whatsapp-floating) {
+  height: calc(100dvh - 78px - env(safe-area-inset-bottom));
+  overflow-y: auto;
+  padding-bottom: 0;
 }
