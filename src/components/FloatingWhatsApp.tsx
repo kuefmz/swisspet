@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { Arrow } from "./Icons";
+import { WhatsAppIcon } from "./Icons";
 // Keep the shortcut out of the way whenever form or footer controls are visible.
 export default function FloatingWhatsApp({
   href,
@@ -71,8 +71,8 @@ export default function FloatingWhatsApp({
       data-event="whatsapp_click"
       rel="noopener noreferrer"
     >
+      <WhatsAppIcon />
       {label}
-      <Arrow />
     </a>
   );
 }

@@ -1,4 +1,5 @@
 "use client";
+import { WhatsAppIcon } from "./Icons";
 import {
   buildQuoteDraft,
   validateQuoteDraft,
@@ -377,7 +378,7 @@ export default function EnquiryForm({
               rel="noopener noreferrer"
               data-event="whatsapp_click"
             >
-              {u.whatsapp}
+              <WhatsAppIcon /> {u.whatsapp}
             </a>
           </div>
           <p role="status">{copyState}</p>

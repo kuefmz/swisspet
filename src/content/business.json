@@ -15,7 +15,8 @@
   },
   "googleSheets": {
     "webAppUrl": "https://script.google.com/macros/s/AKfycbyAMZy4vPe56lUmFA8-Q_MDJ-AS4aJJb0vOeiViGPneWtkYn9LKXla2BmSWflsvuE-lyw/exec",
-    "adapterVerified": false
+    "adapterVerified": false,
+    "libraryUrl": "https://script.google.com/macros/library/d/1RaI25IwfFt905CYePynJpk--Lftibjv2cVeyznsZuD3WTqrQpCogppo9/4"
   },
   "trustedClientIpHeader": "x-vercel-forwarded-for",
   "analytics": {

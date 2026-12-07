@@ -148,6 +148,9 @@ header {
   gap: 24px;
 }
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font: 700 25px/1 var(--font-sans);
   text-decoration: none;
   letter-spacing: -0.035em;
@@ -938,7 +941,7 @@ footer {
   white-space: normal;
 }
 .footer-top .brand > span {
-  display: none;
+  display: block;
 }
 footer nav {
   display: grid;
@@ -1461,4 +1464,14 @@ body:has(.analytics-consent) {
   .planner-item input {
     print-color-adjust: exact;
   }
+}
+
+.brand > svg {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+}
+.button > svg,
+.whatsapp-floating > svg {
+  flex-shrink: 0;
 }

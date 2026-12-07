@@ -1,5 +1,5 @@
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
-import { Arrow, Leaf } from "@/components/Icons";
+import { Arrow, BrandMark, WhatsAppIcon } from "@/components/Icons";
 import {
   content,
   locales,
@@ -23,12 +23,12 @@ export function Header({ locale: l, id }: { locale: Locale; id: PageId }) {
       <header>
         <div className="topbar">
           <a className="brand" href={pathFor(l, "home")}>
-            <span className="brand-leaf" aria-hidden="true">
-              <Leaf />
+            <BrandMark />
+            <span>
+              Swiss Pet
+              <br />
+              Cremation
             </span>
-            Swiss Pet
-            <br />
-            Cremation
           </a>
           <nav aria-label={u.guides}>
             <a href={pathFor(l, "firstSteps")}>{u.firstLink}</a>
@@ -107,10 +107,8 @@ export function WhatsApp({
       data-event="whatsapp_click"
       rel="noopener noreferrer"
     >
+      <WhatsAppIcon />
       {content[l].ui.whatsapp}
-      <span aria-hidden="true">
-        <Arrow />
-      </span>
     </a>
   );
 }
@@ -137,9 +135,11 @@ export function Footer({ locale: l }: { locale: Locale }) {
       <div className="footer-top">
         <div>
           <a className="brand" href={pathFor(l, "home")}>
-            Swiss Pet Cremation{" "}
-            <span aria-hidden="true">
-              <Leaf />
+            <BrandMark />
+            <span>
+              Swiss Pet
+              <br />
+              Cremation
             </span>
           </a>
           <p className="footer-line">{c.ui.footer}</p>

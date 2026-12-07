@@ -1,6 +1,6 @@
 # Local SEO validation
 
-Checked 2026-12-07T11:30:41.919Z. Tested production build at http://127.0.0.1:3516.
+Checked 2026-12-07T12:00:03.849Z. Tested production build at http://127.0.0.1:3399.
 
 - 88/88 translated pages return 200 and initial HTML contains one H1, unique title/description, correct lang, self canonical, reciprocal hreflang and equivalent language links.
 - 77 canonical sitemap URLs (root plus non-draft translated pages). Legal drafts excluded and noindex.
@@ -101,5 +101,3 @@ Routes tested:
 - /en/blog/pet-cremation-identification-questions/
 - /en/blog/remembering-a-pet-without-buying-anything/
 - /en/blog/pet-cremation-handover-checklist/
-
-Follow-up production build, type checking and lint passed. SEO audit passed for 88 translated routes and 77 canonical sitemap entries. Responsive browser checks at 1440/390/320 pixels, no-JavaScript guide rendering, reduced motion, consent/GA mocks and all-language homepage/contact draft checks passed. No live leads or WhatsApp messages were sent. The read-only live capabilities check reached Websiteli but did not confirm the upgraded SPC handler, so direct Google delivery is not marked ready.

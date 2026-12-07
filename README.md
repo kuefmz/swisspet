@@ -72,3 +72,7 @@ The notebook contains five complete articles in each of the four languages, with
 ### Supplied deployed Websiteli code
 
 The owner supplied the actual deployed source on 7 December 2026. It routes contact requests to Websiteli Form, so it cannot safely accept the dedicated signed SPC envelope unchanged. Use `node scripts/combine-websiteli.mjs PRIVATE_SOURCE OUTPUT.gs` to produce a complete, syntax-checked combined script from that source. The generator preserves existing handlers and adds the dedicated SPC route; it never contacts Google. Follow [the integration instructions](docs/google-sheets.md) to update the existing deployment. The raw account-specific source stays outside public Git. A ready-to-paste [combined installation](scripts/websiteli-combined.gs) includes all supplied operational handlers; its optional Gmail permission-test helper uses the effective user instead of publishing the owner’s email. Direct delivery remains gated pending that deployment, private shared secret and operator/privacy details.
+
+### Search and AI discovery checks
+
+`python3 scripts/check-discovery-live.py` performs read-only production checks of the sitemap, hreflang clusters, every canonical sitemap URL, robots.txt and llms.txt, and writes `docs/discovery-live.md`. It does not submit forms or change Google Search Console. Public crawl access supports discovery; indexing, ranking and AI citations are decisions made by the engines. llms.txt is a supplementary directory, not a Google submission mechanism.
